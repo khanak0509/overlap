@@ -15,3 +15,5 @@ out/
 .vercel
 .next-demo/
 out/
+*.tsbuildinfo
+apps/web/public/demo/
