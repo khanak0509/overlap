@@ -22,6 +22,14 @@ class IngestState(TypedDict, total=False):
     fact_count: int
 
 
+def join_unique(*parts) -> str:
+    kept: list[str] = []
+    for part in (str(p).strip() for p in parts if p):
+        if part and not any(part.lower().rstrip(".") in k.lower() for k in kept):
+            kept.append(part)
+    return " · ".join(kept)
+
+
 def canonical_link(link: str) -> str:
     link = link.strip()
     if not link or link.startswith("mailto:") or "@" in link.split("/")[0]:
@@ -54,13 +62,13 @@ def to_facts(state: IngestState) -> IngestState:
     ex = state.get("extraction") or {}
     facts: list[dict] = []
     for e in ex.get("education", []):
-        detail = " · ".join(str(x) for x in (e.get("degree"), e.get("field"), e.get("end_year")) if x)
+        detail = join_unique(e.get("degree"), e.get("field"), e.get("end_year"))
         facts.append(fact("education", e["institution"], detail, N.institution(e["institution"])))
     for x in ex.get("experience", []):
-        detail = " · ".join(v for v in (x.get("title"), x.get("period"), x.get("highlight")) if v)
+        detail = join_unique(x.get("title"), x.get("period"), x.get("highlight"))
         facts.append(fact("experience", x["company"], detail, N.company(x["company"])))
     for p in ex.get("projects", []):
-        detail = " · ".join(v for v in (p.get("summary"), p.get("highlight")) if v)
+        detail = join_unique(p.get("summary"), p.get("highlight"))
         facts.append(fact("project", p["name"], detail))
     for skill in dict.fromkeys(ex.get("skills", [])):
         facts.append(fact("skill", skill, normalized=skill.lower()))

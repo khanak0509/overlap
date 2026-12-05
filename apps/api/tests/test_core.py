@@ -193,3 +193,10 @@ def test_citation_tags_stripped_from_text():
         CITATION_TAG.sub("", "I'm K at IIT Jodhpur [U1]. Built X [U5, F12].")
         == "I'm K at IIT Jodhpur. Built X."
     )
+
+
+def test_join_unique_skips_repeated_parts():
+    from app.graphs.ingest_profile import join_unique
+
+    assert join_unique("B.Tech, Materials", "Materials", 2028) == "B.Tech, Materials · 2028"
+    assert join_unique("Built X. Raised P@5 to 0.88.", "Raised P@5 to 0.88") == "Built X. Raised P@5 to 0.88."
