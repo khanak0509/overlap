@@ -112,7 +112,7 @@ function Editor({ id, onNext }: { id: number; onNext: () => void }) {
   };
 
   return (
-    <div className="grid xl:grid-cols-[minmax(0,1fr)_300px] gap-6 p-5 md:p-8 max-w-[1200px]">
+    <div className="grid min-[1440px]:grid-cols-[minmax(0,1fr)_300px] gap-6 p-5 md:p-8 max-w-[1200px]">
       <div className="min-w-0 space-y-5">
         <div className="flex items-start gap-3">
           <Avatar name={d.person.name} size={36} />
@@ -254,7 +254,7 @@ function DraftsInner() {
   return (
     <Page full crumbs={[{ label: "Outreach" }, { label: "Review & send" }]}
       actions={<span className="hidden md:flex items-center gap-1 text-[12px] text-ink-4"><Kbd>J</Kbd><Kbd>K</Kbd> move · <Kbd>E</Kbd> edit · <Kbd>⌘↵</Kbd> send</span>}>
-      <div className="grid md:grid-cols-[320px_minmax(0,1fr)] h-full">
+      <div className="grid md:grid-cols-[280px_minmax(0,1fr)] xl:grid-cols-[320px_minmax(0,1fr)] h-full">
         <div className="border-r border-line flex flex-col min-h-0">
           <div className="flex gap-1 p-2 border-b border-line-subtle">
             {FILTERS.map(([v, l]) => (
