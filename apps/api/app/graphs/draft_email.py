@@ -186,10 +186,25 @@ def body_text(draft: dict) -> str:
     return "\n\n".join(" ".join(v) for _, v in sorted(paragraphs.items()))
 
 
+def plan_gaps(draft: dict, hooks: dict, ctx: dict) -> list[str]:
+    cited = {i for st in draft["sentences"] for i in st["fact_ids"]}
+    lowered = body_text(draft).lower()
+    gaps = []
+    for fid in hooks.get("my_fact_ids", []):
+        name = ctx.get("work_names", {}).get(fid)
+        if fid not in cited or (name and name not in lowered):
+            label = f"{fid} ({name})" if name else fid
+            gaps.append(f"missing planned work {label}: name it, quote its best result, and cite {fid}")
+    if hooks.get("company_fact_ids") and not cited & set(hooks["company_fact_ids"]):
+        gaps.append(f"cite at least one company fact ({', '.join(hooks['company_fact_ids'])}) for why them")
+    return gaps
+
+
 async def check(state: DraftState) -> DraftState:
     draft, ctx = state["draft"], state["ctx"]
     text = body_text(draft)
     issues = preflight.lint(draft["subject"], f"{draft['greeting']}\n\n{text}", ctx["person_name"])
+    issues += plan_gaps(draft, state.get("hooks") or {}, ctx)
     with session() as s:
         cited = fact_texts(s, sorted({i for st in draft["sentences"] for i in st["fact_ids"]}))
     unsupported: list[dict] = []

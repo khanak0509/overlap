@@ -179,3 +179,10 @@ def test_empty_draft_never_beats_a_real_one():
     empty = {"lint": ["too short (0 words)"], "unsupported": []}
     real = {"lint": [], "unsupported": [{"index": 1}]}
     assert draft_email.draft_score(real) < draft_email.draft_score(empty)
+
+
+def test_plan_gaps_flags_unnamed_uncited_project():
+    draft = {"sentences": [{"paragraph": 1, "text": "Built an RL environment.", "fact_ids": []}]}
+    hooks = {"my_fact_ids": ["U21"], "company_fact_ids": ["F4"]}
+    gaps = draft_email.plan_gaps(draft, hooks, {"work_names": {"U21": "oncallgym"}})
+    assert len(gaps) == 2 and "oncallgym" in gaps[0]
