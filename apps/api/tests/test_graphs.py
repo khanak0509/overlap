@@ -155,3 +155,21 @@ async def test_spawn_from_worker_thread():
 
     await asyncio.to_thread(rt.spawn, job())
     await asyncio.wait_for(done.wait(), 2)
+
+
+async def test_check_keeps_better_earlier_version(seeded):
+    worse = {
+        "subject": "Hi",
+        "greeting": "Hey,",
+        "sentences": [
+            {"paragraph": 1, "text": "I scaled it to 99 users.", "fact_ids": []},
+            {"paragraph": 1, "text": "I won 7 prizes.", "fact_ids": []},
+        ],
+    }
+    earlier = {"draft": {"subject": "Hi"}, "checks": {"unsupported": [{"index": 0}], "lint": []}}
+    llm.override("judge:GroundReport", fake(GroundReport()))
+    out = await draft_email.check(
+        {"draft": worse, "ctx": {"person_name": "A"}, "best": earlier, "revision": 2}
+    )
+    assert len(out["checks"]["unsupported"]) == 2
+    assert "best" not in out

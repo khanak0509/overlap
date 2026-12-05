@@ -39,6 +39,7 @@ class DraftState(TypedDict, total=False):
     revision: int
     checks: dict
     result: dict
+    best: dict | None
 
 
 def _set_draft(draft_id: int, **fields) -> None:
@@ -81,6 +82,7 @@ def gather_context(state: DraftState) -> DraftState:
     return {
         "revision": 0,
         "feedback": [],
+        "best": None,
         "ctx": {
             "user_facts": format_user_facts(ufacts),
             "person_facts": format_external_facts(person, company, pfacts, cfacts),
@@ -219,15 +221,20 @@ async def check(state: DraftState) -> DraftState:
         f"sentence {u['index']} ('{draft['sentences'][u['index']]['text'][:60]}…'): {u['reason']}"
         for u in unsupported
     ]
-    return {
-        "feedback": feedback,
-        "checks": {
-            "lint": issues,
-            "unsupported": unsupported,
-            "judge": judge_status,
-            "revision": state.get("revision", 1),
-        },
+    checks = {
+        "lint": issues,
+        "unsupported": unsupported,
+        "judge": judge_status,
+        "revision": state.get("revision", 1),
     }
+    out: DraftState = {"feedback": feedback, "checks": checks}
+    best = state.get("best")
+    if not best or (len(unsupported), len(issues)) <= (
+        len(best["checks"]["unsupported"]),
+        len(best["checks"]["lint"]),
+    ):
+        out["best"] = {"draft": draft, "checks": checks}
+    return out
 
 
 def route_after_check(state: DraftState) -> str:
@@ -266,7 +273,8 @@ def signature(ctx: dict, cited: set[str] | None = None, max_links: int = 3) -> s
 
 
 def finalize(state: DraftState) -> DraftState:
-    draft, ctx, checks = state["draft"], state["ctx"], state.get("checks", {})
+    best = state.get("best") or {"draft": state["draft"], "checks": state.get("checks", {})}
+    draft, ctx, checks = best["draft"], state["ctx"], best["checks"]
     cited = {i for st in draft["sentences"] for i in st["fact_ids"]}
     body = f"{draft['greeting']}\n\n{body_text(draft)}\n\n{signature(ctx, cited)}"
     hooks_used = len({i for st in draft["sentences"] for i in st["fact_ids"] if i.startswith("F")})
@@ -306,7 +314,12 @@ def review(state: DraftState) -> Command:
         _set_draft(state["draft_id"], status="generating")
         return Command(
             goto="pick_hooks",
-            update={"instruction": decision.get("instruction", ""), "revision": 0, "feedback": []},
+            update={
+                "instruction": decision.get("instruction", ""),
+                "revision": 0,
+                "feedback": [],
+                "best": None,
+            },
         )
     _set_draft(state["draft_id"], status="discarded")
     return Command(goto=END)
