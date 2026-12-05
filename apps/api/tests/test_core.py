@@ -200,3 +200,9 @@ def test_join_unique_skips_repeated_parts():
 
     assert join_unique("B.Tech, Materials", "Materials", 2028) == "B.Tech, Materials · 2028"
     assert join_unique("Built X. Raised P@5 to 0.88.", "Raised P@5 to 0.88") == "Built X. Raised P@5 to 0.88."
+
+
+def test_terms_stem_and_drop_stopwords():
+    from app.services.context import terms
+
+    assert terms("RL environments for the on-call agents") == {"rl", "environment", "call", "agent"}

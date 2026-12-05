@@ -1,3 +1,4 @@
+import math
 import re
 from collections import defaultdict
 from datetime import date
@@ -193,18 +194,98 @@ def connection_lines(s: Session, reasons: list[M.Reason], person: Person) -> str
     return "\n".join(lines) or "none"
 
 
+STOPWORDS = set(
+    [
+        "an",
+        "and",
+        "are",
+        "as",
+        "at",
+        "be",
+        "by",
+        "for",
+        "from",
+        "has",
+        "have",
+        "in",
+        "into",
+        "is",
+        "it",
+        "its",
+        "of",
+        "on",
+        "or",
+        "our",
+        "over",
+        "so",
+        "than",
+        "that",
+        "the",
+        "their",
+        "them",
+        "they",
+        "this",
+        "through",
+        "to",
+        "up",
+        "was",
+        "we",
+        "were",
+        "where",
+        "which",
+        "while",
+        "who",
+        "will",
+        "with",
+        "you",
+        "your",
+        "ai",
+        "built",
+        "using",
+        "based",
+        "help",
+        "helps",
+        "platform",
+        "startup",
+        "company",
+        "team",
+        "teams",
+    ]
+)
+
+
+def terms(text: str) -> set[str]:
+    out = set()
+    for word in re.findall(r"[a-z0-9]+", text.lower().replace("-", " ")):
+        word = word[:-1] if len(word) > 3 and word.endswith("s") else word
+        if len(word) >= 2 and word not in STOPWORDS:
+            out.add(word)
+    return out
+
+
 def relevant_work(s: Session, facts: list[UserFact], company: Company, person: Person) -> list[str]:
     work = [f for f in facts if f.kind in ("project", "experience")]
     if not work:
         return []
+    about = f"{company.name}: {company.description}. Tags: {', '.join(company.tags)}"
+    docs = {f.id: terms(f"{f.value} {f.detail}") for f in work}
+    wanted = terms(about)
+
+    def lexical(f: UserFact) -> float:
+        return sum(
+            math.log((len(work) + 1) / (1 + sum(w in d for d in docs.values()))) for w in wanted & docs[f.id]
+        )
+
     try:
-        about = f"{company.name}: {company.description}. Tags: {', '.join(company.tags)}"
         query = llm.embed_many(s, {f"company:{company.id}:q": about}, "query")
-        docs = llm.embed_many(s, {f"userfact:{f.id}": f"{f.value}. {f.detail.split('. ')[0]}" for f in work})
+        vectors = llm.embed_many(
+            s, {f"userfact:{f.id}": f"{f.value}. {f.detail.split('. ')[0]}" for f in work}
+        )
+        q = next(iter(query.values()))
+        semantic = {f.id: M.cosine(q, vectors[f"userfact:{f.id}"]) for f in work}
     except Exception:
-        return [f"U{f.id}" for f in work]
-    q = next(iter(query.values()))
-    ranked = sorted(work, key=lambda f: -M.cosine(q, docs[f"userfact:{f.id}"]))
+        semantic = {f.id: 0.0 for f in work}
+    ranked = sorted(work, key=lambda f: -(semantic[f.id] + 0.04 * lexical(f)))
     return [f"U{f.id}" for f in ranked]
 
 
