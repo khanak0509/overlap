@@ -353,9 +353,11 @@ async def send(state: DraftState) -> DraftState:
             select(EmailCandidate).where(EmailCandidate.person_id == person.id, EmailCandidate.is_best)
         ).first()  # noqa: E712
         intended = person.public_email or (best.address if best else "")
+        company = s.get(Company, person.company_id)
+        who = f"{person.name} ({company.name})" if company else person.name
         subject, body = d.subject, d.body
     try:
-        result = await mailer.send(intended, subject, body)
+        result = await mailer.send(intended, subject, body, who=who)
     except Exception as exc:
         _set_draft(state["draft_id"], status="failed", error=f"send failed: {exc}")
         raise

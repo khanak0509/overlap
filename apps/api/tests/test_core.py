@@ -114,7 +114,10 @@ def test_self_mode_can_never_reach_founder():
     env = mailer.build_envelope("prateek@bolna.ai", "hi", "body", s)
     assert env.to == "me@example.com"
     assert env.subject.startswith("[TEST]")
-    assert "Intended for: prateek@bolna.ai" in env.body
+    assert "Intended for: <prateek@bolna.ai>" in env.body
+    named = mailer.build_envelope("", "hi", "body", s, who="Prateek (Bolna)")
+    assert named.to == "me@example.com"
+    assert "Intended for: Prateek (Bolna) (no address found yet)" in named.body
     with pytest.raises(mailer.SendBlocked):
         mailer.build_envelope("prateek@bolna.ai", "hi", "body", Settings(send_mode="self", self_email=""))
 

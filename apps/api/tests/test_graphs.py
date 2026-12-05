@@ -108,7 +108,7 @@ async def test_draft_graph_revises_ungrounded_then_interrupts_and_sends(seeded, 
     llm.override("judge:GroundReport", RunnableLambda(lambda _: next(judge)))
     sent = {}
 
-    async def fake_send(intended, subject, body, settings=None):
+    async def fake_send(intended, subject, body, settings=None, who=""):
         sent.update(intended=intended, subject=subject, body=body)
         return {"message_id": "<x@overlap.local>", "to": "sink", "intended": intended, "mode": "sandbox"}
 

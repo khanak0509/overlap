@@ -33,12 +33,13 @@ def resolve_recipient(intended: str, settings: Settings) -> str:
     raise SendBlocked(f"unknown send mode {settings.send_mode!r}")
 
 
-def build_envelope(intended: str, subject: str, body: str, settings: Settings) -> Envelope:
+def build_envelope(intended: str, subject: str, body: str, settings: Settings, who: str = "") -> Envelope:
     to = resolve_recipient(intended, settings)
     if settings.send_mode == "self":
         if to.lower() != settings.self_email.lower():
             raise SendBlocked("self mode may only deliver to SELF_EMAIL")
-        banner = f"[Overlap test send. Intended for: {intended or 'unknown address'}. Not sent to them.]\n\n"
+        target = " ".join(filter(None, [who, f"<{intended}>" if intended else "(no address found yet)"]))
+        banner = f"[Overlap test send. Intended for: {target}. Not sent to them.]\n\n"
         return Envelope(to, intended, f"[TEST] {subject}", banner + body)
     return Envelope(to, intended, subject, body)
 
@@ -52,9 +53,11 @@ def _deliver(msg: EmailMessage, settings: Settings) -> None:
         smtp.send_message(msg)
 
 
-async def send(intended: str, subject: str, body: str, settings: Settings | None = None) -> dict:
+async def send(
+    intended: str, subject: str, body: str, settings: Settings | None = None, who: str = ""
+) -> dict:
     settings = settings or get_settings()
-    env = build_envelope(intended, subject, body, settings)
+    env = build_envelope(intended, subject, body, settings, who)
     sender = settings.smtp_user or settings.self_email or "me@overlap.local"
     msg = EmailMessage()
     msg["From"] = formataddr((settings.sender_name or "Overlap", sender))
