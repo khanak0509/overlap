@@ -1,0 +1,1198 @@
+- name: Middleware
+  website: https://middleware.io
+  domain: middleware.io
+  city: Ahmedabad
+  sector: Observability
+  tags: [observability, aiops, opentelemetry, devtools]
+  stage: seed
+  founded_year: 2022
+  headcount_band: "11-50"
+  yc_batch: W23
+  description: Full-stack cloud observability platform that unifies metrics, logs, traces and events and uses AI to flag anomalies and errors.
+  hiring_signal: "YC jobs page lists a Founding AI Engineer role (San Francisco)"
+  github_org: middleware-labs
+  why_work_here: AI-driven root-causing over telemetry is a real agent problem; India engineering hub in Ahmedabad and a second-time founder.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 4, accessibility: 4, sector_fit: 4}
+  sources:
+    - https://www.ycombinator.com/companies/middleware
+    - https://middleware.io/about-us
+    - https://yourstory.com/2023/10/ai-startup-cloud-observability-middleware-developers-code-debugging
+    - https://github.com/middleware-labs
+  founders:
+    - name: Laduram Vishnoi
+      role: Founder & CEO
+      location: San Francisco
+      education: []
+      past_companies: [Acquire.io]
+      interests: []
+      hometown: Jodhpur
+      bio: Previously founded customer-engagement platform Acquire.io and scaled it to about 200 people before starting Middleware in 2022.
+      links: {linkedin: "https://www.linkedin.com/in/laduramvishnoi/", x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.ycombinator.com/companies/middleware
+        - https://attackcapital.substack.com/p/middleware-bringing-observability
+        - https://yourstory.com/2023/10/ai-startup-cloud-observability-middleware-developers-code-debugging
+
+- name: SigNoz
+  website: https://signoz.io
+  domain: signoz.io
+  city: Bengaluru
+  sector: Observability
+  tags: [observability, opentelemetry, open-source, clickhouse]
+  stage: seed
+  founded_year: 2021
+  headcount_band: "11-50"
+  yc_batch: W21
+  description: Open-source, OpenTelemetry-native observability platform that puts logs, traces and metrics in one application, with a managed cloud offering.
+  hiring_signal: "YC jobs page lists 13 openings, several open to India-based remote candidates"
+  github_org: SigNoz
+  why_work_here: Popular open-source infra codebase with a Bengaluru engineering base; LLM/agent observability is a natural extension of their product.
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 4, accessibility: 4, sector_fit: 4}
+  sources:
+    - https://www.ycombinator.com/companies/signoz
+    - https://signoz.io/about-us/
+    - https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment/
+    - https://www.indianstartuptimes.com/startup-deep-dive/signoz-deep-dive/
+    - https://github.com/SigNoz
+  founders:
+    - name: Pranay Prateek
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Madras", degree: null, field: null, year: null}
+      past_companies: [Microsoft]
+      interests: []
+      hometown: null
+      bio: IIT Madras alumnus who led product teams at startups and at Microsoft before co-founding SigNoz.
+      links: {linkedin: null, x: "https://twitter.com/pranay01", website: null, github: null}
+      public_email: pranay@signoz.io
+      sources:
+        - https://www.ycombinator.com/companies/signoz
+        - https://signoz.io/about-us/
+    - name: Ankit Nayan
+      role: Co-founder & CTO
+      location: null
+      education:
+        - {institution: "IIT Delhi", degree: null, field: null, year: null}
+      past_companies: [Citi]
+      interests: [microservices, distributed systems]
+      hometown: null
+      bio: IIT Delhi alumnus and former Citi engineer who leads technology at SigNoz.
+      links: {linkedin: null, x: "https://twitter.com/ankitnayan", website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.ycombinator.com/companies/signoz
+        - https://signoz.io/about-us/
+
+- name: Oppex AI
+  website: https://www.oppex.ai
+  domain: oppex.ai
+  city: Bengaluru
+  sector: AI SRE / Incident Response
+  tags: [ai-sre, incident-management, agents, observability]
+  stage: seed
+  founded_year: null
+  headcount_band: unknown
+  yc_batch: null
+  description: AI-native incident management platform whose agents pull context from observability, support and cloud systems to diagnose and help resolve production incidents.
+  hiring_signal: "Pre-seed round (Rs 4.2 crore, Info Edge Ventures) earmarked partly for team growth"
+  github_org: null
+  why_work_here: Very early, agent-first SRE product run by founders with 20+ years at AWS and Microsoft; you would build core agent and RCA pipelines.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 4, sector_fit: 5}
+  sources:
+    - https://www.oppex.ai
+    - https://ascendants.in/business-stories/oppex-ai-raises-rs-4-2-crore-pre-seed-info-edge-ventures/
+    - https://www.shopifreaks.com/?p=22873
+  founders:
+    - name: Prasun Kumar
+      role: Co-founder & CEO
+      location: Bengaluru
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Co-founder and CEO of Oppex AI; the company site says its founders bring 20+ years across AWS, Microsoft, Capillary and CommerceIQ without attributing employers individually.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.oppex.ai
+        - https://www.shopifreaks.com/?p=22873
+    - name: Pranit Kumar
+      role: Co-founder
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Co-founder of Oppex AI; the company site lists the founding team's combined background at AWS, Microsoft, Capillary and CommerceIQ.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.oppex.ai
+        - https://ascendants.in/business-stories/oppex-ai-raises-rs-4-2-crore-pre-seed-info-edge-ventures/
+
+- name: Sherlocks AI
+  website: https://www.sherlocks.ai
+  domain: sherlocks.ai
+  city: null
+  sector: AI SRE / Incident Response
+  tags: [ai-sre, incident-management, root-cause-analysis, agents]
+  stage: seed
+  founded_year: 2025
+  headcount_band: unknown
+  yc_batch: null
+  description: AI SRE platform with a set of specialised agents that start investigating incidents in Slack and hand on-call engineers an evidence-backed root cause.
+  hiring_signal: "Raised Rs 7.5 crore pre-seed (SenseAI Ventures, June 2026); site links a Careers page"
+  github_org: null
+  why_work_here: Multi-agent RCA in production for customers like Fynd; founders ran search/ML and engineering at Doubtnut scale.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 4, sector_fit: 5}
+  sources:
+    - https://www.sherlocks.ai
+    - https://indianstartuptimes.com/investment/sherlocks-ai-raises-rs-7-5-crore-in-pre-seed-round-led-by-senseai-ventures/
+    - https://inc42.com/company/sherlocks-ai/people/
+  founders:
+    - name: Gaurav Toshniwal
+      role: Founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Bombay", degree: null, field: null, year: null}
+      past_companies: [Aasaanjobs, Doubtnut]
+      interests: []
+      hometown: null
+      bio: IIT Bombay alumnus who co-founded and was CTO of Aasaanjobs (acquired by OLX) and later served as CTO of Doubtnut.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.sherlocks.ai
+        - https://indianstartuptimes.com/investment/sherlocks-ai-raises-rs-7-5-crore-in-pre-seed-round-led-by-senseai-ventures/
+        - https://aj.betterplace.co.in/media/marketplace-for-recruitment-aasaanjobs-raises-5m-funding-from-aspada-idg-inventu/
+        - https://summerblog.insightiitb.org/aasaanjobs-shubham-bhartiya/
+    - name: Akshat Jain
+      role: Co-founder
+      location: null
+      education: []
+      past_companies: [Doubtnut]
+      interests: []
+      hometown: null
+      bio: Previously led search and machine learning at Doubtnut; note that Inc42 lists this co-founder's surname as Sandhaliya.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://indianstartuptimes.com/investment/sherlocks-ai-raises-rs-7-5-crore-in-pre-seed-round-led-by-senseai-ventures/
+        - https://inc42.com/company/sherlocks-ai/people/
+
+- name: NudgeBee
+  website: https://nudgebee.com
+  domain: nudgebee.com
+  city: Pune
+  sector: AI SRE / Cloud Ops
+  tags: [ai-sre, finops, kubernetes, agents]
+  stage: seed
+  founded_year: 2024
+  headcount_band: unknown
+  yc_batch: null
+  description: Agentic operations platform with task-scoped and persona agents for incidents, Kubernetes, cloud cost and databases, built on a shared enterprise context layer.
+  hiring_signal: "$3M seed led by Kalaari Capital (April 2026) to expand the agent platform"
+  github_org: nudgebee
+  why_work_here: Agent reliability ("same job the same way every run") is their pitch, which is an evals problem; small Pune team building on Kubernetes.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 4, sector_fit: 5}
+  sources:
+    - https://nudgebee.com
+    - https://nudgebee.com/about
+    - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-nudgebee
+    - https://github.com/nudgebee
+  founders:
+    - name: Rakesh Rajendran
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "NIT Calicut", degree: null, field: null, year: null}
+      past_companies: [Saama, Reliance Retail, Walgreens]
+      interests: []
+      hometown: null
+      bio: NIT Calicut graduate who led delivery and operations at Saama and holds patents in distributed systems.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-nudgebee
+        - https://nudgebee.com/about
+    - name: Shiv Pratap Singh
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: [Saama, Pollux]
+      interests: []
+      hometown: null
+      bio: Ran product-engineering firm Pollux and then led data platform engineering at Saama before co-founding NudgeBee.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-nudgebee
+        - https://nudgebee.com/about
+
+- name: Quash
+  website: https://quashbugs.com
+  domain: quashbugs.com
+  city: Bengaluru
+  sector: AI Testing / QA
+  tags: [qa-agents, mobile-testing, devtools, open-source]
+  stage: seed
+  founded_year: 2023
+  headcount_band: "11-50"
+  yc_batch: null
+  description: Testing platform where AI agents write, run and maintain tests for mobile, web and APIs, alongside an open-source bug-reporting tool.
+  hiring_signal: "Public careers page on Notion linked from site"
+  github_org: Oscorp-HQ
+  why_work_here: Small team building computer-use style QA agents; agent reliability and eval work is central to the product.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 5, sector_fit: 5}
+  sources:
+    - https://quashbugs.com
+    - https://quashbugs.com/company-details
+    - https://entrackr.com/snippets/agentic-ai-startup-quash-raises-pre-seed-round-led-by-arali-ventures-8608038
+    - https://www.marcamoney.com/quash-raises-635000-pre-seed-funding-led-by-arali-ventures/
+    - https://github.com/Oscorp-HQ
+  founders:
+    - name: Ayush Shrivastava
+      role: Founder & CEO (Tech)
+      location: Bengaluru
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Founder and CEO of Quash, leading technology.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://quashbugs.com/company-details
+        - https://entrackr.com/snippets/agentic-ai-startup-quash-raises-pre-seed-round-led-by-arali-ventures-8608038
+    - name: Ameer Hamza
+      role: Co-founder (Product)
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Quash co-founder responsible for product.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://quashbugs.com/company-details
+        - https://www.marcamoney.com/quash-raises-635000-pre-seed-funding-led-by-arali-ventures/
+    - name: Prakhar Shakya
+      role: Co-founder (Growth)
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Quash co-founder responsible for growth.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://quashbugs.com/company-details
+        - https://www.marcamoney.com/quash-raises-635000-pre-seed-funding-led-by-arali-ventures/
+
+- name: Akto
+  website: https://www.akto.io
+  domain: akto.io
+  city: Bengaluru
+  sector: API & AI Security
+  tags: [api-security, ai-agent-security, red-teaming, open-source]
+  stage: seed
+  founded_year: 2022
+  headcount_band: unknown
+  yc_batch: null
+  description: API and agentic-AI security platform that discovers APIs, AI agents and MCP servers, tests them continuously, and adds runtime guardrails.
+  hiring_signal: null
+  github_org: akto-api-security
+  why_work_here: Direct overlap with LLM red-teaming; Bengaluru engineering office securing agents and MCP servers.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 2, accessibility: 4, sector_fit: 5}
+  sources:
+    - https://www.akto.io/about
+    - https://www.akto.io/blog/seed-funding-announcement
+    - https://www.indianstartuptimes.com/?p=27957
+    - https://accel.com/news/our-seed-investment-in-akto-building-the-smoothest-api-security-platform
+    - https://github.com/akto-api-security
+  founders:
+    - name: Ankita Gupta
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Roorkee", degree: "B.Tech", field: null, year: null}
+        - {institution: "Dartmouth College", degree: "MBA", field: null, year: null}
+      past_companies: [VMware, LinkedIn, JP Morgan, CleverTap]
+      interests: []
+      hometown: null
+      bio: IIT Roorkee and Dartmouth MBA graduate who worked at VMware, LinkedIn and JP Morgan and met her co-founder at CleverTap.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://nordicapis.com/speakers/ankita-gupta/
+        - https://accel.com/news/our-seed-investment-in-akto-building-the-smoothest-api-security-platform
+        - https://www.akto.io/about
+    - name: Ankush Jain
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: [Morgan Stanley, CleverTap]
+      interests: []
+      hometown: null
+      bio: Spent about ten years building big-data applications at Morgan Stanley and CleverTap before co-founding Akto.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://techfundingnews.com/palo-alto-based-startup-akto-nets-4-5m-to-protect-apis-from-attacks-and-data-breaches/
+        - https://www.akto.io/about
+
+- name: Hasura (PromptQL)
+  website: https://promptql.io
+  domain: promptql.io
+  city: Bengaluru
+  sector: Data Infra / AI Data Agents
+  tags: [data-access, graphql, ai-agents, open-source]
+  stage: series-c
+  founded_year: 2017
+  headcount_band: "51-200"
+  yc_batch: null
+  description: Maker of the open-source Hasura GraphQL engine, now building PromptQL, an AI agent layer for reliable, permission-aware work over company data.
+  hiring_signal: null
+  github_org: hasura
+  why_work_here: Deep infra pedigree pivoting to dependable AI over enterprise data, which is exactly the eval and reliability problem; large Bengaluru team.
+  rubric: {eng_depth: 5, stage_fit: 2, hiring: 2, accessibility: 2, sector_fit: 4}
+  sources:
+    - https://promptql.io/about
+    - https://www.indianstartuptimes.com/startup-deep-dive/hasura-deep-dive/
+    - https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem
+    - https://github.com/hasura
+  founders:
+    - name: Tanmai Gopal
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Madras", degree: "Dual Degree (B.Tech + M.Tech)", field: "Computer Science", year: null}
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: IIT Madras dual-degree graduate who co-founded Hasura and now leads it as CEO through the PromptQL shift.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem
+        - https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years
+        - https://www.indianstartuptimes.com/startup-deep-dive/hasura-deep-dive/
+    - name: Rajoshi Ghosh
+      role: Co-founder & COO
+      location: null
+      education:
+        - {institution: "National University of Singapore", degree: null, field: "Computational Biology", year: null}
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: NUS computational-biology graduate who began in research before co-founding Hasura.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem
+        - https://www.indianstartuptimes.com/startup-deep-dive/hasura-deep-dive/
+
+- name: Appsmith
+  website: https://www.appsmith.com
+  domain: appsmith.com
+  city: null
+  sector: Low-code / Internal Tools
+  tags: [low-code, internal-tools, open-source, devtools]
+  stage: series-b
+  founded_year: 2019
+  headcount_band: unknown
+  yc_batch: null
+  description: Open-source platform for building internal tools and business apps on top of databases and APIs, available self-hosted or in the cloud.
+  hiring_signal: null
+  github_org: appsmithorg
+  why_work_here: Large, mature open-source codebase with India-origin founders; strong place to learn production engineering, less early-stage.
+  rubric: {eng_depth: 4, stage_fit: 3, hiring: 2, accessibility: 3, sector_fit: 3}
+  sources:
+    - https://www.appsmith.com/about
+    - https://inc42.com/?p=306069
+    - https://morganperry.substack.com/p/devtools-brew-66-building-appsmith
+    - https://github.com/appsmithorg
+  founders:
+    - name: Abhishek Nayak
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "BITS Pilani", degree: null, field: null, year: null}
+      past_companies: [Gharpay, Clink, Accel]
+      interests: []
+      hometown: null
+      bio: BITS Pilani alumnus and serial founder (Gharpay, sold to Delhivery; Clink) who was an entrepreneur-in-residence at Accel before Appsmith.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://morganperry.substack.com/p/devtools-brew-66-building-appsmith
+        - https://www.sacra.com/research/abhishek-nayak-appsmith-open-source-internal-tools
+    - name: Arpit Mohan
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: [CureFit]
+      interests: []
+      hometown: null
+      bio: Backend engineer who worked at CureFit and co-founded two earlier startups with Abhishek Nayak; the Appsmith idea came from his UI-on-database experiments.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.sacra.com/research/abhishek-nayak-appsmith-open-source-internal-tools
+        - https://morganperry.substack.com/p/devtools-brew-66-building-appsmith
+    - name: Nikhil Nandagopal
+      role: Co-founder & CPO
+      location: Bengaluru
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Developer turned product manager and two-time founder who worked on e-commerce logistics, travel and food-delivery products before Appsmith.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.heavybit.com/library/podcasts/jamstack-radio/ep-104-internal-tools-with-nikhil-nandagopal-of-appsmith
+        - https://inc42.com/?p=306069
+
+- name: ToolJet
+  website: https://www.tooljet.com
+  domain: tooljet.com
+  city: null
+  sector: Low-code / Internal Tools
+  tags: [low-code, internal-tools, open-source, ai-app-builder]
+  stage: seed
+  founded_year: 2021
+  headcount_band: "11-50"
+  yc_batch: null
+  description: Open-source low-code platform for building internal tools and workflows, developed mostly by a team in India.
+  hiring_signal: null
+  github_org: ToolJet
+  why_work_here: Founder-led open-source project with most of the team in India; good fit for full-stack plus AI app-builder work.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 2, accessibility: 4, sector_fit: 3}
+  sources:
+    - https://techcrunch.com/2023/02/02/tooljet-an-open-source-low-code-app-builder-wants-to-help-companies-do-more-with-less/
+    - https://blog.tooljet.com/announcing-our-pre-series-a-funding
+    - https://www.starterstory.com/tooljet-breakdown
+    - https://github.com/ToolJet
+  founders:
+    - name: Navaneeth Padanna Kalathil
+      role: Founder & CEO
+      location: Bengaluru
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Solo founder who has coded since 2009, worked as a consultant and developer for enterprise clients, and started several companies before ToolJet.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://echai.ventures/speakers/navaneeth-pk
+        - https://www.starterstory.com/tooljet-breakdown
+        - https://techcrunch.com/2023/02/02/tooljet-an-open-source-low-code-app-builder-wants-to-help-companies-do-more-with-less/
+
+- name: Plane
+  website: https://plane.so
+  domain: plane.so
+  city: Hyderabad
+  sector: Developer Productivity
+  tags: [project-management, open-source, devtools]
+  stage: seed
+  founded_year: 2022
+  headcount_band: unknown
+  yc_batch: null
+  description: Open-source project and issue tracker, a self-hostable alternative to Jira and Linear.
+  hiring_signal: null
+  github_org: makeplane
+  why_work_here: One of India's most-starred open-source projects; small Hyderabad team adding AI features to a widely used tool.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 2, accessibility: 4, sector_fit: 3}
+  sources:
+    - https://plane.so/about
+    - https://inc42.com/buzz/plane-bags-4-mn-to-offer-project-management-solutions-to-firms
+    - https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/
+    - https://github.com/makeplane
+  founders:
+    - name: Vamsi Kurama
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: First built Plane as an internal tool at his consulting company before spinning it out in November 2022.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://inc42.com/buzz/plane-bags-4-mn-to-offer-project-management-solutions-to-firms
+        - https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/
+    - name: Vihar Kurama
+      role: Co-founder & COO
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Co-founder and COO of Plane who pushed for open-sourcing the product.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/
+        - https://inc42.com/buzz/plane-bags-4-mn-to-offer-project-management-solutions-to-firms
+
+- name: SuperTokens
+  website: https://supertokens.com
+  domain: supertokens.com
+  city: null
+  sector: Auth / Developer Tools
+  tags: [authentication, open-source, devtools, security]
+  stage: unknown
+  founded_year: 2019
+  headcount_band: "1-10"
+  yc_batch: S20
+  description: Open-source, modular authentication and session management that can be self-hosted or used as a managed service.
+  hiring_signal: "YC jobs page lists a Solutions Engineer role (US/CA)"
+  github_org: supertokens
+  why_work_here: Tiny team owning a security-critical open-source codebase; good if you want to go deep on auth for apps and agents.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 2, accessibility: 4, sector_fit: 3}
+  sources:
+    - https://www.ycombinator.com/companies/supertokens
+    - https://wellfound.com/company/supertokens
+    - https://github.com/supertokens
+  founders:
+    - name: Advait Ruia
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "Imperial College London", degree: "BEng", field: "Mechanical Engineering", year: null}
+      past_companies: [BLOCKS]
+      interests: []
+      hometown: null
+      bio: Imperial College mechanical engineer who ran the $1.6M Kickstarter for the BLOCKS smartwatch and worked at a consumer-tech VC fund before SuperTokens.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.ycombinator.com/companies/supertokens
+        - https://wellfound.com/company/supertokens
+    - name: Rishabh Poddar
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Co-founded SuperTokens with Advait Ruia in 2019 and has worked on identity and session security for 7+ years.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://startwithidentity.com/experts/rishabh-poddar/
+
+- name: Chatwoot
+  website: https://www.chatwoot.com
+  domain: chatwoot.com
+  city: null
+  sector: Open-source Customer Support
+  tags: [open-source, customer-support, ai-agents, rails]
+  stage: seed
+  founded_year: 2020
+  headcount_band: "11-50"
+  yc_batch: W21
+  description: Open-source, self-hostable customer support platform that unifies email, live chat, WhatsApp and social channels, with AI agent features.
+  hiring_signal: null
+  github_org: chatwoot
+  why_work_here: Lean India-founded open-source team; support AI agents are a direct application of RAG and agent evals.
+  rubric: {eng_depth: 4, stage_fit: 4, hiring: 2, accessibility: 4, sector_fit: 3}
+  sources:
+    - https://www.ycombinator.com/companies/chatwoot
+    - https://www.chatwoot.com/hc/handbook/en/categories/company
+    - https://inc42.com/company/chatwoot/
+    - https://github.com/chatwoot
+  founders:
+    - name: Pranav Raj S
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Started Chatwoot in 2016, shut it down in 2017, then open-sourced it in 2019 and took it through YC W21.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://fossunited.org/blog/interview/in-conversation-with-pranav-raj-s-author-of-chatwoot
+        - https://www.chatwoot.com/hc/handbook/en/categories/company
+        - https://www.ycombinator.com/companies/chatwoot
+    - name: Sojan Jose
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: [Marketfox]
+      interests: []
+      hometown: null
+      bio: Previously co-founded Marketfox (YC W17) before joining Chatwoot as CTO.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.ycombinator.com/companies/chatwoot
+        - https://fossunited.org/blog/interview/in-conversation-with-pranav-raj-s-author-of-chatwoot
+    - name: Nithin David Thomas
+      role: Co-founder (Design)
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: Designer and co-founder who helped add live chat and open-source Chatwoot in 2019.
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://fossunited.org/blog/interview/in-conversation-with-pranav-raj-s-author-of-chatwoot
+        - https://www.chatwoot.com/hc/handbook/en/categories/company
+
+- name: Doctor Droid
+  website: https://drdroid.io
+  domain: drdroid.io
+  city: Bengaluru
+  sector: AI SRE / Incident Response
+  tags: [ai-sre, observability, incident-response, agents, open-source]
+  stage: seed
+  founded_year: 2022
+  headcount_band: "1-10"
+  yc_batch: W23
+  description: "Builds AI agents for platform and infra teams that triage alerts, investigate incidents and suggest or run remediations, connecting to 80+ tools like Kubernetes, Datadog and PagerDuty. Also maintains open-source projects such as PlayBooks for runbook automation."
+  hiring_signal: null
+  github_org: DrDroidLab
+  why_work_here: Eight-person YC team shipping LLM agents that debug production systems, so agent reliability and evals are the core product problem, not a side project.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 2, accessibility: 4, sector_fit: 5}
+  sources: [https://www.ycombinator.com/companies/doctor-droid, https://www.ycombinator.com/companies/drdroid/jobs, https://drdroid.io/, https://github.com/DrDroidLab]
+  founders:
+    - name: Siddarth Jain
+      role: Co-Founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Delhi", degree: null, field: "Electrical Engineering", year: null}
+      past_companies: [Accel, Shadowfax]
+      interests: []
+      hometown: null
+      bio: "Former investor at Accel and data scientist / Chief of Staff at Shadowfax who co-founded Doctor Droid."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.ycombinator.com/companies/doctor-droid]
+    - name: Dipesh Mittal
+      role: Founder & Architect
+      location: null
+      education: []
+      past_companies: [Shadowfax, Labstreet, PayPal]
+      interests: []
+      hometown: null
+      bio: "Software engineer with about a decade of experience across Shadowfax, Labstreet and PayPal before co-founding Doctor Droid."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.ycombinator.com/companies/doctor-droid]
+
+- name: Last9
+  website: https://last9.io
+  domain: last9.io
+  city: Bengaluru
+  sector: Observability
+  tags: [observability, sre, telemetry, devtools]
+  stage: series-a
+  founded_year: 2020
+  headcount_band: unknown
+  yc_batch: null
+  description: "Observability platform that unifies metrics, logs and traces and layers LLM and agent tooling on top to help teams detect, investigate and fix production issues. Engineering is spread across Pune, Bengaluru and the US."
+  hiring_signal: "Series A post says it is hiring in its India hubs and the US (Apr 2022)"
+  github_org: last9
+  why_work_here: High-cardinality telemetry plus LLM-driven investigation is a real infra-meets-agents problem, with Sequoia backing and India engineering hubs.
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 3, accessibility: 3, sector_fit: 4}
+  sources: [https://last9.io/about-us/, https://last9.io/blog/announcing-our-series-a/, https://inc42.com/buzz/last9-raises-11-mn-series-a-round-led-by-sequoia-capital-india, https://entrackr.com/2022/04/last9-raises-11-mn-in-new-round, https://github.com/last9]
+  founders:
+    - name: Nishant Modak
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: []
+      interests: [dev tools]
+      hometown: null
+      bio: "Three-time founder and CEO with around 18 years building software products for engineering teams; co-founded Last9 in 2020."
+      links: {linkedin: null, x: https://x.com/nishantmodak, website: null, github: null}
+      public_email: null
+      sources: [https://last9.io/about-us/, https://last9.io/blog/authors/nishant/, https://inc42.com/buzz/last9-raises-11-mn-series-a-round-led-by-sequoia-capital-india]
+    - name: Kuldeep Dhankar
+      role: Co-founder & CRO
+      location: null
+      education: []
+      past_companies: [CleverTap, Nokia, Microsoft]
+      interests: []
+      hometown: null
+      bio: "SaaS product and sales leader with about 20 years of experience, including CleverTap, Nokia and Microsoft, now co-founder and CRO at Last9."
+      links: {linkedin: https://in.linkedin.com/in/ku1deep, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://last9.io/about-us/]
+
+- name: Keploy
+  website: https://keploy.io
+  domain: keploy.io
+  city: Bengaluru
+  sector: API Testing
+  tags: [api-testing, open-source, ebpf, devtools]
+  stage: unknown
+  founded_year: null
+  headcount_band: unknown
+  yc_batch: null
+  description: "Open-source testing tool that records real API traffic (via eBPF, without code changes) and replays it as test cases with auto-generated mocks. The team is based in Bangalore with a US-registered parent."
+  hiring_signal: "About page lists open Bangalore roles incl. SDE I-III and a Product Manager intern (Dec 2026)"
+  github_org: keploy
+  why_work_here: Popular open-source repo (~20k stars) with Bangalore SDE and intern openings; AI-generated tests are a natural fit for an evals-minded engineer.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 5, accessibility: 5, sector_fit: 3}
+  sources: [https://keploy.io/about, https://testguild.com/podcast/a486-shubham/, https://github.com/keploy]
+  founders:
+    - name: Neha Gupta
+      role: Co-Founder
+      location: null
+      education: []
+      past_companies: [Lenskart, FarEye, CERN]
+      interests: []
+      hometown: null
+      bio: "Former engineer and product manager at Indian startups including Lenskart and FarEye who co-founded Keploy."
+      links: {linkedin: null, x: https://twitter.com/know_neha, website: null, github: null}
+      public_email: null
+      sources: [https://osseu2024.sched.com/speaker/neha65, https://keploy.io/docs/leadership, https://keploy.io/about]
+    - name: Shubham Jain
+      role: Co-Founder
+      location: New Delhi
+      education: []
+      past_companies: [AWS India]
+      interests: []
+      hometown: null
+      bio: "Keploy co-founder and maintainer, previously a consultant at AWS India who led data and platform engineering teams."
+      links: {linkedin: null, x: https://twitter.com/slayerjain, website: null, github: https://github.com/slayerjain}
+      public_email: null
+      sources: [https://testguild.com/podcast/a486-shubham/, https://keploy.io/docs/leadership, https://github.com/slayerjain]
+
+- name: Hoppscotch
+  website: https://hoppscotch.com
+  domain: hoppscotch.com
+  city: Kerala
+  sector: API Development Tools
+  tags: [api-client, open-source, devtools]
+  stage: seed
+  founded_year: 2019
+  headcount_band: unknown
+  yc_batch: null
+  description: "Open-source API development platform (web client, CLI and desktop app) used as a lightweight alternative to Postman. Started in Kerala in 2019 and raised a $3M seed led by OSS Capital."
+  hiring_signal: null
+  github_org: hoppscotch
+  why_work_here: One of India's best-known open-source devtools (80k+ GitHub stars), but careers page says not hiring and the work is API tooling rather than LLM/agents.
+  rubric: {eng_depth: 4, stage_fit: 3, hiring: 1, accessibility: 3, sector_fit: 2}
+  sources: [https://venturebeat.com/business/how-hoppscotch-is-building-an-open-source-api-development-ecosystem, https://dev.to/liyasthomas/how-hoppscotch-is-building-an-open-source-api-development-ecosystem-5cl7, https://hoppscotch.com/careers, https://github.com/hoppscotch]
+  founders:
+    - name: Liyas Thomas
+      role: Founder & CEO
+      location: Kerala, India
+      education:
+        - {institution: null, degree: null, field: "Computer Science Engineering", year: 2019}
+      past_companies: [Zartek]
+      interests: [open source]
+      hometown: Kerala
+      bio: "Self-taught developer from Kerala who built Hoppscotch (originally Postwoman) after testing APIs at early-stage startup Zartek."
+      links: {linkedin: null, x: null, website: https://liyasthomas.com, github: https://github.com/liyasthomas}
+      public_email: null
+      sources: [https://www.github.com/readme/stories/liyas-thomas, https://dev.to/liyasthomas/how-hoppscotch-is-building-an-open-source-api-development-ecosystem-5cl7, https://github.com/liyasthomas]
+
+- name: CodeRabbit
+  website: https://www.coderabbit.ai
+  domain: coderabbit.ai
+  city: Bengaluru
+  sector: AI Code Review
+  tags: [ai-code-review, llm-apps, devtools, agents]
+  stage: series-b
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: "AI code review platform that reviews pull requests, triages and summarizes changes, and runs security scans across GitHub and GitLab. Bay Area HQ with an India office in Bangalore."
+  hiring_signal: "Careers page links an active Ashby job board (Dec 2026)"
+  github_org: coderabbitai
+  why_work_here: Production LLM code review at huge scale is a pure applied-LLM/evals problem, though it is a later-stage, US-headquartered company and harder to get into.
+  rubric: {eng_depth: 5, stage_fit: 3, hiring: 3, accessibility: 2, sector_fit: 5}
+  sources: [https://coderabbit.ai/about, https://www.coderabbit.ai/careers, https://techcrunch.com/2024/08/15/coderabbit-raises-16m-to-bring-ai-to-code-reviews, https://finance.yahoo.com/news/coderabbit-raises-60m-valuing-2-190000807.html, https://github.com/coderabbitai]
+  founders:
+    - name: Harjot Gill
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: [Nutanix, Netsil, FluxNinja]
+      interests: []
+      hometown: null
+      bio: "Repeat founder who sold Netsil to Nutanix in 2018, later co-founded FluxNinja, and started CodeRabbit in early 2023."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://techcrunch.com/2024/08/15/coderabbit-raises-16m-to-bring-ai-to-code-reviews, https://finance.yahoo.com/news/coderabbit-raises-60m-valuing-2-190000807.html]
+    - name: Gur Singh
+      role: Co-founder
+      location: null
+      education: []
+      past_companies: [Alegeus]
+      interests: []
+      hometown: null
+      bio: "CodeRabbit co-founder who previously led development teams at healthcare payments platform Alegeus."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://techcrunch.com/2024/08/15/coderabbit-raises-16m-to-bring-ai-to-code-reviews]
+
+- name: Facets.cloud
+  website: https://www.facets.cloud
+  domain: facets.cloud
+  city: Bengaluru
+  sector: Platform Engineering
+  tags: [platform-engineering, devops, infrastructure-as-code, ai-agents]
+  stage: seed
+  founded_year: 2021
+  headcount_band: unknown
+  yc_batch: null
+  description: "Infrastructure delivery platform where teams (and their AI coding agents) describe software needs in a single blueprint that Facets turns into reviewed Terraform and Helm in their own cloud. Built by former Capillary Technologies engineering leaders."
+  hiring_signal: "Company page says it is hiring engineers; roles posted on Wellfound (Dec 2026)"
+  github_org: Facets-cloud
+  why_work_here: Small IIT KGP-founded infra team now actively shipping agent tooling (Claude Code/Codex plugins, CLIs), so infra depth plus hands-on agent work.
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 4, sector_fit: 4}
+  sources: [https://www.facets.cloud/company, https://www.facets.cloud/blog/facets-4mn-seed-funding-the-founding-story-and-the-road-ahead, https://inc42.com/buzz/facets-cloud-4-mn-offer-infra-management-enterprises, https://github.com/Facets-cloud]
+  founders:
+    - name: Pravanjan Choudhury
+      role: Co-Founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [Capillary Technologies]
+      interests: []
+      hometown: null
+      bio: "Former CTO of Capillary Technologies who co-founded Facets after a decade there dealing with DevOps scaling pain."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.facets.cloud/company, https://www.facets.cloud/blog/facets-4mn-seed-funding-the-founding-story-and-the-road-ahead, https://inc42.com/buzz/facets-cloud-4-mn-offer-infra-management-enterprises]
+    - name: Anshul Sao
+      role: Co-Founder & CTO
+      location: null
+      education:
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [Capillary Technologies]
+      interests: []
+      hometown: null
+      bio: "Former Chief Architect at Capillary Technologies who leads Facets' technical approach to platform engineering."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.facets.cloud/company, https://inc42.com/buzz/facets-cloud-4-mn-offer-infra-management-enterprises]
+    - name: Rohit Raveendran
+      role: Co-Founder & VP Engineering
+      location: null
+      education:
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [Capillary Technologies]
+      interests: []
+      hometown: null
+      bio: "Former Principal Architect at Capillary Technologies who now leads system architecture and engineering at Facets."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.facets.cloud/company, https://inc42.com/buzz/facets-cloud-4-mn-offer-infra-management-enterprises]
+
+- name: e6data
+  website: https://www.e6data.com
+  domain: e6data.com
+  city: Bengaluru
+  sector: Data Infrastructure
+  tags: [lakehouse, sql-engine, data-infra, distributed-systems]
+  stage: series-a
+  founded_year: 2021
+  headcount_band: "51-200"
+  yc_batch: null
+  description: "Lakehouse compute engine for SQL analytics and AI workloads that runs on existing data without migration, aiming for higher performance and lower cost than incumbent engines. Operates from California and Bengaluru."
+  hiring_signal: "Series A funds earmarked for scaling hiring; careers page links a Zoho job board"
+  github_org: e6data
+  why_work_here: Deep distributed-systems/query-engine work with Accel backing; strong infra learning, but less direct LLM/agents focus.
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 3, accessibility: 3, sector_fit: 2}
+  sources: [https://www.e6data.com/about-us, https://www.e6data.com/careers, https://entrackr.com/2024/09/e6data-raises-10-mn-in-series-a-round-led-by-accel, https://india.entrepreneur.com/news-and-trends/accel-and-beenext-back-data-intelligence-platform-e6data/480021, https://github.com/e6data]
+  founders:
+    - name: Vishnu Vasanth
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: "Co-founder and CEO of e6data, which he started in 2021."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources: [https://www.e6data.com/about-us, https://india.entrepreneur.com/news-and-trends/accel-and-beenext-back-data-intelligence-platform-e6data/480021]
+
+- name: Repello AI
+  website: https://repello.ai
+  domain: repello.ai
+  city: Bengaluru
+  sector: AI Security
+  tags: [ai-red-teaming, llm-guardrails, agent-security, ai-security]
+  stage: seed
+  founded_year: 2024
+  headcount_band: unknown
+  yc_batch: null
+  description: "Enterprise AI security platform that discovers AI assets, runs automated red-teaming against GenAI apps and agents (ARTEMIS), and enforces runtime guardrails against prompt injection and data leaks."
+  hiring_signal: "About page says they are looking for engineers, researchers, designers and operators (Dec 2026)"
+  github_org: Repello-AI
+  why_work_here: "Direct match for LLM red-teaming experience; small seed team whose open-source tools (Agent-Wiz threat-models LangGraph agents) sit right in your stack."
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 3, accessibility: 4, sector_fit: 5}
+  sources:
+    - https://repello.ai
+    - https://repello.ai/about-us
+    - https://india.entrepreneur.com/news-and-trends/repello-ai-raises-usd-12-million-seed-round-launches/493191
+    - https://analyticsindiamag.com/ai-news-updates/repello-ai-secures-1-2m-to-automate-red-teaming-and-ai-guardrails/
+    - https://indianstartupnews.com/funding/ai-security-startup-repello-ai-raises-12-million-in-a-seed-funding-round-led-by-venture-highway-others-9358019
+    - https://github.com/Repello-AI
+  founders:
+    - name: Aryaman Behera
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Roorkee", degree: null, field: null, year: null}
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: "IIT Roorkee alumnus who co-founded Repello AI in 2024 and leads strategy, go-to-market and customer relationships."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://repello.ai/about-us
+        - https://india.entrepreneur.com/news-and-trends/repello-ai-raises-usd-12-million-seed-round-launches/493191
+        - https://cxotoday.com/media-coverage/repello-ai-raises-1-2-million-to-advance-red-teaming-and-safeguard-genai-systems/
+    - name: Naman Mishra
+      role: Co-founder & CTO
+      location: null
+      education:
+        - {institution: "IIT Roorkee", degree: null, field: null, year: null}
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: "IIT Roorkee alumnus and Repello AI co-founder who leads product vision and engineering."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://repello.ai/about-us
+        - https://india.entrepreneur.com/news-and-trends/repello-ai-raises-usd-12-million-seed-round-launches/493191
+        - https://www.ciol.com/funding-acquistion-merger/repello-ai-raises-12-million-to-advance-red-teaming-and-secure-genai-applications-9359692
+
+- name: Composio
+  website: https://composio.dev
+  domain: composio.dev
+  city: Bengaluru
+  sector: Agent Infrastructure
+  tags: [agent-tooling, integrations, llm-infra, mcp]
+  stage: series-a
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: "Integration and auth layer that lets AI agents call thousands of third-party apps (Gmail, Slack, GitHub, Salesforce) without custom connectors, plus a shared skill/learning layer across agents."
+  hiring_signal: "Ashby board lists Bangalore roles incl. 'Member Technical Staff - Applied AI Engineer' and a Product Ops Intern (Dec 2026)"
+  github_org: ComposioHQ
+  why_work_here: "Tool-calling infra is the plumbing of every LangGraph agent you build; well-funded team with an active Bangalore engineering hiring track."
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 4, accessibility: 3, sector_fit: 5}
+  sources:
+    - https://composio.dev
+    - https://india.entrepreneur.com/news-and-trends/composio-raises-usd-25-mn-from-lightspeed-to-advance/494938
+    - https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/
+    - https://jobs.ashbyhq.com/composio
+    - https://github.com/ComposioHQ
+  founders:
+    - name: Soham Ganatra
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "IIT Bombay", degree: null, field: null, year: 2017}
+      past_companies: []
+      interests: []
+      hometown: null
+      bio: "IIT Bombay alumnus with a background as a founding engineer and technical product manager who co-founded Composio in 2023 with his former roommate Karan Vaidya."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/
+        - https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/
+        - https://india.entrepreneur.com/news-and-trends/composio-raises-usd-25-mn-from-lightspeed-to-advance/494938
+    - name: Karan Vaidya
+      role: Co-founder
+      location: null
+      education:
+        - {institution: "IIT Bombay", degree: null, field: null, year: 2017}
+      past_companies: [Rubrik, Nirvana Insurance]
+      interests: []
+      hometown: null
+      bio: "IIT Bombay 2017 graduate who worked at Rubrik and Nirvana Insurance before co-founding Composio."
+      links: {linkedin: "https://linkedin.com/in/kaavee315", x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/
+        - https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/
+
+- name: Scalekit
+  website: https://www.scalekit.com
+  domain: scalekit.com
+  city: Bengaluru
+  sector: Auth for Agents
+  tags: [agent-auth, mcp, identity, devtools]
+  stage: seed
+  founded_year: 2023
+  headcount_band: "11-50"
+  yc_batch: null
+  description: "Authentication stack for SaaS and AI agents, covering SSO/SCIM for humans plus OAuth for MCP servers and an MCP gateway that manages per-user credentials and scoped tool access for agents."
+  hiring_signal: null
+  github_org: scalekit-inc
+  why_work_here: "Agent identity and MCP auth is an unsolved security problem next to your red-teaming interest; ~25-person seed team means real ownership."
+  rubric: {eng_depth: 4, stage_fit: 5, hiring: 2, accessibility: 4, sector_fit: 4}
+  sources:
+    - https://www.scalekit.com/
+    - https://www.scalekit.com/legal/privacy-policy
+    - https://inc42.com/buzz/scalekit-nets-5-5-mn-to-bolster-its-authentication-stack-for-ai-apps
+    - https://inc42.com/company/scalekit/
+    - https://www.indianstartuptimes.com/investment/scalekit-raises-5-5m-seed-round-to-power-authentication-for-ai-native-apps/
+    - https://www.z47.com/news/scalekit-raises-5-5m-to-launch-authentication-stack-for-ai-agents
+    - https://github.com/scalekit-inc
+  founders:
+    - name: Satya Devarakonda
+      role: Co-founder & CEO
+      location: null
+      education: []
+      past_companies: [Freshworks]
+      interests: []
+      hometown: null
+      bio: "Former Freshworks executive who co-founded Scalekit in 2023 with ex-Freshworks engineers who built its internal auth platform."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://inc42.com/buzz/scalekit-nets-5-5-mn-to-bolster-its-authentication-stack-for-ai-apps
+        - https://www.indianstartuptimes.com/investment/scalekit-raises-5-5m-seed-round-to-power-authentication-for-ai-native-apps/
+    - name: Ravi Madabhushi
+      role: Co-founder & CTO
+      location: null
+      education: []
+      past_companies: [Freshworks]
+      interests: []
+      hometown: null
+      bio: "Scalekit CTO who previously helped scale authentication for 50,000+ businesses at Freshworks."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.z47.com/news/scalekit-raises-5-5m-to-launch-authentication-stack-for-ai-agents
+        - https://itbrief.com.au/story/scalekit-raises-usd-5-5m-to-secure-ai-agents-in-enterprise-it
+
+- name: TrueFoundry
+  website: https://www.truefoundry.com
+  domain: truefoundry.com
+  city: Bengaluru
+  sector: ML/LLM Infra
+  tags: [mlops, llm-infra, kubernetes, ai-gateway]
+  stage: series-a
+  founded_year: 2021
+  headcount_band: unknown
+  yc_batch: null
+  description: "Kubernetes-based platform for enterprises to deploy, scale and monitor ML and LLM workloads across clouds or on-prem, with AI-driven autoscaling of GPU and memory resources."
+  hiring_signal: "Careers page says actively hiring across multiple functions; Bengaluru and San Jose offices (Dec 2026)"
+  github_org: truefoundry
+  why_work_here: "Ex-Meta infra founders and a Bengaluru team serving NVIDIA-scale customers; good place to learn how LLM apps actually run in production."
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 3, accessibility: 3, sector_fit: 4}
+  sources:
+    - https://www.truefoundry.com/careers
+    - https://techcrunch.com/2025/02/06/intel-capital-fuels-truefoundrys-19m-funding-to-help-boost-ai-deployments-at-scale/
+    - https://www.truefoundry.com/blog/announcing-our-19m-series-a-scaling-ai-deployment-with-autonomous-agents-on-autopilot
+    - https://github.com/truefoundry
+  founders:
+    - name: Nikunj Bajaj
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "UC Berkeley", degree: "Master's", field: "Computer Science", year: null}
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [Meta]
+      interests: []
+      hometown: null
+      bio: "Led machine learning for a flagship Facebook conversational AI product before co-founding TrueFoundry with IIT Kharagpur friends."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.truefoundry.com/careers
+        - https://techcrunch.com/2025/02/06/intel-capital-fuels-truefoundrys-19m-funding-to-help-boost-ai-deployments-at-scale/
+    - name: Abhishek Choudhary
+      role: Co-founder & CTO
+      location: null
+      education:
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [Meta]
+      interests: []
+      hometown: null
+      bio: "Rose to Senior Staff Engineer in infrastructure at Meta before co-founding TrueFoundry."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.truefoundry.com/careers
+        - https://techcrunch.com/2025/02/06/intel-capital-fuels-truefoundrys-19m-funding-to-help-boost-ai-deployments-at-scale/
+    - name: Anuraag Gutgutia
+      role: Co-founder & COO
+      location: null
+      education:
+        - {institution: "IIT Kharagpur", degree: null, field: null, year: null}
+      past_companies: [WorldQuant]
+      interests: []
+      hometown: null
+      bio: "Former VP of Portfolio Management at WorldQuant who co-founded TrueFoundry with his IIT Kharagpur batchmates."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://www.truefoundry.com/careers
+        - https://techcrunch.com/2025/02/06/intel-capital-fuels-truefoundrys-19m-funding-to-help-boost-ai-deployments-at-scale/
+
+- name: Simplismart
+  website: https://simplismart.ai
+  domain: simplismart.ai
+  city: Bengaluru
+  sector: Inference Infra
+  tags: [inference, mlops, llm-infra, gpu-optimization]
+  stage: series-a
+  founded_year: 2022
+  headcount_band: unknown
+  yc_batch: null
+  description: "Inference and deployment platform for open-source and custom models, with an optimized inference engine and declarative fine-tune/deploy/observe workflows on its cloud, a customer VPC or on-prem."
+  hiring_signal: null
+  github_org: simpli-smart
+  why_work_here: "Low-level inference speed work (tokens/sec, GPU efficiency) would round out an applied-LLM profile with systems depth; small Bengaluru team."
+  rubric: {eng_depth: 5, stage_fit: 4, hiring: 2, accessibility: 3, sector_fit: 3}
+  sources:
+    - https://simplismart.ai
+    - https://entrackr.com/2024/10/saas-startup-simplismart-raises-7-mn-in-series-a-funding
+    - https://yourstory.com/2024/10/simplismart-bags-7-million-series-a-funding-round-led-by-accel
+    - https://analyticsindiamag.com/ai-news-updates/ex-oracle-and-google-engineers-ai-startup-raises-7-mn-funding-from-accel/
+    - https://github.com/simpli-smart
+  founders:
+    - name: Amritanshu Jain
+      role: Co-founder & CEO
+      location: null
+      education:
+        - {institution: "BITS Pilani", degree: null, field: null, year: null}
+      past_companies: [Oracle]
+      interests: []
+      hometown: Delhi
+      bio: "Worked on cloud infrastructure and language services at Oracle Cloud before co-founding Simplismart in 2022 with his former roommate Devansh Ghatak."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://analyticsindiamag.com/ai-news-updates/ex-oracle-and-google-engineers-ai-startup-raises-7-mn-funding-from-accel/
+        - https://www.bits-pilani.ac.in/the-journey-of-the-creators-of-simplismart/
+    - name: Devansh Ghatak
+      role: Co-founder
+      location: null
+      education: []
+      past_companies: [Google]
+      interests: []
+      hometown: null
+      bio: "Search-algorithms engineer formerly at Google Search who co-founded Simplismart."
+      links: {linkedin: null, x: null, website: null, github: null}
+      public_email: null
+      sources:
+        - https://analyticsindiamag.com/ai-news-updates/ex-oracle-and-google-engineers-ai-startup-raises-7-mn-funding-from-accel/
+        - https://www.bits-pilani.ac.in/the-journey-of-the-creators-of-simplismart/

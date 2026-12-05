@@ -1,0 +1,2092 @@
+- name: Bolna
+  website: https://www.bolna.ai
+  domain: bolna.ai
+  city: Bengaluru
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - orchestration
+  - indic-languages
+  - open-source
+  stage: seed
+  founded_year: 2024
+  headcount_band: 11-50
+  yc_batch: F25
+  description: Model-agnostic orchestration layer for building and running voice AI agents tuned to Indian calling conditions such as code-mixed speech and noisy lines. Used for sales, support, collections and recruiting calls.
+  hiring_signal: 'TechCrunch (Jan 2026): plans to add 2-3 forward-deployed engineers per month after $6.3M seed'
+  github_org: bolna-ai
+  why_work_here: Open-source voice agent stack (bolna repo ~840 stars) with thousands of paying customers; hands-on latency, reliability and eval problems in production voice agents.
+  rubric:
+    eng_depth: 5
+    stage_fit: 5
+    hiring: 4
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://www.ycombinator.com/companies/bolna-ai
+  - https://www.ycombinator.com/companies/bolna-ai/jobs
+  - https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/
+  - https://inc42.com/startups/how-bolna-ai-is-helping-enterprises-to-win-the-voice-ai-race/
+  - https://github.com/bolna-ai
+  founders:
+  - name: Maitreya Wagh
+    role: Co-founder & CEO
+    location: Bengaluru
+    education:
+    - institution: IIT Delhi
+      degree: null
+      field: null
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Engineer turned management consultant who co-founded Bolna to build voice AI orchestration for India.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/bolna-ai
+    - https://inc42.com/startups/how-bolna-ai-is-helping-enterprises-to-win-the-voice-ai-race/
+  - name: Prateek Sachan
+    role: Co-founder & CTO
+    location: Bengaluru
+    education:
+    - institution: IIT Delhi
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Zomato
+    - Tata 1mg
+    - BrowserStack
+    - Atlassian
+    interests: []
+    hometown: null
+    bio: Engineer who previously built and scaled systems at Zomato, Tata 1mg, BrowserStack and Atlassian before co-founding Bolna.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/bolna-ai
+    - https://inc42.com/startups/how-bolna-ai-is-helping-enterprises-to-win-the-voice-ai-race/
+- name: SuperKalam
+  website: https://superkalam.com
+  domain: superkalam.com
+  city: Bengaluru
+  sector: AI Edtech
+  tags:
+  - edtech
+  - ai-tutor
+  - answer-evaluation
+  - consumer-ai
+  stage: seed
+  founded_year: 2023
+  headcount_band: 11-50
+  yc_batch: W23
+  description: AI mentor app for UPSC civil services aspirants, offering doubt resolution, MCQ practice and automated evaluation of written Mains answers.
+  hiring_signal: YC jobs page lists 5 open roles incl. backend and React Native (internship) (Dec 2026)
+  github_org: null
+  why_work_here: Automated long-form answer grading is an LLM-as-judge problem in production; small YC team that lists internships.
+  rubric:
+    eng_depth: 3
+    stage_fit: 5
+    hiring: 5
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://ycombinator.com/companies/superkalam
+  - https://superkalam.com
+  - https://inc42.com/buzz/superkalam-raises-2-mn-to-enhance-its-ai-led-educational-platform
+  founders:
+  - name: Vimal Singh Rathore
+    role: Founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - Unacademy
+    - Coursavy
+    - qoohoo
+    interests: []
+    hometown: null
+    bio: Founding team member and growth lead at Unacademy who later built UPSC-prep startup Coursavy (acquired by Unacademy) before starting SuperKalam.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://ycombinator.com/companies/superkalam
+    - https://www.bits-pilani.ac.in/qoohoo-empowering-creators/
+  - name: Aseem Gupta
+    role: Founder & CTO
+    location: Bengaluru
+    education:
+    - institution: BITS Pilani
+      degree: null
+      field: null
+      year: 2011
+    past_companies:
+    - Razorpay
+    - Stayzilla
+    - qoohoo
+    interests: []
+    hometown: null
+    bio: Early Razorpay engineer and founder of creator platform qoohoo who leads engineering at SuperKalam.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://ycombinator.com/companies/superkalam
+    - https://www.bits-pilani.ac.in/qoohoo-empowering-creators/
+- name: Karta AI
+  website: https://getkarta.ai
+  domain: getkarta.ai
+  city: Bengaluru
+  sector: Voice AI (BFSI)
+  tags:
+  - voice-agents
+  - bfsi
+  - customer-support
+  - vertical-ai
+  stage: seed
+  founded_year: 2024
+  headcount_band: unknown
+  yc_batch: null
+  description: Voice-first AI agents that resolve complex, multi-step inbound customer calls for banks, lenders, fintechs and insurers, across 25+ languages.
+  hiring_signal: Oct 2026 $3M seed earmarked partly for growing engineering team
+  github_org: null
+  why_work_here: Agents that take real actions across bank backend systems on live calls; fresh seed money and ex-Razorpay founders.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 3
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://getkarta.ai
+  - https://inc42.com/buzz/karta-ai-raises-3-mn-to-automate-inbound-calls-for-bfsi-players/
+  - https://analyticsindiamag.com/ai-news/karta-ai-raises-3-million-in-seed-funding-to-automate-complex-banking-calls
+  - https://openthemagazine.com/business/karta-ai-raises-3-million-can-voice-ai-fix-indias-bank-helplines
+  founders:
+  - name: Vijaypal Singh
+    role: Co-founder & CEO
+    location: Bengaluru
+    education:
+    - institution: IIT Bombay
+      degree: null
+      field: null
+      year: null
+    - institution: IIM Ahmedabad
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Razorpay
+    - Practo
+    interests: []
+    hometown: null
+    bio: Former Razorpay product director who worked on internal AI automation there before co-founding Karta AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/karta-ai-raises-3-mn-to-automate-inbound-calls-for-bfsi-players/
+    - https://www.ai-market-watch.com/company/karta-ai
+  - name: Abhishek Kushwaha
+    role: Co-founder
+    location: Bengaluru
+    education: []
+    past_companies:
+    - Razorpay
+    interests: []
+    hometown: null
+    bio: Former Razorpay executive who co-founded Karta AI after working on internal AI automation at Razorpay.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/karta-ai-raises-3-mn-to-automate-inbound-calls-for-bfsi-players/
+    - https://analyticsindiamag.com/ai-news/karta-ai-raises-3-million-in-seed-funding-to-automate-complex-banking-calls
+- name: CraftifAI
+  website: https://craftifai.com
+  domain: craftifai.com
+  city: Bengaluru
+  sector: AI for Embedded Systems
+  tags:
+  - agentic-ai
+  - embedded-systems
+  - edge-ai
+  - code-generation
+  stage: seed
+  founded_year: 2025
+  headcount_band: 11-50
+  yc_batch: null
+  description: Multi-agent platform that generates and ports embedded and edge-AI software (firmware, vision pipelines, model deployment) across chips for robotics and IoT teams.
+  hiring_signal: Feb 2026 $3M seed to expand engineering and GTM teams
+  github_org: null
+  why_work_here: Agentic code generation where outputs must actually run on hardware; ~40-person R&D-heavy team.
+  rubric:
+    eng_depth: 5
+    stage_fit: 5
+    hiring: 3
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://craftifai.com
+  - https://entrackr.com/snippets/craftifai-secures-3-mn-in-seed-round-led-by-ankur-capital-11121741
+  - https://yourstory.com/2026/10/tech30-craftifai-agentic-ai-software-development-physical-devices
+  - https://www.uplers.com/article/founder-story-craftifai/
+  founders:
+  - name: Pratik Sharda
+    role: Co-founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - PhonePe
+    interests: []
+    hometown: null
+    bio: Previously led payment-devices and hardware product development at PhonePe before co-founding CraftifAI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2026/10/tech30-craftifai-agentic-ai-software-development-physical-devices
+    - https://www.uplers.com/article/founder-story-craftifai/
+  - name: Yashwant Dagar
+    role: Co-founder
+    location: Bengaluru
+    education: []
+    past_companies:
+    - AMD
+    - Xilinx
+    - SiMa.ai
+    interests: []
+    hometown: null
+    bio: Former system architect at AMD (Xilinx) and SiMa.ai who co-founded CraftifAI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.uplers.com/article/founder-story-craftifai/
+- name: H2LooP
+  website: https://www.h2loop.ai
+  domain: h2loop.ai
+  city: Bengaluru
+  sector: AI for Embedded Systems
+  tags:
+  - small-language-models
+  - embedded-systems
+  - code-generation
+  - knowledge-graph
+  stage: seed
+  founded_year: 2025
+  headcount_band: unknown
+  yc_batch: null
+  description: Builds domain-specific small coding models plus a hardware-aware knowledge graph and verification layer to help engineers write and debug embedded/firmware code, deployable on-prem or air-gapped.
+  hiring_signal: Website has an open careers section (Dec 2026)
+  github_org: null
+  why_work_here: Trains its own small code models with a verification layer; ex-Google founder and deep systems focus.
+  rubric:
+    eng_depth: 5
+    stage_fit: 5
+    hiring: 3
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://www.h2loop.ai
+  - https://yourstory.com/2026/07/h2loop-ai-embedded-software-coding
+  - https://inc42.com/buzz/h2loop-secures-2-mn-to-scale-ai-platform-for-embedded-systems/
+  founders:
+  - name: Sairanjan Mishra
+    role: Co-founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - Philips
+    - Toshiba
+    - Cisco
+    - Bosch
+    - YoBulk
+    interests: []
+    hometown: null
+    bio: Systems software engineer with 15+ years at Philips, Toshiba, Cisco and Bosch, and previously founder of YoBulk.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2026/07/h2loop-ai-embedded-software-coding
+    - https://inc42.com/buzz/h2loop-secures-2-mn-to-scale-ai-platform-for-embedded-systems/
+  - name: Pulkit Agrawal
+    role: Co-founder & CTO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - Google
+    - Pictogen
+    interests: []
+    hometown: null
+    bio: Spent about a decade at Google on low-level software and previously founded Pictogen.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2026/07/h2loop-ai-embedded-software-coding
+    - https://inc42.com/buzz/h2loop-secures-2-mn-to-scale-ai-platform-for-embedded-systems/
+- name: SuperBryn
+  website: https://www.superbryn.com
+  domain: superbryn.com
+  city: Bengaluru
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - evals
+  - observability
+  - speech
+  stage: pre-seed
+  founded_year: 2025
+  headcount_band: unknown
+  yc_batch: null
+  description: Reliability layer for enterprise voice agents that stress-tests them before launch, monitors live calls to localise failures (STT, LLM, TTS, infra) and feeds fixes back.
+  hiring_signal: Dec 2025 pre-seed to expand engineering team
+  github_org: null
+  why_work_here: Directly matches LLM evals and red-teaming experience applied to voice agents; speech-research CTO (IIT Madras PhD).
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 3
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://www.superbryn.com
+  - https://yourstory.com/2025/12/voice-ai-startup-superbryn-raises-funds-from-kalaari-capitals-cxxo
+  - https://cxxo.kalaari.com/insights/why-we-invested-in-superbryn
+  - https://www.healthcareexecutive.in/blog/ai-has-been-missing
+  founders:
+  - name: Nikkitha Shanker
+    role: Co-founder & CEO
+    location: null
+    education:
+    - institution: NIT Calicut
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Shoppre
+    interests: []
+    hometown: Kerala
+    bio: Second-time founder who previously co-founded and bootstrapped cross-border e-commerce platform Shoppre.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://cxxo.kalaari.com/insights/why-we-invested-in-superbryn
+    - https://www.healthcareexecutive.in/blog/ai-has-been-missing
+  - name: Neethu Mariam Joy
+    role: Co-founder & CTO
+    location: null
+    education:
+    - institution: IIT Madras
+      degree: PhD
+      field: null
+      year: 2018
+    - institution: King's College London
+      degree: Postdoc
+      field: null
+      year: null
+    past_companies:
+    - ZS Associates
+    - Uniphore
+    interests: []
+    hometown: Kerala
+    bio: Speech recognition researcher with IEEE/INTERSPEECH publications who worked on enterprise NLP at ZS Associates and Uniphore.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.superbryn.com
+    - https://cxxo.kalaari.com/insights/why-we-invested-in-superbryn
+    - https://www.healthcareexecutive.in/blog/ai-has-been-missing
+- name: Arrowhead
+  website: https://arrowhead.ai
+  domain: arrowhead.ai
+  city: Bengaluru
+  sector: Voice AI (BFSI)
+  tags:
+  - voice-agents
+  - bfsi
+  - sales-automation
+  - vertical-ai
+  stage: seed
+  founded_year: 2022
+  headcount_band: unknown
+  yc_batch: null
+  description: Voice AI agents that run long, complex sales and support conversations for banks, NBFCs and fintechs (e.g., loan, mutual fund and FD sales), having started as a sales-call intelligence tool.
+  hiring_signal: Jan 2026 $3M seed (Stellaris) to grow AI, engineering and GTM teams
+  github_org: null
+  why_work_here: Conversion-critical sales voice agents with 50+ BFSI clients; engineering-led by an ex-big-tech CTO.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 3
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://www.arrowhead.team
+  - https://entrackr.com/snippets/voice-ai-startup-arrowhead-raises-3-mn-in-seed-round-led-by-stellaris-10977766
+  - https://inc42.com/startups/how-arrowhead-is-using-voice-ai-to-fix-the-gaps-in-enterprise-sales-and-support/
+  founders:
+  - name: Devyani Gupta
+    role: Co-founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - BCG
+    interests: []
+    hometown: null
+    bio: Former BCG consultant who co-founded Arrowhead in 2022.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/how-arrowhead-is-using-voice-ai-to-fix-the-gaps-in-enterprise-sales-and-support/
+  - name: Vengadanathan Srinivasan
+    role: Co-founder & CTO
+    location: Bengaluru
+    education: []
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Co-founder and CTO of Arrowhead.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/how-arrowhead-is-using-voice-ai-to-fix-the-gaps-in-enterprise-sales-and-support/
+    - https://entrackr.com/snippets/voice-ai-startup-arrowhead-raises-3-mn-in-seed-round-led-by-stellaris-10977766
+- name: HireBound
+  website: https://hirebound.io
+  domain: hirebound.io
+  city: Bengaluru
+  sector: AI Recruiting
+  tags:
+  - recruiting
+  - ai-agents
+  - hr-tech
+  - voice-agents
+  stage: seed
+  founded_year: 2024
+  headcount_band: 11-50
+  yc_batch: null
+  description: Agentic recruiting platform whose AI recruiter sources, engages (WhatsApp, email, voice), screens and schedules candidates for staffing firms and enterprise talent teams.
+  hiring_signal: Feb 2026 $2M seed to hire across sales, delivery and engineering
+  github_org: null
+  why_work_here: Multi-channel recruiting agents in production at 200+ orgs; small ~15-person team where an agents engineer owns a lot.
+  rubric:
+    eng_depth: 3
+    stage_fit: 5
+    hiring: 4
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://hirebound.io
+  - https://inc42.com/?p=550179
+  - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-hirebound
+  - https://careers.antler.co/companies/hirebound
+  founders:
+  - name: Sharad Vij
+    role: Co-founder & CEO
+    location: null
+    education: []
+    past_companies:
+    - LinkedIn
+    - Mettl
+    - Naukri
+    interests: []
+    hometown: null
+    bio: Recruitment and HR-tech operator who spent about eight years at LinkedIn India and earlier worked at Mettl and Naukri.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-hirebound
+    - https://india.antler.co/blog/investing-in-hirebound-making-hr-more-human-with-the-help-of-ai
+  - name: Kumar Vikramaditya
+    role: Co-founder & CTO
+    location: null
+    education: []
+    past_companies:
+    - Zuma
+    interests: []
+    hometown: null
+    bio: Two-time founder and software engineer with 10+ years experience, previously first engineer at YC-backed Zuma.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-hirebound
+    - https://india.antler.co/blog/investing-in-hirebound-making-hr-more-human-with-the-help-of-ai
+- name: RagaAI
+  website: https://raga.ai
+  domain: raga.ai
+  city: San Francisco
+  sector: AI Agents / AI Testing
+  tags:
+  - ai-testing
+  - llm-evals
+  - healthcare-agents
+  stage: seed
+  founded_year: 2022
+  headcount_band: 11-50
+  yc_batch: null
+  description: Started as an automated testing and evaluation platform for AI systems (300+ tests for drift, bias, robustness); its website now leads with Ivy, AI agents for specialty clinics. Founded by an ex-NVIDIA/Ola Electric leader, with India among its stated expansion markets.
+  hiring_signal: null
+  github_org: raga-ai-hub
+  why_work_here: Built a widely starred open-source agent-eval SDK (RagaAI-Catalyst) and appears to be moving into vertical healthcare agents, a direct fit for an evals-plus-agents profile; check the current direction before reaching out.
+  rubric:
+    eng_depth: 4
+    stage_fit: 4
+    hiring: 2
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://inc42.com/buzz/ragaai-bags-4-7-mn-to-offer-ai-use-case-testing-solutions
+  - https://yourstory.com/2024/01/former-nvidia-and-ola-executive-led-ragaai-secures-funding
+  - https://raga.ai
+  - https://github.com/raga-ai-hub
+  founders:
+  - name: Gaurav Agarwal
+    role: Founder & CEO
+    location: null
+    education:
+    - institution: IIT Kanpur
+      degree: B.Tech
+      field: null
+      year: null
+    - institution: University of Maryland
+      degree: MS
+      field: Computer Vision
+      year: null
+    - institution: University of Texas at Austin
+      degree: MBA
+      field: null
+      year: null
+    past_companies:
+    - NVIDIA
+    - Ola Electric
+    - Texas Instruments
+    - Motorola
+    interests: []
+    hometown: null
+    bio: Led autonomous-driving software products at NVIDIA and product and engineering teams at Ola Electric before founding RagaAI in 2022.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://cypher.analyticsindiamag.com/speakers/gaurav-agarwal
+    - https://yourstory.com/2024/01/former-nvidia-and-ola-executive-led-ragaai-secures-funding
+- name: Smallest.ai
+  website: https://smallest.ai
+  domain: smallest.ai
+  city: San Francisco
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - speech-models
+  - tts
+  - bfsi
+  stage: series-a
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: Builds its own small, low-latency speech models (Lightning TTS, Pulse STT, Hydra speech-to-speech, Electron small LM) and a voice-agent platform for enterprises, starting with BFSI. Started in Pune and Bengaluru before moving its HQ to San Francisco; raised about $21M across seed and Series A.
+  hiring_signal: Careers page links to an active Ashby job board; Inc42 (Jan 2026) says speech-research hiring is highly selective
+  github_org: null
+  why_work_here: Research-heavy voice team that trains its own TTS/STT/speech-to-speech models, so you would work on model quality and latency, not only prompt orchestration.
+  rubric:
+    eng_depth: 5
+    stage_fit: 4
+    hiring: 3
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://smallest.ai
+  - https://smallest.ai/careers
+  - https://smallest.ai/presskit
+  - https://inc42.com/?p=546234
+  - https://yourstory.com/2025/10/saas-startup-smallestai-secures-8m-in-seed-funding-sierra-ventures
+  - https://india.entrepreneur.com/business-news/smallest-ai-raises-usd-13-mn-in-series-a-funding-led-by-seligman-ventures
+  - https://analyticsindiamag.com/ai-startups/why-smallest-ai-took-a-us-first-approach-and-not-india
+  founders:
+  - name: Sudarshan Kamath
+    role: Co-founder & CEO
+    location: null
+    education:
+    - institution: IIT Guwahati
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Bosch
+    interests: []
+    hometown: null
+    bio: IIT Guwahati graduate who worked on Bosch's autonomous-vehicles team before co-founding Smallest.ai in 2023.
+    links:
+      linkedin: https://www.linkedin.com/in/sudarshankamath
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://smallest.ai/author/sudarshan-kamath
+    - https://smallest.ai/presskit
+  - name: Akshat Mandloi
+    role: Co-founder & CTO
+    location: null
+    education: []
+    past_companies:
+    - Bosch
+    interests: []
+    hometown: null
+    bio: CTO of Smallest.ai who previously worked on Bosch's autonomous-vehicles team; Inc42 says he has spent close to a decade building production AI systems.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://smallest.ai/presskit
+    - https://inc42.com/?p=546234
+    - https://analyticsindiamag.com/ai-startups/why-smallest-ai-took-a-us-first-approach-and-not-india
+- name: GreyLabs AI
+  website: https://greylabs.ai
+  domain: greylabs.ai
+  city: Mumbai
+  sector: Voice AI (BFSI)
+  tags:
+  - voice-agents
+  - speech-analytics
+  - bfsi
+  stage: series-a
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: Agentic voice AI and speech-analytics platform for banks, insurers and NBFCs, covering sales, service, collections and verification calls on its own speech-to-text stack. Raised an Rs 85 Cr Series A led by Elevation Capital in Oct 2025.
+  hiring_signal: 'Entrackr (Oct 2025): Series A to fund team expansion and R&D in Bengaluru and Delhi'
+  github_org: null
+  why_work_here: Second-time founders (Cogno AI, acquired by Exotel) running voice agents in regulated BFSI, where call-quality evals and compliance checks are the core product.
+  rubric:
+    eng_depth: 4
+    stage_fit: 4
+    hiring: 3
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://inc42.com/buzz/greylabs-ai-nets-inr-85-cr-to-automate-customer-care-centres/
+  - https://entrackr.com/news/greylabs-ai-raises-rs-85-cr-led-by-elevation-to-launch-voice-ai-agents-for-bfsi-10532249
+  - https://yourstory.com/2024/08/greylabs-ai-bets-on-genai-speech-analytics-accurate-insights
+  - https://elevationcapital.com/perspectives/greylabs-ai-building-voice-ai-for-india-banks
+  founders:
+  - name: Aman Goel
+    role: Co-founder & CEO
+    location: Mumbai
+    education:
+    - institution: IIT Bombay
+      degree: null
+      field: Computer Science
+      year: null
+    past_companies:
+    - Cogno AI
+    - Rubrik
+    interests: []
+    hometown: null
+    bio: IIT Bombay CS alumnus who interned at Rubrik and co-founded Cogno AI (acquired by Exotel in 2021) before starting GreyLabs AI.
+    links:
+      linkedin: https://in.linkedin.com/in/goel-aman
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://siddharthsshah.substack.com/p/my-chat-with-aman-goel-co-founder
+    - https://yourstory.com/2024/08/greylabs-ai-bets-on-genai-speech-analytics-accurate-insights
+    - https://entrackr.com/news/greylabs-ai-raises-rs-85-cr-led-by-elevation-to-launch-voice-ai-agents-for-bfsi-10532249
+  - name: Harshita Srivastava
+    role: Co-founder & CTPO
+    location: Mumbai
+    education:
+    - institution: IIT Kanpur
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Cogno AI
+    interests: []
+    hometown: null
+    bio: IIT Kanpur alumna who co-founded Cogno AI, where she led product development and delivery, and is now co-founder and CTPO of GreyLabs AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2024/08/greylabs-ai-bets-on-genai-speech-analytics-accurate-insights
+    - https://siddharthsshah.substack.com/p/my-chat-with-aman-goel-co-founder
+- name: Ringg AI
+  website: https://www.ringg.ai
+  domain: ringg.ai
+  city: Bengaluru
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - multilingual
+  - agent-orchestration
+  stage: series-a
+  founded_year: 2023
+  headcount_band: 11-50
+  yc_batch: null
+  description: No-code platform for multilingual voice, WhatsApp and web agents that sends each task to the right speech and language models; used by Groww, PolicyBazaar and Practo. Began as the TTS startup DesiVocal; Series A totals $15.5M (Arkam Ventures, then a Peak XV-led extension).
+  hiring_signal: 'TechCrunch (Aug 2026): ~40 staff, 15+ hired in prior 3 months; hiring forward-deployed engineers and model-cost researchers'
+  github_org: null
+  why_work_here: Small, fast-growing team hiring forward-deployed engineers right now; the orchestration layer and model-cost work map directly to applied agent engineering.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 5
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://www.ringg.ai
+  - https://www.ringg.ai/careers
+  - https://techcrunch.com/2026/08/25/indias-ringg-gets-backing-from-peak-xv-as-it-pushes-voice-ai-past-the-phone-call
+  - https://india.entrepreneur.com/news-and-trends/voice-ai-startup-ringg-ai-secures-usd-55-mn-series-a/502061
+  - https://lapaasvoice.com/startup/ringg/people/
+  founders:
+  - name: Siddharth Shankar Tripathi
+    role: Co-founder & CEO
+    location: Bengaluru
+    education:
+    - institution: BITS Pilani
+      degree: B.E. (Hons)
+      field: Electrical Engineering
+      year: null
+    - institution: BITS Pilani
+      degree: M.Sc. (Hons)
+      field: Chemistry
+      year: null
+    past_companies:
+    - Groww
+    - Flipkart
+    - Flywheel
+    interests: []
+    hometown: null
+    bio: Former product manager at Groww and Flipkart who founded Flywheel (acquired by Withsylva) before co-founding Ringg AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ringg.ai/author/siddharth-shankar-tripathi
+    - https://india.entrepreneur.com/news-and-trends/voice-ai-startup-ringg-ai-secures-usd-55-mn-series-a/502061
+  - name: Utkarsh Shukla
+    role: Co-founder (Head of AI)
+    location: null
+    education:
+    - institution: Vellore Institute of Technology
+      degree: null
+      field: null
+      year: 2019
+    past_companies:
+    - Blinkit
+    - Atlan
+    interests: []
+    hometown: null
+    bio: Built demand-forecasting, delivery-time prediction and geospatial models at Blinkit and data products at Atlan before co-founding Ringg AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ringg.ai/author/utkarsh-shukla
+    - https://india.entrepreneur.com/news-and-trends/voice-ai-startup-ringg-ai-secures-usd-55-mn-series-a/502061
+  - name: Kali Charan Vemuru
+    role: Co-founder (Engineering)
+    location: null
+    education: []
+    past_companies:
+    - Byju's
+    - Flipkart
+    interests: []
+    hometown: null
+    bio: Ex-Byju's and Flipkart engineer who co-founded Ringg AI in October 2023.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://india.entrepreneur.com/news-and-trends/voice-ai-startup-ringg-ai-secures-usd-55-mn-series-a/502061
+    - https://lapaasvoice.com/startup/ringg/people/
+- name: Desible.ai
+  website: https://desible.ai
+  domain: desible.ai
+  city: Bengaluru
+  sector: Voice AI / BFSI Agents
+  tags:
+  - voice-agents
+  - workflow-agents
+  - bfsi
+  - insurance
+  stage: seed
+  founded_year: 2025
+  headcount_band: 11-50
+  yc_batch: null
+  description: Agentic workflow platform for banks, NBFCs and insurers that started with voice agents and now also runs WhatsApp, SMS and email across collections, underwriting, service and claims. Raised a Rs 32 Cr seed round led by Prime Venture Partners in Oct 2026.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Young, freshly funded team moving from voice bots to multi-step workflow agents in regulated insurance, where reliability and compliance are the hard problems.
+  rubric:
+    eng_depth: 3
+    stage_fit: 5
+    hiring: 3
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://desible.ai
+  - https://inc42.com/buzz/desible-ai-raises-₹32-cr-to-build-ai-operating-layer-for-bfsi/
+  - https://inc42.com/company/desible-ai/people/
+  - https://yourstory.com/2026/10/voice-ai-transforming-banking-insurance-desibleai-founders-business-behind-technology
+  founders:
+  - name: Uttam Tiwari
+    role: Co-founder
+    location: null
+    education: []
+    past_companies:
+    - Business Toys
+    interests: []
+    hometown: null
+    bio: Previously ran Business Toys (acquired in 2023) and a software consulting and AI business serving US enterprises before co-founding Desible.ai.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2026/10/voice-ai-transforming-banking-insurance-desibleai-founders-business-behind-technology
+    - https://inc42.com/company/desible-ai/people/
+  - name: Omkar Raikar
+    role: Co-founder
+    location: null
+    education: []
+    past_companies:
+    - Business Toys
+    interests: []
+    hometown: null
+    bio: Co-ran Business Toys (acquired in 2023) and a software consulting and AI business with Uttam Tiwari before co-founding Desible.ai.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://yourstory.com/2026/10/voice-ai-transforming-banking-insurance-desibleai-founders-business-behind-technology
+    - https://inc42.com/company/desible-ai/people/
+- name: Refold AI
+  website: https://refold.ai
+  domain: refold.ai
+  city: Bengaluru
+  sector: Enterprise Workflow Agents
+  tags:
+  - integration-agents
+  - code-agents
+  - enterprise-saas
+  stage: seed
+  founded_year: 2023
+  headcount_band: 11-50
+  yc_batch: null
+  description: AI agents that build, run and maintain enterprise integrations (for example SAP-heavy stacks), writing and self-healing integration code. Offices in Bengaluru and San Mateo; $6.5M seed co-led by Eniac and Tidal Ventures (Aug 2025).
+  hiring_signal: 'Inc42 (Aug 2025): plans to grow from ~20 to ~30 people; careers page on Notion'
+  github_org: null
+  why_work_here: Code-generating agents working against messy real enterprise APIs is a hard reliability problem; small Bengaluru team led by repeat founders.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 3
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://refold.ai
+  - https://inc42.com/buzz/former-justdoc-founders-startup-refold-ai-raises-6-5-mn
+  founders:
+  - name: Jugal Anchalia
+    role: Co-founder
+    location: null
+    education:
+    - institution: IIT Kharagpur
+      degree: B.Tech
+      field: Electrical Engineering
+      year: null
+    past_companies:
+    - JustDoc
+    interests: []
+    hometown: null
+    bio: IIT Kharagpur graduate who co-founded health-tech startup JustDoc (sold to Netmeds in 2018) and then Refold AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.yosuccess.com/?p=4561
+    - https://inc42.com/buzz/former-justdoc-founders-startup-refold-ai-raises-6-5-mn
+  - name: Abhishek Kumar
+    role: Co-founder
+    location: null
+    education: []
+    past_companies:
+    - JustDoc
+    interests: []
+    hometown: null
+    bio: Co-founded JustDoc (sold to Netmeds in 2018) with Jugal Anchalia before co-founding Refold AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/former-justdoc-founders-startup-refold-ai-raises-6-5-mn
+- name: Coreworks AI
+  website: https://coreworks.ai
+  domain: coreworks.ai
+  city: Bengaluru
+  sector: Enterprise AI Agents
+  tags:
+  - multi-agent
+  - enterprise-analytics
+  - sales-agents
+  stage: seed
+  founded_year: 2025
+  headcount_band: 1-10
+  yc_batch: null
+  description: Multi-agent "AI analyst" that connects to ERP, CRM and spreadsheets to produce reports, models and decks; raised a $5M seed led by Together Fund (Mar 2026). coreworks.ai now redirects to uselegend.ai, which presents Legend, an AI chief of staff for sales teams that is in pilot.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Eight-person team led by the Unbxd founders (about $100M exit), with multi-agent LLM work from day one; very early, so an intern would have outsized scope.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 2
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://inc42.com/buzz/coreworks-ai-raises-5-mn-to-automate-enterprise-reporting/
+  - https://www.indianstartuptimes.com/investment/coreworks-ai-raises-5-million-seed-funding-led-by-together-fund-to-build-ai-powered-business-analyst-platform/
+  - https://uselegend.ai/
+  founders:
+  - name: Pavan Sondur
+    role: Co-founder & CEO
+    location: null
+    education: []
+    past_companies:
+    - Unbxd
+    interests: []
+    hometown: null
+    bio: Co-founded e-commerce search company Unbxd (majority stake acquired by Netcore Cloud for about $100M) before co-founding Coreworks AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/coreworks-ai-raises-5-mn-to-automate-enterprise-reporting/
+    - https://lapaasvoice.com/startup/unbxd/people/
+  - name: Prashant Kumar
+    role: Co-founder
+    location: null
+    education: []
+    past_companies:
+    - Unbxd
+    interests: []
+    hometown: null
+    bio: Unbxd co-founder who started Coreworks AI with Pavan Sondur in 2025.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/coreworks-ai-raises-5-mn-to-automate-enterprise-reporting/
+    - https://lapaasvoice.com/startup/unbxd/people/
+- name: Sarvam AI
+  website: https://www.sarvam.ai
+  domain: sarvam.ai
+  city: Bengaluru
+  sector: Indic foundation models
+  tags:
+  - foundation-models
+  - indic-llm
+  - speech-ai
+  - sovereign-ai
+  stage: series-b
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: Builds full-stack AI for India, including Indic-language LLMs, speech and translation APIs, document AI and agent products for enterprises and government.
+  hiring_signal: About page says it is hiring across functions; openings at sarvam.ai/careers (2026)
+  github_org: null
+  why_work_here: India's best-funded foundation-model lab; real pretraining, speech and agent work on Indic languages, though it is no longer a tiny team.
+  rubric:
+    eng_depth: 5
+    stage_fit: 3
+    hiring: 4
+    accessibility: 2
+    sector_fit: 5
+  sources:
+  - https://www.sarvam.ai/about-us
+  - https://techcrunch.com/2023/12/06/indias-sarvam-ai-raises-41-million-from-lightspeed-khosla-peak-xv
+  - https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10
+  - https://www.businesstoday.in/amp/technology/story/sarvam-ai-becomes-unicorn-with-234-million-funding-hcltech-leads-with-150-million-537017-2026-06-15
+  founders:
+  - name: Pratyush Kumar
+    role: Co-founder & CEO
+    location: Bengaluru
+    education:
+    - institution: IIT Bombay
+      degree: B.Tech
+      field: Electrical Engineering
+      year: null
+    - institution: ETH Zurich
+      degree: PhD
+      field: null
+      year: null
+    past_companies:
+    - Microsoft Research
+    - IBM Research
+    - IIT Madras
+    - AI4Bharat
+    - One Fourth Labs
+    interests: []
+    hometown: null
+    bio: Former Microsoft Research and IBM Research scientist and IIT Madras adjunct faculty who co-founded AI4Bharat before starting Sarvam in 2023.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10
+    - https://analyticsindiamag.com/lists/indias-100-most-influential-people-in-ai/pratyush-kumar
+  - name: Vivek Raghavan
+    role: Co-founder
+    location: Bengaluru
+    education:
+    - institution: IIT Delhi
+      degree: B.Tech
+      field: null
+      year: 1989
+    - institution: Carnegie Mellon University
+      degree: PhD
+      field: Electrical and Computer Engineering
+      year: 1993
+    past_companies:
+    - Magma Design Automation
+    - Synopsys
+    - Avant! Corporation
+    - UIDAI
+    - EkStep Foundation
+    - AI4Bharat
+    interests: []
+    hometown: null
+    bio: EDA industry veteran who spent over a decade on Aadhaar's technology at UIDAI and mentored AI4Bharat before co-founding Sarvam.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.freepressjournal.in/business/who-is-vivek-raghavan-the-sarvam-ai-co-founder-named-among-times-100-most-influential-leaders-in-ai
+    - https://techcrunch.com/2023/12/06/indias-sarvam-ai-raises-41-million-from-lightspeed-khosla-peak-xv
+- name: Atomicwork
+  website: https://www.atomicwork.com
+  domain: atomicwork.com
+  city: Bengaluru
+  sector: Enterprise AI agents (IT service management)
+  tags:
+  - enterprise-agents
+  - itsm
+  - workflow-automation
+  - b2b-saas
+  stage: series-a
+  founded_year: 2022
+  headcount_band: 51-200
+  yc_batch: null
+  description: AI-native service management platform that uses agents to automate IT and employee-support workflows, positioned against legacy tools like ServiceNow.
+  hiring_signal: Careers page lists open roles; most of 60+ staff are in India (TechCrunch, Jan 2025)
+  github_org: null
+  why_work_here: Production agentic workflows inside enterprises, built by ex-Freshworks founders with a mostly-India engineering team.
+  rubric:
+    eng_depth: 4
+    stage_fit: 4
+    hiring: 4
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://atomicwork.com/company/about
+  - https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow
+  founders:
+  - name: Vijay Rayapati
+    role: Co-founder & CEO
+    location: null
+    education: []
+    past_companies:
+    - Minjar
+    - Nutanix
+    interests: []
+    hometown: null
+    bio: Previously founded cloud-management platform Minjar, which Nutanix acquired in 2018.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow
+    - https://atomicwork.com/company/about
+  - name: Kiran Darisi
+    role: Co-founder & CTO
+    location: null
+    education: []
+    past_companies:
+    - Freshworks
+    interests: []
+    hometown: null
+    bio: Part of Freshworks' founding team before co-founding Atomicwork as its technical co-founder.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow
+    - https://atomicwork.com/company/about
+  - name: Parsuram Vijayasankar
+    role: Co-founder & Chief Designer
+    location: null
+    education: []
+    past_companies:
+    - Freshworks
+    interests: []
+    hometown: null
+    bio: Freshworks founding-team member who leads product design at Atomicwork.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow
+    - https://atomicwork.com/company/about
+- name: Dreamteam
+  website: https://dreamteam.ai
+  domain: dreamteam.ai
+  city: Chennai
+  sector: AI-native CRM / sales agents
+  tags:
+  - sales-agents
+  - crm
+  - enterprise-agents
+  - mcp
+  stage: series-a
+  founded_year: 2025
+  headcount_band: 11-50
+  yc_batch: null
+  description: AI-native B2B sales CRM whose AI teammates research accounts, draft follow-ups and flag pipeline risk, with humans approving outbound actions; exposes an MCP server.
+  hiring_signal: About page lists Member of Technical Staff (early and mid-level) and Forward Deployed Engineer roles in Chennai (2026)
+  github_org: null
+  why_work_here: Freshly funded ($53M) ex-Freshworks team building agentic CRM from scratch, with early MTS roles in its Chennai engineering office.
+  rubric:
+    eng_depth: 4
+    stage_fit: 4
+    hiring: 5
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://dreamteam.ai
+  - https://dreamteam.ai/about
+  - https://techcrunch.com/?p=3188528
+  - https://yourstory.com/2026/11/ex-freshworks-executives-founded-ai-native-crm-startup-dreamteam-raises-53-million-in-funding
+  - https://inc42.com/startups/can-dreamteam-take-on-crm-old-guards-with-its-platoon-of-ai-agents/
+  founders:
+  - name: Anand Venkatraman
+    role: Co-founder & CEO
+    location: null
+    education: []
+    past_companies:
+    - Salesforce
+    - Freshworks
+    interests: []
+    hometown: null
+    bio: Enterprise software executive with 25+ years of experience, including at Salesforce and Freshworks.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/?p=3188528
+    - https://dreamteam.ai/about
+  - name: Senthil Kanthaswamy
+    role: Co-founder & CPO
+    location: null
+    education: []
+    past_companies:
+    - Freshworks
+    interests: []
+    hometown: null
+    bio: Spent more than nine years at Freshworks, most recently as a product leader on Freshservice.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/?p=3188528
+    - https://dreamteam.ai/about
+  - name: Ramesh Parthasarathy
+    role: Co-founder & CTO
+    location: null
+    education: []
+    past_companies:
+    - Freshworks
+    interests: []
+    hometown: null
+    bio: Previously worked on AI and platform engineering at Freshworks.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://techcrunch.com/?p=3188528
+    - https://dreamteam.ai/about
+- name: Humyn Labs
+  website: https://humynlabs.ai
+  domain: humynlabs.ai
+  city: Bengaluru
+  sector: Physical AI training data
+  tags:
+  - physical-ai
+  - training-data
+  - robotics
+  - speech-data
+  stage: series-a
+  founded_year: 2026
+  headcount_band: 11-50
+  yc_batch: null
+  description: Captures real-world human activity (video, speech, motion) with its own hardware and turns it into labelled datasets and benchmarks for robotics and voice AI developers.
+  hiring_signal: Website lists three openings (data analyst, hardware engineer, procurement); raised $47M Series A (Nov 2026)
+  github_org: null
+  why_work_here: Data-engine and benchmark work (e.g. its ASR benchmark) for frontier physical-AI and voice labs; very fast-growing young company.
+  rubric:
+    eng_depth: 3
+    stage_fit: 4
+    hiring: 3
+    accessibility: 3
+    sector_fit: 3
+  sources:
+  - https://humynlabs.ai
+  - https://yourstory.com/2026/11/physical-ai-startup-humyn-labs-raises-47-million-series-a
+  - https://inc42.com/buzz/humyn-labs-raises-47-mn-to-collect-training-data-for-robots/
+  founders:
+  - name: Manish Agarwal
+    role: Co-founder
+    location: null
+    education: []
+    past_companies:
+    - Nazara Technologies
+    interests: []
+    hometown: null
+    bio: Former CEO of Nazara Technologies who co-founded Humyn Labs in 2026.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/buzz/humyn-labs-raises-47-mn-to-collect-training-data-for-robots/
+  - name: Ishank Gupta
+    role: Co-founder
+    location: null
+    education:
+    - institution: IIT Bombay
+      degree: null
+      field: null
+      year: null
+    - institution: Wharton
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Kratos Studios
+    - AB InBev
+    - BCG
+    interests: []
+    hometown: null
+    bio: IIT Bombay and Wharton alum who worked at AB InBev and BCG and co-founded Kratos Studios (Web3 gaming) before Humyn Labs.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.entrepreneurindia.com/techshow/aiw3global/2024/ishank.php
+    - https://yourstory.com/2026/11/physical-ai-startup-humyn-labs-raises-47-million-series-a
+- name: Floworks
+  website: https://floworks.ai
+  domain: floworks.ai
+  city: Bengaluru
+  sector: AI sales agents
+  tags:
+  - sales-agents
+  - ai-sdr
+  - function-calling
+  - tool-use
+  stage: seed
+  founded_year: 2022
+  headcount_band: 11-50
+  yc_batch: W23
+  description: Builds AI "employees" for go-to-market teams, led by an AI SDR that prospects, writes personalized outreach and books meetings, powered by its own tool-calling model architecture.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Small Bengaluru team that trains its own function-calling model (ThorV2) for agents, so tool-use reliability and evals are core work.
+  rubric:
+    eng_depth: 4
+    stage_fit: 5
+    hiring: 2
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://www.ycombinator.com/companies/floworks
+  - https://yourstory.com/2024/12/floworks-sales-automation-ai-employees
+  - https://techcrunch.com/2023/08/31/floworks-is-building-an-ai-assistant-to-change-how-workers-use-software/
+  founders:
+  - name: Sarthak Shrivastava
+    role: Co-founder
+    location: null
+    education: []
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Two-time entrepreneur who built business verticals at Indian unicorn startups across e-commerce, logistics and financial services.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/floworks
+  - name: Sudipta Biswas
+    role: Co-founder
+    location: null
+    education:
+    - institution: IIT Kharagpur
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Goldman Sachs
+    - ClearTax
+    - Engphile Labs
+    interests: []
+    hometown: null
+    bio: IIT Kharagpur graduate who started as a quant strategist at Goldman Sachs, built tax products at ClearTax and founded AI sports-refereeing startup Engphile Labs.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/floworks
+- name: Unsiloed AI
+  website: https://www.unsiloed.ai
+  domain: unsiloed.ai
+  city: San Francisco
+  sector: Document AI for agents
+  tags:
+  - document-ai
+  - multimodal-parsing
+  - rag
+  - enterprise-ai
+  stage: seed
+  founded_year: 2025
+  headcount_band: 1-10
+  yc_batch: F25
+  description: APIs that convert PDFs, slides, spreadsheets, charts and images into structured Markdown/JSON for LLMs and agents, using separate models per content type and offering on-prem deployment.
+  hiring_signal: YC page lists Founding Software Engineer (new grads OK) and Founding ML Researcher roles in SF; $7.5M seed led by Felicis (Nov 2026)
+  github_org: null
+  why_work_here: Seven-person team doing multimodal parsing models that feed RAG pipelines; founders are IIT Kharagpur alumni, but roles are SF-based.
+  rubric:
+    eng_depth: 5
+    stage_fit: 5
+    hiring: 4
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://www.ycombinator.com/companies/unsiloed-ai
+  - https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/
+  founders:
+  - name: Aman Mishra
+    role: Co-founder & CEO
+    location: San Francisco
+    education:
+    - institution: IIT Kharagpur
+      degree: null
+      field: null
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Kharagpur alum who built a low-latency trading system at a hedge fund and was founding engineer at an SF startup building AI copilots for financial firms.
+    links:
+      linkedin: https://www.linkedin.com/in/aman005
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/unsiloed-ai
+    - https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/
+  - name: Adnan Abbas
+    role: Co-founder & CTO
+    location: San Francisco
+    education:
+    - institution: IIT Kharagpur
+      degree: null
+      field: null
+      year: null
+    - institution: MIT
+      degree: null
+      field: null
+      year: null
+    past_companies:
+    - Mercedes-Benz
+    interests: []
+    hometown: null
+    bio: IIT Kharagpur and MIT alum who built multimodal models deployed at a Fortune 10 company and worked on autonomous navigation at Mercedes-Benz.
+    links:
+      linkedin: https://www.linkedin.com/in/adnan-abbas-903b711a2
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/unsiloed-ai
+- name: Coulomb AI
+  website: https://coulomb.ai
+  domain: coulomb.ai
+  city: Bengaluru
+  sector: EV battery analytics
+  tags:
+  - battery-analytics
+  - ev
+  - predictive-ml
+  - climate-tech
+  stage: unknown
+  founded_year: 2021
+  headcount_band: 1-10
+  yc_batch: S21
+  description: Battery observability software for EVs that uses predictive analytics and real-time monitoring to extend battery life for OEMs, fleets and battery-swap operators.
+  hiring_signal: YC jobs page lists Bangalore roles including AI Engineer, Senior Data Scientist and backend/full-stack engineers
+  github_org: null
+  why_work_here: Applied ML on real battery telemetry with a tiny Bengaluru team; less LLM/agent work than others in this segment.
+  rubric:
+    eng_depth: 3
+    stage_fit: 4
+    hiring: 4
+    accessibility: 4
+    sector_fit: 2
+  sources:
+  - https://www.ycombinator.com/companies/coulomb-ai
+  - https://asiapacific.unwomen.org/en/stories/news/2023/04/charging-towards-change
+  founders:
+  - name: Khushboo Shrivastava
+    role: Co-founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies: []
+    interests: []
+    hometown: Indore
+    bio: Data scientist with 6+ years in automotive enterprise products (car-sharing and fleet software) who co-founded Coulomb AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/coulomb-ai
+    - https://asiapacific.unwomen.org/en/stories/news/2023/04/charging-towards-change
+  - name: Santanu Mondal
+    role: Co-founder & CTO
+    location: null
+    education:
+    - institution: IIT Bombay
+      degree: null
+      field: Mechanical Engineering
+      year: null
+    past_companies:
+    - General Motors
+    interests: []
+    hometown: null
+    bio: Former EV and battery-management product lead who spent six years at General Motors.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.ycombinator.com/companies/coulomb-ai
+- name: Gnani.ai
+  website: https://www.gnani.ai
+  domain: gnani.ai
+  city: Bengaluru
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - indic-speech
+  - foundation-models
+  - customer-support
+  stage: series-b
+  founded_year: 2016
+  headcount_band: unknown
+  yc_batch: null
+  description: Builds its own Indic speech and voice-to-voice models (Inya VoiceOS, Vachana STT/TTS) and runs enterprise AI agents over voice, WhatsApp, chat and SMS.
+  hiring_signal: Said its $10M Series B (Mar 2026) would pay for a bigger engineering and product team
+  github_org: null
+  why_work_here: Trains its own speech and voice-to-voice models and also ships agents to 250+ enterprises, so you work across model training and production agent reliability.
+  rubric:
+    eng_depth: 5
+    stage_fit: 3
+    hiring: 4
+    accessibility: 3
+    sector_fit: 5
+  sources:
+  - https://www.gnani.ai/about-us
+  - https://analyticsindiamag.com/ai-news/bengaluru-based-gnaniai-announces-10-mn-series-b-funding-to-scale-globally
+  founders:
+  - name: Ganesh Gopalan
+    role: Co-founder & CEO
+    location: Bengaluru
+    education: []
+    past_companies:
+    - Texas Instruments
+    - IBM
+    interests: []
+    hometown: null
+    bio: Co-founded Gnani.ai in 2016 after leadership roles at IBM and Texas Instruments, where he met his co-founder.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.gnani.ai/about-us
+    - https://pulse2.com/gnani-ai-profile-ganesh-gopalan-interview/
+    - https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition
+  - name: Ananth Nagaraj
+    role: Co-founder & CTO
+    location: Bengaluru
+    education:
+    - institution: Visvesvaraya Technological University
+      degree: B.E.
+      field: Electronics and Communication Engineering
+      year: null
+    past_companies:
+    - Kyocera Wireless
+    - Aricent
+    - Texas Instruments
+    - 300 Feet Eco Solutions
+    interests: []
+    hometown: Bengaluru
+    bio: Signal-processing engineer who worked at Kyocera Wireless, Aricent and Texas Instruments before co-founding Gnani.ai's speech stack.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.gnani.ai/about-us
+    - https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition
+- name: NuPlay AI (formerly Nurix AI)
+  website: https://www.nuplay.ai
+  domain: nuplay.ai
+  city: Bengaluru
+  sector: Enterprise AI Agents
+  tags:
+  - voice-agents
+  - enterprise-agents
+  - customer-support
+  - self-improving-agents
+  stage: series-a
+  founded_year: 2024
+  headcount_band: 51-200
+  yc_batch: null
+  description: Builds self-improving enterprise AI agents for customer and employee experience, with its own model family (Axon), a shared memory layer and a feedback loop. Renamed from Nurix AI to NuPlay AI after acquiring Verloop.io.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Well-funded agent company whose product is closed-loop agent improvement and monitoring, which is the evals-plus-agents work you already do. Led by a serial founder.
+  rubric:
+    eng_depth: 4
+    stage_fit: 4
+    hiring: 3
+    accessibility: 2
+    sector_fit: 5
+  sources:
+  - https://www.nuplay.ai/
+  - https://entrackr.com/2024/09/mukesh-bansals-nurix-ai-bags-27-5-mn-from-accel-general-catalyst-meraki-labs
+  - https://inc42.com/buzz/prosus-joins-mukesh-bansal-led-nurix-ais-cap-table-with-fresh-capital-infusion/
+  founders:
+  - name: Mukesh Bansal
+    role: Founder & CEO
+    location: null
+    education:
+    - institution: IIT Kanpur
+      degree: B.Tech
+      field: Computer Science and Engineering
+      year: null
+    past_companies:
+    - Myntra
+    - Flipkart
+    - Cult.fit
+    - Tata Digital
+    - Deloitte
+    - NexTag
+    - Lyskraft
+    interests: []
+    hometown: Haridwar
+    bio: Co-founded Myntra and Cult.fit and ran commerce and ads at Flipkart, then started Nurix AI (now NuPlay AI) in 2024.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://en.wikipedia.org/wiki/Mukesh_Bansal
+    - https://entrackr.com/2024/09/mukesh-bansals-nurix-ai-bags-27-5-mn-from-accel-general-catalyst-meraki-labs
+- name: Soket AI
+  website: https://soket.ai
+  domain: soket.ai
+  city: Bengaluru
+  sector: Indic Foundation Models
+  tags:
+  - foundation-models
+  - indic-llm
+  - open-weights
+  - speech
+  stage: seed
+  founded_year: 2019
+  headcount_band: 11-50
+  yc_batch: null
+  description: Frontier AI lab backed by the IndiaAI Mission. It released the open-weights EKA-1 model (26B total, 3.6B active parameters) and is working toward a 120B multilingual model, an ASR platform and an open-source agent harness.
+  hiring_signal: Hiring researchers and engineers for models, infra and datasets; open roles at soket.ai/careers
+  github_org: soketlabs
+  why_work_here: A team of about 20 pretraining open-weights models on government compute, with an agent and eval harness (Loop) where RL and red-teaming skills apply directly.
+  rubric:
+    eng_depth: 5
+    stage_fit: 5
+    hiring: 4
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://soket.ai/
+  - https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/
+  - https://inc42.com/startups/soket-ai-wants-to-turn-the-language-gap-in-ai-into-indias-edge/
+  founders:
+  - name: Abhishek Upperwal
+    role: Founder & CEO
+    location: Bengaluru
+    education:
+    - institution: Indian Institute of Science (IISc)
+      degree: null
+      field: null
+      year: 2018
+    past_companies:
+    - Smart Cities Mission (Ministry of Housing and Urban Affairs)
+    interests: []
+    hometown: null
+    bio: Data scientist and IISc graduate who worked on the government's Smart Cities Mission before incorporating Soket in 2019.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/can-soket-ai-power-indias-foundational-llm-dream/
+    - https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/
+- name: Vodex
+  website: https://www.vodex.ai
+  domain: vodex.ai
+  city: Bengaluru
+  sector: Voice AI
+  tags:
+  - voice-agents
+  - debt-collection
+  - bfsi
+  - sales-automation
+  stage: seed
+  founded_year: 2022
+  headcount_band: unknown
+  yc_batch: null
+  description: Generative AI voice agents for inbound and outbound calls, focused on collections (payment reminders, promise-to-pay capture) and lead qualification, plus a DROS engagement platform for collections teams.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Small seed-stage voice-agent team selling into BFSI collections, so the reliability and compliance of agents on real calls is the core engineering problem.
+  rubric:
+    eng_depth: 3
+    stage_fit: 5
+    hiring: 2
+    accessibility: 4
+    sector_fit: 4
+  sources:
+  - https://www.vodex.ai/about-us
+  - https://inc42.com/?p=450599
+  founders:
+  - name: Anshul Shrivastava
+    role: Co-founder & CEO
+    location: null
+    education: []
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Has worked on chatbot and voice-bot technology since 2016 and co-founded Vodex in 2022.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.vodex.ai/about-us
+    - https://inc42.com/?p=450599
+  - name: Kumar Saurav
+    role: Co-founder & CTO
+    location: null
+    education: []
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Co-founded Vodex in 2022 and leads its technology.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/?p=450599
+- name: CoRover.ai
+  website: https://corover.ai
+  domain: corover.ai
+  city: Bengaluru
+  sector: Conversational AI / Indic LLMs
+  tags:
+  - indic-llm
+  - conversational-ai
+  - govtech
+  - voice-agents
+  stage: series-a
+  founded_year: 2016
+  headcount_band: unknown
+  yc_batch: null
+  description: Maker of the BharatGPT family of sovereign small language models and a conversational AI platform across chat, voice, video and WhatsApp. Its large government deployments include IRCTC's AskDISHA, LIC and NPCI.
+  hiring_signal: Said its $4M Series A would expand the AI team
+  github_org: null
+  why_work_here: Indic small models running at very high public scale (railways, LIC, NPCI), which gives real-world RAG and safety problems in Indian languages.
+  rubric:
+    eng_depth: 3
+    stage_fit: 3
+    hiring: 3
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://corover.ai/about-us/
+  - https://inc42.com/buzz/bharatgpt-maker-corover-raises-4-mn-to-bolster-its-genai-ops
+  - https://inc42.com/?p=450651
+  founders:
+  - name: Ankush Sabharwal
+    role: Founder & CEO
+    location: null
+    education: []
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Founded CoRover in 2016 and leads the company behind BharatGPT.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://india.entrepreneur.com/news-and-trends/conversational-ai-architect/494520
+    - https://inc42.com/?p=450651
+- name: Leena AI
+  website: https://www.leena.ai
+  domain: leena.ai
+  city: Gurugram
+  sector: Enterprise AI Agents (HR/IT)
+  tags:
+  - enterprise-agents
+  - hr-tech
+  - employee-assistant
+  - rag
+  stage: series-b
+  founded_year: 2018
+  headcount_band: 201-500
+  yc_batch: S18
+  description: Agentic AI assistant for employees that answers HR, IT and finance questions from company knowledge bases inside Teams and Slack. HQ is in New York, with offices in Gurugram and Bengaluru.
+  hiring_signal: null
+  github_org: null
+  why_work_here: Enterprise RAG and agent workflows at Fortune-500 scale, started by IIT Delhi founders who went straight from college to startup.
+  rubric:
+    eng_depth: 4
+    stage_fit: 2
+    hiring: 3
+    accessibility: 3
+    sector_fit: 4
+  sources:
+  - https://www.ycombinator.com/companies/leena-ai
+  - https://www.leena.ai/about-us
+  - https://inc42.com/buzz/hrtech-leena-ai-raises-30-mn-from-bessemer-b-capital-to-expand-siri-for-employees-application
+  founders:
+  - name: Adit Jain
+    role: Co-founder & CEO
+    location: null
+    education:
+    - institution: IIT Delhi
+      degree: null
+      field: Engineering
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Delhi engineer who skipped campus placement offers to build the chatbot platform Chatteron, which became Leena AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.leena.ai/about-us
+    - https://india.entrepreneur.com/technology/our-platform-is-siri-for-employees-leena-ai-ceo/359222
+  - name: Mayank Goyal
+    role: Co-founder & Chief Scientist
+    location: null
+    education:
+    - institution: IIT Delhi
+      degree: null
+      field: Engineering
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Delhi engineering graduate and Leena AI's chief scientist.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.leena.ai/about-us
+    - https://india.entrepreneur.com/technology/our-platform-is-siri-for-employees-leena-ai-ceo/359222
+  - name: Anand Prajapati
+    role: Co-founder & CTO
+    location: null
+    education:
+    - institution: IIT Delhi
+      degree: null
+      field: Engineering
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Delhi engineering graduate and Leena AI's CTO.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://www.leena.ai/about-us
+    - https://india.entrepreneur.com/technology/our-platform-is-siri-for-employees-leena-ai-ceo/359222
+- name: RevRag.AI
+  website: https://www.revrag.ai
+  domain: revrag.ai
+  city: Bengaluru
+  sector: BFSI AI Agents
+  tags:
+  - bfsi
+  - voice-agents
+  - in-app-agents
+  - onboarding
+  stage: seed
+  founded_year: 2023
+  headcount_band: unknown
+  yc_batch: null
+  description: AI relationship managers for lenders, insurers and fintech apps. In-app co-pilot, avatar, voice and WhatsApp agents guide users through KYC, onboarding, sales and support.
+  hiring_signal: Raised $2.5M seed (Accion) for product development and plans to build its own models
+  github_org: null
+  why_work_here: Small seed team putting multilingual agents inside regulated fintech flows for clients like PhonePe and Razorpay, and planning to move from third-party models to its own.
+  rubric:
+    eng_depth: 3
+    stage_fit: 5
+    hiring: 3
+    accessibility: 4
+    sector_fit: 5
+  sources:
+  - https://www.revrag.ai/
+  - https://inc42.com/buzz/fintech-saas-startup-revrag-ai-nets-2-5-mn-to-build-ai-relationship-managers-for-lenders-and-insurers/
+  - https://ascendants.in/business-stories/revrag-ai-2-5-million-funding-ai-models-us-expansion/
+  founders:
+  - name: Ashutosh Prakash Singh
+    role: Co-founder & CEO
+    location: Bengaluru
+    education:
+    - institution: Galgotias University
+      degree: null
+      field: Engineering
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: Engineer with revenue-tech and BFSI leadership experience who co-founded the fintech Blance and turned it into RevRag.AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/how-revrag-ai-is-fixing-fragmented-journeys-of-digital-onboarding-in-bfsi-sector/
+    - https://inc42.com/buzz/fintech-saas-startup-revrag-ai-nets-2-5-mn-to-build-ai-relationship-managers-for-lenders-and-insurers/
+  - name: Neeraj Gupta
+    role: Co-founder
+    location: Bengaluru
+    education:
+    - institution: IIT Kharagpur
+      degree: M.Tech
+      field: null
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Kharagpur M.Tech who brings product-led growth experience to RevRag.AI.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/how-revrag-ai-is-fixing-fragmented-journeys-of-digital-onboarding-in-bfsi-sector/
+  - name: Pankaj Gupta
+    role: Co-founder
+    location: Bengaluru
+    education:
+    - institution: IIT Kanpur
+      degree: M.Tech
+      field: null
+      year: null
+    past_companies: []
+    interests: []
+    hometown: null
+    bio: IIT Kanpur M.Tech with a background in AI engineering and AI infrastructure.
+    links:
+      linkedin: null
+      x: null
+      website: null
+      github: null
+    public_email: null
+    sources:
+    - https://inc42.com/startups/how-revrag-ai-is-fixing-fragmented-journeys-of-digital-onboarding-in-bfsi-sector/
