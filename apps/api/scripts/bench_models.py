@@ -23,7 +23,13 @@ Skills: Python, Go, PostgreSQL, Kafka, LangChain. Interests: chess, trekking."""
 
 def raw_generate(model: str, prompt: str) -> dict:
     s = get_settings()
-    body = {"model": model, "prompt": prompt, "stream": False, "think": False, "options": {"num_ctx": s.num_ctx}}
+    body = {
+        "model": model,
+        "prompt": prompt,
+        "stream": False,
+        "think": False,
+        "options": {"num_ctx": s.num_ctx},
+    }
     r = httpx.post(f"{s.ollama_base_url}/api/generate", json=body, timeout=300)
     r.raise_for_status()
     return r.json()
@@ -38,7 +44,9 @@ def main(models: list[str], runs: int) -> None:
         gen = raw_generate(model, "Write a 120-word cold email from a student to a startup founder.")
         tok_s = gen["eval_count"] / (gen["eval_duration"] / 1e9)
         prompt_tok_s = gen["prompt_eval_count"] / max(gen["prompt_eval_duration"] / 1e9, 1e-6)
-        chain = EXTRACT_PROFILE | _ollama_chat(model, 0.0).with_structured_output(ProfileExtraction, method="json_schema")
+        chain = EXTRACT_PROFILE | _ollama_chat(model, 0.0).with_structured_output(
+            ProfileExtraction, method="json_schema"
+        )
         valid, times = 0, []
         for _ in range(runs):
             t0 = time.time()
