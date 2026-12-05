@@ -58,6 +58,7 @@ function Preflight({ d }: { d: DraftDetail }) {
 
 function Editor({ id, onNext }: { id: number; onNext: () => void }) {
   const qc = useQueryClient();
+  const router = useRouter();
   const detail = useQuery({
     queryKey: ["draft", id], queryFn: () => get<DraftDetail>(`/drafts/${id}`),
     refetchInterval: (q) => (["queued", "generating", "sending"].includes(q.state.data?.status ?? "queued") ? 1500 : false),
@@ -84,6 +85,12 @@ function Editor({ id, onNext }: { id: number; onNext: () => void }) {
       if (v.action === "discard") onNext();
       setInstruction("");
     },
+    onError: (e) => toast.error((e as Error).message),
+  });
+
+  const retry = useMutation({
+    mutationFn: () => send<{ id: number }>("/drafts", "POST", { person_id: d?.person.id, kind: d?.kind ?? "outreach" }),
+    onSuccess: (n) => { decide.mutate({ action: "discard" }); router.replace(`/drafts?open=${n.id}`); },
     onError: (e) => toast.error((e as Error).message),
   });
 
@@ -138,6 +145,10 @@ function Editor({ id, onNext }: { id: number; onNext: () => void }) {
             <div className="text-red font-medium">This draft failed</div>
             <div className="text-[12.5px] text-ink-2 mt-1">{d.error}</div>
             <div className="text-[12.5px] text-ink-3 mt-2">Most often the model isn&apos;t pulled or Ollama isn&apos;t running. Check <Link href="/settings" className="underline">Settings</Link>.</div>
+            <div className="flex gap-2 mt-3">
+              <Button size="sm" icon={<RefreshCw size={13} />} onClick={() => retry.mutate()}>Try again</Button>
+              <Button size="sm" variant="ghost" icon={<Trash2 size={13} />} onClick={() => decide.mutate({ action: "discard" })}>Discard</Button>
+            </div>
           </Card>
         )}
 
