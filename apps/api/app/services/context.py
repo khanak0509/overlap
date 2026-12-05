@@ -1,4 +1,6 @@
+import re
 from collections import defaultdict
+from datetime import date
 
 from sqlmodel import Session, select
 
@@ -142,13 +144,73 @@ def ranked(s: Session, custom_weights: dict | None = None) -> list[M.Scored]:
     return M.rank(user_view(s), person_views(s), custom_weights or weights(s))
 
 
+ORDINAL = {1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 5: "5th"}
+
+
+def study_year(detail: str, today: date | None = None) -> str:
+    today = today or date.today()
+    years = [int(y) for y in re.findall(r"\b(20\d\d)\b", detail)]
+    if not years:
+        return ""
+    session_end = today.year + (1 if today.month >= 7 else 0)
+    if max(years) < session_end:
+        return f"graduated {max(years)}"
+    year = 4 - (max(years) - session_end)
+    return f"currently {ORDINAL[year]} year, graduating {max(years)}" if year in ORDINAL else ""
+
+
+def fact_line(f: UserFact) -> str:
+    detail = f.detail
+    if f.kind == "education" and (note := study_year(f.detail)):
+        detail = f"{detail} · {note}" if detail else note
+    return f"{f.kind}: {f.value}" + (f" — {detail}" if detail else "")
+
+
+def sender_line(s: Session, facts: list[UserFact]) -> str:
+    profile = s.get(Profile, 1) or Profile()
+    first = (profile.name or "").split(" ")[0]
+    edu = next((f for f in facts if f.kind == "education"), None)
+    if not edu:
+        return first
+    year = study_year(edu.detail).split(",")[0].removeprefix("currently ")
+    college = N.pretty_institution(edu.normalized or edu.value) or edu.value
+    who = f"a {year.replace(' ', '-')} student" if year and not year.startswith("graduated") else "a graduate"
+    return f"{first}, {who} at {college} [U{edu.id}]"
+
+
+def connection_lines(s: Session, reasons: list[M.Reason], person: Person) -> str:
+    lines = []
+    for r in reasons:
+        mine = s.get(UserFact, r.user_fact_id) if r.user_fact_id else None
+        theirs = s.get(Fact, r.fact_id) if r.fact_id else None
+        if not mine or not theirs:
+            continue
+        lines.append(
+            f"[U{mine.id}] ↔ [F{theirs.id}] {r.label}: I have {mine.kind} '{mine.value}'; "
+            f"{person.name} has {theirs.kind} '{theirs.value}'. Describe it exactly like that, never as "
+            f"if I share their exact {theirs.kind} unless the two values match."
+        )
+    return "\n".join(lines) or "none"
+
+
+def relevant_work(s: Session, facts: list[UserFact], company: Company, person: Person) -> list[str]:
+    work = [f for f in facts if f.kind in ("project", "experience")]
+    if not work:
+        return []
+    try:
+        about = f"{company.name}: {company.description}. Tags: {', '.join(company.tags)}"
+        query = llm.embed_many(s, {f"company:{company.id}:q": about}, "query")
+        docs = llm.embed_many(s, {f"userfact:{f.id}": f"{f.value}. {f.detail.split('. ')[0]}" for f in work})
+    except Exception:
+        return [f"U{f.id}" for f in work]
+    q = next(iter(query.values()))
+    ranked = sorted(work, key=lambda f: -M.cosine(q, docs[f"userfact:{f.id}"]))
+    return [f"U{f.id}" for f in ranked]
+
+
 def format_user_facts(facts: list[UserFact]) -> str:
     skip = {"skill", "link", "preference"}
-    lines = [
-        f"[U{f.id}] {f.kind}: {f.value}" + (f" — {f.detail}" if f.detail else "")
-        for f in facts
-        if f.kind not in skip
-    ]
+    lines = [f"[U{f.id}] {fact_line(f)}" for f in facts if f.kind not in skip]
     skills = [f.value for f in facts if f.kind == "skill"][:25]
     if skills:
         lines.append("(skills, not citable) " + ", ".join(skills))
@@ -171,7 +233,9 @@ def fact_texts(s: Session, ids: list[str]) -> dict[str, str]:
             continue
         num = int(ref[1:])
         if ref[0] == "U" and (u := s.get(UserFact, num)):
-            out[ref] = f"{u.kind}: {u.value} {u.detail}"
+            out[ref] = f"(about me, the sender) {fact_line(u)}"
         elif ref[0] == "F" and (f := s.get(Fact, num)):
-            out[ref] = f"{f.kind}: {f.value} {f.detail}"
+            model = Person if f.subject_type == "person" else Company
+            subject = s.get(model, f.subject_id)
+            out[ref] = f"(about {subject.name if subject else 'them'}) {f.kind}: {f.value} {f.detail}".strip()
     return out

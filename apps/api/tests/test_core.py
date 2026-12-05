@@ -156,3 +156,40 @@ def test_dns_timeout_is_unknown_not_invalid():
         ).status
         == "invalid"
     )
+
+
+def test_canonical_link_dedupes_and_drops_mailto():
+    from app.graphs.ingest_profile import canonical_link
+
+    assert canonical_link("https://www.github.com/khanak0509/") == canonical_link("github.com/khanak0509")
+    assert canonical_link("mailto:a@b.com") == ""
+
+
+def test_study_year_from_graduation():
+    from datetime import date
+
+    from app.services.context import study_year
+
+    assert study_year("B.Tech · 2028", date(2026, 12, 5)).startswith("currently 3rd year")
+    assert study_year("B.Tech · 2028", date(2026, 3, 1)).startswith("currently 2nd year")
+    assert study_year("B.Tech · 2020", date(2026, 3, 1)) == "graduated 2020"
+
+
+def test_signature_prefers_cited_project_links():
+    from app.graphs.draft_email import signature
+
+    ctx = {
+        "sender_first": "K",
+        "links": ["https://arxiv.org/abs/1", "https://github.com/k/Remnant", "https://github.com/k/Sleuth"],
+        "work_names": {"U4": "remnant", "U6": "sleuth"},
+    }
+    assert signature(ctx, {"U6"}, max_links=1).endswith("Sleuth: github.com/k/Sleuth")
+
+
+def test_citation_tags_stripped_from_text():
+    from app.graphs.draft_email import CITATION_TAG
+
+    assert (
+        CITATION_TAG.sub("", "I'm K at IIT Jodhpur [U1]. Built X [U5, F12].")
+        == "I'm K at IIT Jodhpur. Built X."
+    )

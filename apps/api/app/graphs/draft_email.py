@@ -13,10 +13,13 @@ from app.schemas import EmailDraft, GroundReport, Hooks
 from app.services import mailer, preflight
 from app.services import matching as M
 from app.services.context import (
+    connection_lines,
     fact_texts,
     format_external_facts,
     format_user_facts,
     person_views,
+    relevant_work,
+    sender_line,
     user_facts,
     user_view,
 )
@@ -70,7 +73,9 @@ def gather_context(state: DraftState) -> DraftState:
                 .order_by(Draft.id.desc())
             ).first()
             previous = sent.body if sent else ""
-    connections = "\n".join(f"[U{r.user_fact_id}] ↔ [F{r.fact_id}] {r.label}" for r in reasons) or "none"
+        connections = connection_lines(s, reasons, person)
+        relevance = relevant_work(s, ufacts, company, person)
+        me = sender_line(s, ufacts)
     known = {f"U{f.id}" for f in ufacts} | {f"F{f.id}" for f in pfacts + cfacts}
     links = [f.value for f in ufacts if f.kind == "link"]
     return {
@@ -91,8 +96,18 @@ def gather_context(state: DraftState) -> DraftState:
             "known_ids": sorted(known),
             "links": links,
             "sender_first": (profile.name or "").split(" ")[0],
+            "sender": me,
+            "work_names": {
+                f"U{f.id}": re.split(r"[\s–—:-]+", f.value.strip())[0].lower()
+                for f in ufacts
+                if f.kind == "project"
+            },
+            "relevance": relevance,
         },
     }
+
+
+CITATION_TAG = re.compile(r"\s*\[(?:[UF]\d+[,;\s]*)+\]")
 
 
 def _keep_known(ids: list[str], known: set[str]) -> list[str]:
@@ -114,11 +129,15 @@ async def pick_hooks(state: DraftState) -> DraftState:
                 "company_name",
             )
         }
+        | {"relevance": ", ".join(ctx.get("relevance", [])) or "none"}
     )
     known = set(ctx["known_ids"])
     data = hooks.model_dump()
     for key in ("connection_fact_ids", "company_fact_ids", "my_fact_ids"):
         data[key] = _keep_known(data[key], known)
+    data["connection_fact_ids"] = data["connection_fact_ids"][:2]
+    data["company_fact_ids"] = data["company_fact_ids"][:2]
+    data["my_fact_ids"] = data["my_fact_ids"][:2] or ctx.get("relevance", [])[:2]
     return {"hooks": data}
 
 
@@ -137,6 +156,7 @@ async def write(state: DraftState) -> DraftState:
             "person_name": ctx["person_name"],
             "person_role": ctx["person_role"],
             "company_name": ctx["company_name"],
+            "sender": ctx.get("sender") or ctx.get("sender_first", ""),
             "angle": hooks["angle"],
             "connection_ids": ", ".join(hooks["connection_fact_ids"]) or "none",
             "company_ids": ", ".join(hooks["company_fact_ids"]) or "none",
@@ -152,6 +172,7 @@ async def write(state: DraftState) -> DraftState:
     known = set(ctx["known_ids"])
     data = draft.model_dump()
     for sentence in data["sentences"]:
+        sentence["text"] = CITATION_TAG.sub("", sentence["text"]).strip()
         sentence["fact_ids"] = _keep_known(sentence["fact_ids"], known)
     return {"draft": data, "revision": state.get("revision", 0) + 1}
 
@@ -227,9 +248,15 @@ def label_link(url: str) -> str:
     return "Portfolio"
 
 
-def signature(ctx: dict, max_links: int = 3) -> str:
+def signature(ctx: dict, cited: set[str] | None = None, max_links: int = 3) -> str:
+    names = {n for i, n in ctx.get("work_names", {}).items() if i in (cited or set()) and len(n) > 2}
     links = [link for link in ctx["links"] if "linkedin.com" not in link.lower()]
-    links.sort(key=lambda link: (label_link(link) in ("GitHub", "Portfolio"), link))
+
+    def rank(link: str) -> tuple:
+        tail = link.lower().rstrip("/").rsplit("/", 1)[-1]
+        return (tail not in names, label_link(link) not in ("GitHub", "Portfolio"), link)
+
+    links.sort(key=rank)
     lines = [
         f"{label_link(link)}: {re.sub(r'^https?://(www\\.)?', '', link).rstrip('/')}"
         for link in links[:max_links]
@@ -240,7 +267,8 @@ def signature(ctx: dict, max_links: int = 3) -> str:
 
 def finalize(state: DraftState) -> DraftState:
     draft, ctx, checks = state["draft"], state["ctx"], state.get("checks", {})
-    body = f"{draft['greeting']}\n\n{body_text(draft)}\n\n{signature(ctx)}"
+    cited = {i for st in draft["sentences"] for i in st["fact_ids"]}
+    body = f"{draft['greeting']}\n\n{body_text(draft)}\n\n{signature(ctx, cited)}"
     hooks_used = len({i for st in draft["sentences"] for i in st["fact_ids"] if i.startswith("F")})
     with session() as s:
         best = s.exec(

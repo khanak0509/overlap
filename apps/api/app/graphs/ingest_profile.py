@@ -22,6 +22,14 @@ class IngestState(TypedDict, total=False):
     fact_count: int
 
 
+def canonical_link(link: str) -> str:
+    link = link.strip()
+    if not link or link.startswith("mailto:") or "@" in link.split("/")[0]:
+        return ""
+    link = link.split("://", 1)[-1].removeprefix("www.")
+    return link.rstrip("/").lower()
+
+
 def route_start(state: IngestState) -> str:
     return "extract" if state.get("text", "").strip() else "to_facts"
 
@@ -62,7 +70,12 @@ def to_facts(state: IngestState) -> IngestState:
         facts.append(fact("achievement", achievement))
     if ex.get("current_location"):
         facts.append(fact("location", ex["current_location"], normalized=N.city(ex["current_location"])))
-    for link in dict.fromkeys([*ex.get("links", []), *state.get("links", [])]):
+    links = {}
+    for link in [*ex.get("links", []), *state.get("links", [])]:
+        key = canonical_link(link)
+        if key and key not in links:
+            links[key] = link if link.startswith("http") else f"https://{link}"
+    for link in links.values():
         facts.append(fact("link", link))
 
     answers = state.get("answers") or {}
