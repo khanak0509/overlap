@@ -2,6 +2,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 API_ROOT = Path(__file__).resolve().parents[1]
@@ -39,6 +40,15 @@ class Settings(BaseSettings):
     smtp_probe_enabled: bool = False
     crawler_user_agent: str = "OverlapResearchBot/0.1 (student project; respects robots.txt)"
     cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+
+    @model_validator(mode="after")
+    def share_gmail_app_password(self) -> "Settings":
+        same_account = self.smtp_user and self.smtp_user.lower() == self.imap_user.lower()
+        if same_account and not self.smtp_password and self.imap_password:
+            self.smtp_password = self.imap_password
+        if same_account and not self.imap_password and self.smtp_password:
+            self.imap_password = self.smtp_password
+        return self
 
     @property
     def seed_dir(self) -> Path:
