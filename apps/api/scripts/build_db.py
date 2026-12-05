@@ -1,5 +1,6 @@
 import argparse
 import asyncio
+import json
 import re
 import sys
 from pathlib import Path
@@ -8,13 +9,23 @@ from urllib.parse import urlparse
 import httpx
 import yaml
 from pydantic import BaseModel, Field, ValidationError, field_validator
-from sqlmodel import delete
+from sqlmodel import delete, select
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.config import get_settings  # noqa: E402
 from app.db import init_db, kv_set, session  # noqa: E402
-from app.models import Company, EmailCandidate, Embedding, Fact, Person, Template  # noqa: E402
+from app.models import (  # noqa: E402
+    Company,
+    Draft,
+    EmailCandidate,
+    Embedding,
+    Fact,
+    OutreachEvent,
+    Person,
+    Run,
+    Template,
+)
 from app.services import normalize as N  # noqa: E402
 
 EXCLUDE = {"unsiloed ai", "leena ai"}
@@ -259,17 +270,44 @@ def person_facts(pid: int, f: FounderIn, company_name: str, src: str) -> list[Fa
     return out
 
 
+def github_facts(cid: int, gh: dict) -> list[Fact]:
+    top = gh["top_repo"]
+    value = f"Open-source on GitHub: {top['name']} ({top['stars']:,} stars)"
+    detail = f"{gh['public_repos']} public repos · {', '.join(gh['languages'])}"
+    return [
+        Fact(
+            subject_type="company",
+            subject_id=cid,
+            kind="github",
+            value=value,
+            detail=detail,
+            source_url=top["url"],
+        )
+    ]
+
+
 def pick_source(sources: list[str], status: dict[str, str]) -> str:
     ranked = sorted(sources, key=lambda u: (status.get(u, "ok") != "ok", "linkedin.com" in u))
     return ranked[0]
 
 
-async def main(check: bool) -> None:
+async def main(check: bool, force: bool) -> None:
     settings = get_settings()
     init_db()
+    with session() as s:
+        if s.exec(select(Draft)).first() and not force:
+            sys.exit(
+                "Drafts exist; rebuilding would delete their founders. Re-run with --force to wipe outreach too."
+            )
+        if force:
+            for model in (OutreachEvent, Draft, Run):
+                s.exec(delete(model))
+            s.commit()
     companies, problems = load_batches(settings.seed_dir)
     urls = {u for c in companies for u in c.sources + [s for f in c.founders for s in f.sources]}
     status = await check_urls(urls, settings.crawler_user_agent) if check else {}
+    gh_path = settings.seed_dir / "github.json"
+    github = {k: v for k, v in json.loads(gh_path.read_text()).items() if v} if gh_path.exists() else {}
     dead = {
         u
         for u, st in status.items()
@@ -310,7 +348,11 @@ async def main(check: bool) -> None:
             )
             s.add(row)
             s.flush()
-            facts = company_facts(row.id, c, src)
+            gh = github.get((c.github_org or "").strip().strip("/").split("/")[-1])
+            if gh:
+                row.github = gh
+                s.add(row)
+            facts = company_facts(row.id, c, src) + (github_facts(row.id, gh) if gh else [])
             for f in c.founders:
                 fsources = [u for u in f.sources if u not in dead]
                 if not fsources:
@@ -355,4 +397,6 @@ async def main(check: bool) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--check-urls", action="store_true")
-    asyncio.run(main(parser.parse_args().check_urls))
+    parser.add_argument("--force", action="store_true")
+    args = parser.parse_args()
+    asyncio.run(main(args.check_urls, args.force))

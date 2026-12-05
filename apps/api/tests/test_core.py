@@ -145,3 +145,14 @@ def test_ungrounded_numbers():
         "I blocked 25 reward hacks over 3,400 runs", ["blocked 25 reward hacks"]
     ) == ["3,400"]
     assert preflight.ungrounded_numbers("Topped 2 comps", ["ranked 1st in 2 competitions"]) == []
+
+
+def test_dns_timeout_is_unknown_not_invalid():
+    report = V.DomainReport("acme.in", error="dns:LifetimeTimeout", provider="lookup_failed")
+    assert V.verdict("a@acme.in", report, 0.4, "not_probed", "pattern_prior").status == "unknown"
+    assert (
+        V.verdict(
+            "a@acme.in", V.DomainReport("acme.in", error="NXDOMAIN"), 0.4, "not_probed", "pattern_prior"
+        ).status
+        == "invalid"
+    )

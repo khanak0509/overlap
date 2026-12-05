@@ -105,6 +105,7 @@ class PersonView:
     company_keywords: set[str] = field(default_factory=set)
     stage: str = "unknown"
     hiring_fact_id: int | None = None
+    github_fact_id: int | None = None
     rubric: dict = field(default_factory=dict)
     vector: np.ndarray | None = None
 
@@ -231,6 +232,9 @@ def signal(person: PersonView) -> tuple[float, list[Reason]]:
     if person.hiring_fact_id:
         score += 0.5
         reasons.append(Reason("hiring", "Hiring now", 0.5, None, person.hiring_fact_id))
+    if person.github_fact_id:
+        score += 0.1
+        reasons.append(Reason("open_source", "Builds in the open", 0.2, None, person.github_fact_id))
     if person.rubric:
         values = [v for v in person.rubric.values() if isinstance(v, (int, float))]
         if values:

@@ -47,16 +47,21 @@ def provider_from_mx(hosts: list[str]) -> str:
     return "self-hosted/other" if hosts else "none"
 
 
-async def lookup_mx(domain: str) -> DomainReport:
+async def lookup_mx(domain: str, attempts: int = 3) -> DomainReport:
     report = DomainReport(domain)
-    try:
-        answers = await dns.asyncresolver.resolve(domain, "MX", lifetime=8)
-        report.mx = [str(r.exchange).rstrip(".") for r in sorted(answers, key=lambda r: r.preference)]
-    except (dns.resolver.NoAnswer, dns.resolver.NXDOMAIN) as exc:
-        report.error = type(exc).__name__
-    except dns.exception.DNSException as exc:
-        report.error = f"dns:{type(exc).__name__}"
-    report.provider = provider_from_mx(report.mx)
+    for attempt in range(attempts):
+        try:
+            answers = await dns.asyncresolver.resolve(domain, "MX", lifetime=10)
+            report.mx = [str(r.exchange).rstrip(".") for r in sorted(answers, key=lambda r: r.preference)]
+            report.error = ""
+            break
+        except (dns.resolver.NoAnswer, dns.resolver.NXDOMAIN) as exc:
+            report.error = type(exc).__name__
+            break
+        except dns.exception.DNSException as exc:
+            report.error = f"dns:{type(exc).__name__}"
+            await asyncio.sleep(1 + attempt)
+    report.provider = provider_from_mx(report.mx) if not report.error.startswith("dns:") else "lookup_failed"
     return report
 
 
@@ -100,6 +105,14 @@ def verdict(address: str, report: DomainReport, prior: float, smtp_result: str, 
     domain = address.split("@")[1].lower()
     if domain in DISPOSABLE:
         return Verdict(address, "invalid", 0.0, smtp_result, "disposable domain")
+    if report.error.startswith("dns:"):
+        return Verdict(
+            address,
+            "unknown",
+            round(0.1 + prior * 0.5, 2),
+            smtp_result,
+            f"DNS lookup failed ({report.error}); retry later",
+        )
     if not report.mx:
         return Verdict(address, "invalid", 0.02, smtp_result, f"domain has no MX ({report.error or 'none'})")
     if evidence == "published":

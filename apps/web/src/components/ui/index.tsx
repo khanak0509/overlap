@@ -209,5 +209,5 @@ export const EMAIL_META: Record<string, { label: string; tone: Tone }> = {
 
 export const REASON_TONE: Record<string, Tone> = {
   same_institution: "green", institution_network: "green", same_company: "blue", same_hometown: "yellow",
-  same_state: "yellow", same_city: "yellow", shared_interest: "purple", sector_fit: "neutral", hiring: "accent",
+  same_state: "yellow", same_city: "yellow", shared_interest: "purple", sector_fit: "neutral", hiring: "accent", open_source: "blue",
 };

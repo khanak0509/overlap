@@ -38,6 +38,7 @@ def company_embedding_text(company: Company, person: Person) -> str:
                 f"Sector: {company.sector}",
                 "Tags: " + ", ".join(company.tags),
                 company.why_work_here,
+                (company.github or {}).get("top_repo", {}).get("description", ""),
                 person.bio,
             ],
         )
@@ -127,6 +128,8 @@ def person_views(s: Session, with_vectors: bool = True) -> list[M.PersonView]:
                 view.interests.append((f.id, f.value))
         hiring = next((f for f in cfacts.get(c.id, []) if f.kind == "hiring_signal"), None)
         view.hiring_fact_id = hiring.id if hiring else None
+        gh = next((f for f in cfacts.get(c.id, []) if f.kind == "github"), None)
+        view.github_fact_id = gh.id if gh else None
         views.append(view)
     return views
 

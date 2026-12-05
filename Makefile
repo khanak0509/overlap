@@ -13,7 +13,7 @@ models:
 	ollama pull nomic-embed-text
 
 seed:
-	cd $(API) && uv run python scripts/build_db.py
+	cd $(API) && uv run python scripts/enrich_github.py; uv run python scripts/build_db.py
 
 seed-check:
 	cd $(API) && uv run python scripts/build_db.py --check-urls

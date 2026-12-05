@@ -289,9 +289,7 @@ async def send(state: DraftState) -> DraftState:
         d = s.get(Draft, state["draft_id"])
         person = s.get(Person, d.person_id)
         best = s.exec(
-            select(EmailCandidate).where(
-                EmailCandidate.person_id == person.id, EmailCandidate.is_best
-            )
+            select(EmailCandidate).where(EmailCandidate.person_id == person.id, EmailCandidate.is_best)
         ).first()  # noqa: E712
         intended = person.public_email or (best.address if best else "")
         subject, body = d.subject, d.body

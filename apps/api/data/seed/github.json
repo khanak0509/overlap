@@ -1,0 +1,596 @@
+{
+ "ComposioHQ": {
+  "languages": [
+   "TypeScript",
+   "Python",
+   "Go Template",
+   "HTML"
+  ],
+  "last_push": "2026-12-05T08:25:51Z",
+  "org": "ComposioHQ",
+  "public_repos": 17,
+  "stars": 113488,
+  "top_repo": {
+   "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+   "name": "awesome-claude-skills",
+   "stars": 81032,
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+  },
+  "url": "https://github.com/ComposioHQ"
+ },
+ "DrDroidLab": {
+  "languages": [
+   "Python",
+   "JavaScript",
+   "TypeScript",
+   "Shell"
+  ],
+  "last_push": "2026-11-02T09:31:08Z",
+  "org": "DrDroidLab",
+  "public_repos": 41,
+  "stars": 805,
+  "top_repo": {
+   "description": "Runbook automation platform with deep observability integrations for SRE & On-Call Teams",
+   "name": "PlayBooks",
+   "stars": 464,
+   "url": "https://github.com/DrDroidLab/PlayBooks"
+  },
+  "url": "https://github.com/DrDroidLab"
+ },
+ "Facets-cloud": {
+  "languages": [
+   "JavaScript",
+   "Go",
+   "Shell",
+   "Python"
+  ],
+  "last_push": "2026-12-05T12:17:56Z",
+  "org": "Facets-cloud",
+  "public_repos": 62,
+  "stars": 137,
+  "top_repo": {
+   "description": "Turn isolated Claude sessions into a continuous working relationship",
+   "name": "flow",
+   "stars": 109,
+   "url": "https://github.com/Facets-cloud/flow"
+  },
+  "url": "https://github.com/Facets-cloud"
+ },
+ "Oscorp-HQ": {
+  "languages": [
+   "Kotlin",
+   "Shell",
+   "MDX",
+   "HTML"
+  ],
+  "last_push": "2026-11-27T17:54:35Z",
+  "org": "Oscorp-HQ",
+  "public_repos": 12,
+  "stars": 81,
+  "top_repo": {
+   "description": "Quash: All-in-one bug reporting for mobile apps. Capture crashes, replays, and logs with shake-to-report. Auto-collect vital data, integrate with popular tools.",
+   "name": "quash-max",
+   "stars": 81,
+   "url": "https://github.com/Oscorp-HQ/quash-max"
+  },
+  "url": "https://github.com/Oscorp-HQ"
+ },
+ "Repello-AI": {
+  "languages": [
+   "Python"
+  ],
+  "last_push": "2026-07-01T03:18:22Z",
+  "org": "Repello-AI",
+  "public_repos": 9,
+  "stars": 624,
+  "top_repo": {
+   "description": "A CLI tool for threat modeling and visualizing AI agents built using popular frameworks like LangGraph, AutoGen, CrewAI, and more.",
+   "name": "Agent-Wiz",
+   "stars": 398,
+   "url": "https://github.com/Repello-AI/Agent-Wiz"
+  },
+  "url": "https://github.com/Repello-AI"
+ },
+ "SigNoz": {
+  "languages": [
+   "Go",
+   "TypeScript",
+   "JavaScript",
+   "Python"
+  ],
+  "last_push": "2026-12-05T11:25:04Z",
+  "org": "SigNoz",
+  "public_repos": 70,
+  "stars": 33664,
+  "top_repo": {
+   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features",
+   "name": "signoz",
+   "stars": 32789,
+   "url": "https://github.com/SigNoz/signoz"
+  },
+  "url": "https://github.com/SigNoz"
+ },
+ "ToolJet": {
+  "languages": [
+   "JavaScript",
+   "HTML",
+   "TypeScript",
+   "Go Template"
+  ],
+  "last_push": "2026-12-05T10:04:56Z",
+  "org": "ToolJet",
+  "public_repos": 10,
+  "stars": 41468,
+  "top_repo": {
+   "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Bu",
+   "name": "ToolJet",
+   "stars": 41359,
+   "url": "https://github.com/ToolJet/ToolJet"
+  },
+  "url": "https://github.com/ToolJet"
+ },
+ "akto-api-security": {
+  "languages": [
+   "Java",
+   "Go Template",
+   "JavaScript",
+   "Go"
+  ],
+  "last_push": "2026-12-04T13:27:29Z",
+  "org": "akto-api-security",
+  "public_repos": 8,
+  "stars": 1600,
+  "top_repo": {
+   "description": "Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organization.",
+   "name": "akto",
+   "stars": 1556,
+   "url": "https://github.com/akto-api-security/akto"
+  },
+  "url": "https://github.com/akto-api-security"
+ },
+ "appsmithorg": {
+  "languages": [
+   "JavaScript",
+   "TypeScript",
+   "MDX",
+   "HTML"
+  ],
+  "last_push": "2026-12-04T15:19:46Z",
+  "org": "appsmithorg",
+  "public_repos": 44,
+  "stars": 41714,
+  "top_repo": {
+   "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+   "name": "appsmith",
+   "stars": 41346,
+   "url": "https://github.com/appsmithorg/appsmith"
+  },
+  "url": "https://github.com/appsmithorg"
+ },
+ "bolna-ai": {
+  "languages": [
+   "TypeScript",
+   "Python",
+   "Go",
+   "Swift"
+  ],
+  "last_push": "2026-12-05T12:21:51Z",
+  "org": "bolna-ai",
+  "public_repos": 9,
+  "stars": 849,
+  "top_repo": {
+   "description": "Conversational voice AI agents",
+   "name": "bolna",
+   "stars": 841,
+   "url": "https://github.com/bolna-ai/bolna"
+  },
+  "url": "https://github.com/bolna-ai"
+ },
+ "chatwoot": {
+  "languages": [
+   "JavaScript",
+   "TypeScript",
+   "Ruby",
+   "Python"
+  ],
+  "last_push": "2026-12-05T12:11:34Z",
+  "org": "chatwoot",
+  "public_repos": 47,
+  "stars": 43078,
+  "top_repo": {
+   "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. \ud83d\udd25\ud83d\udcac",
+   "name": "chatwoot",
+   "stars": 41032,
+   "url": "https://github.com/chatwoot/chatwoot"
+  },
+  "url": "https://github.com/chatwoot"
+ },
+ "coderabbitai": {
+  "languages": [
+   "JavaScript",
+   "Python",
+   "GDScript",
+   "HCL"
+  ],
+  "last_push": "2026-12-05T08:42:32Z",
+  "org": "coderabbitai",
+  "public_repos": 22,
+  "stars": 1083,
+  "top_repo": {
+   "description": "Official awesome-list of CodeRabbit Starters & Resources \u26a1\ufe0f",
+   "name": "awesome-coderabbit",
+   "stars": 613,
+   "url": "https://github.com/coderabbitai/awesome-coderabbit"
+  },
+  "url": "https://github.com/coderabbitai"
+ },
+ "e6data": {
+  "languages": [
+   "Python",
+   "Ruby",
+   "Go",
+   "HCL"
+  ],
+  "last_push": "2026-11-23T13:22:54Z",
+  "org": "e6data",
+  "public_repos": 16,
+  "stars": 58,
+  "top_repo": {
+   "description": "",
+   "name": "e6data-python-connector",
+   "stars": 33,
+   "url": "https://github.com/e6data/e6data-python-connector"
+  },
+  "url": "https://github.com/e6data"
+ },
+ "efficientcomputation": {
+  "languages": [
+   "Python",
+   "Shell",
+   "TypeScript",
+   "Go"
+  ],
+  "last_push": "2026-09-28T22:46:50Z",
+  "org": "efficientcomputation",
+  "public_repos": 7,
+  "stars": 1,
+  "top_repo": {
+   "description": "",
+   "name": "reviz",
+   "stars": 1,
+   "url": "https://github.com/efficientcomputation/reviz"
+  },
+  "url": "https://github.com/efficientcomputation"
+ },
+ "future-agi": {
+  "languages": [
+   "Python",
+   "TypeScript",
+   "MDX",
+   "JavaScript"
+  ],
+  "last_push": "2026-12-05T12:31:18Z",
+  "org": "future-agi",
+  "public_repos": 15,
+  "stars": 2840,
+  "top_repo": {
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Gu",
+   "name": "future-agi",
+   "stars": 2313,
+   "url": "https://github.com/future-agi/future-agi"
+  },
+  "url": "https://github.com/future-agi"
+ },
+ "hasura": {
+  "languages": [
+   "TypeScript",
+   "Go",
+   "JavaScript",
+   "Python"
+  ],
+  "last_push": "2026-12-04T21:21:54Z",
+  "org": "hasura",
+  "public_repos": 90,
+  "stars": 32976,
+  "top_repo": {
+   "description": "Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.",
+   "name": "graphql-engine",
+   "stars": 32123,
+   "url": "https://github.com/hasura/graphql-engine"
+  },
+  "url": "https://github.com/hasura"
+ },
+ "hoppscotch": {
+  "languages": [
+   "TypeScript",
+   "Vue",
+   "Go Template",
+   "MDX"
+  ],
+  "last_push": "2026-12-05T10:57:56Z",
+  "org": "hoppscotch",
+  "public_repos": 13,
+  "stars": 82219,
+  "top_repo": {
+   "description": "Open-Source API Development Ecosystem \u2022 https://hoppscotch.io \u2022 Offline, On-Prem & Cloud \u2022 Web, Desktop & CLI \u2022 Open-Source Alternative to Postman, Insomnia",
+   "name": "hoppscotch",
+   "stars": 81041,
+   "url": "https://github.com/hoppscotch/hoppscotch"
+  },
+  "url": "https://github.com/hoppscotch"
+ },
+ "keploy": {
+  "languages": [
+   "Go",
+   "JavaScript",
+   "HTML",
+   "Python"
+  ],
+  "last_push": "2026-12-05T11:26:10Z",
+  "org": "keploy",
+  "public_repos": 48,
+  "stars": 20905,
+  "top_repo": {
+   "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
+   "name": "keploy",
+   "stars": 20097,
+   "url": "https://github.com/keploy/keploy"
+  },
+  "url": "https://github.com/keploy"
+ },
+ "last9": {
+  "languages": [
+   "Go",
+   "Python",
+   "JavaScript",
+   "TypeScript"
+  ],
+  "last_push": "2026-12-05T11:10:33Z",
+  "org": "last9",
+  "public_repos": 83,
+  "stars": 817,
+  "top_repo": {
+   "description": "SLOs, Error windows and alerts are complicated. Here an attempt to make it easy",
+   "name": "slo-computer",
+   "stars": 132,
+   "url": "https://github.com/last9/slo-computer"
+  },
+  "url": "https://github.com/last9"
+ },
+ "lossfunk": {
+  "languages": [
+   "Python",
+   "Jupyter Notebook",
+   "HTML",
+   "C++"
+  ],
+  "last_push": "2026-12-03T09:07:20Z",
+  "org": "lossfunk",
+  "public_repos": 34,
+  "stars": 230,
+  "top_repo": {
+   "description": "",
+   "name": "indiaml-tracker",
+   "stars": 91,
+   "url": "https://github.com/Lossfunk/indiaml-tracker"
+  },
+  "url": "https://github.com/lossfunk"
+ },
+ "makeplane": {
+  "languages": [
+   "Python",
+   "TypeScript",
+   "Go Template",
+   "Shell"
+  ],
+  "last_push": "2026-12-04T11:32:46Z",
+  "org": "makeplane",
+  "public_repos": 12,
+  "stars": 64231,
+  "top_repo": {
+   "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+   "name": "plane",
+   "stars": 63763,
+   "url": "https://github.com/makeplane/plane"
+  },
+  "url": "https://github.com/makeplane"
+ },
+ "maximhq": {
+  "languages": [
+   "Go",
+   "Python",
+   "TypeScript",
+   "JavaScript"
+  ],
+  "last_push": "2026-12-05T11:14:56Z",
+  "org": "maximhq",
+  "public_repos": 15,
+  "stars": 10286,
+  "top_repo": {
+   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failo",
+   "name": "bifrost",
+   "stars": 10216,
+   "url": "https://github.com/maximhq/bifrost"
+  },
+  "url": "https://github.com/maximhq"
+ },
+ "mem0ai": {
+  "languages": [
+   "Python",
+   "TypeScript"
+  ],
+  "last_push": "2026-12-04T15:29:48Z",
+  "org": "mem0ai",
+  "public_repos": 8,
+  "stars": 70421,
+  "top_repo": {
+   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+   "name": "mem0",
+   "stars": 70084,
+   "url": "https://github.com/mem0ai/mem0"
+  },
+  "url": "https://github.com/mem0ai"
+ },
+ "middleware-labs": {
+  "languages": [
+   "Go",
+   "JavaScript",
+   "TypeScript",
+   "Python"
+  ],
+  "last_push": "2026-12-04T12:30:11Z",
+  "org": "middleware-labs",
+  "public_repos": 73,
+  "stars": 104,
+  "top_repo": {
+   "description": "Middleware Agent for Linux, Kubernetes, Docker, Windows & macOS",
+   "name": "mw-agent",
+   "stars": 79,
+   "url": "https://github.com/middleware-labs/mw-agent"
+  },
+  "url": "https://github.com/middleware-labs"
+ },
+ "nudgebee": {
+  "languages": [
+   "Go",
+   "Shell",
+   "TypeScript",
+   "Python"
+  ],
+  "last_push": "2026-12-05T12:12:51Z",
+  "org": "nudgebee",
+  "public_repos": 19,
+  "stars": 532,
+  "top_repo": {
+   "description": "Open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams. AI agents investigate incidents, cut cloud and Kubernetes waste and run appro",
+   "name": "nudgebee",
+   "stars": 525,
+   "url": "https://github.com/nudgebee/nudgebee"
+  },
+  "url": "https://github.com/nudgebee"
+ },
+ "openbenchmarks-labs": {
+  "languages": [
+   "Python"
+  ],
+  "last_push": "2026-12-05T08:15:25Z",
+  "org": "openbenchmarks-labs",
+  "public_repos": 11,
+  "stars": 44,
+  "top_repo": {
+   "description": "Open, independent benchmark on APIs for company news: web search APIs and news indexes graded on recent, verified company news for AI agents, one query each, no",
+   "name": "OB-Company-News",
+   "stars": 6,
+   "url": "https://github.com/openbenchmarks-labs/OB-Company-News"
+  },
+  "url": "https://github.com/openbenchmarks-labs"
+ },
+ "raga-ai-hub": {
+  "languages": [
+   "Python"
+  ],
+  "last_push": "2026-02-11T14:43:33Z",
+  "org": "raga-ai-hub",
+  "public_repos": 3,
+  "stars": 16341,
+  "top_repo": {
+   "description": "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system,",
+   "name": "RagaAI-Catalyst",
+   "stars": 16196,
+   "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst"
+  },
+  "url": "https://github.com/raga-ai-hub"
+ },
+ "scalekit-inc": {
+  "languages": [
+   "TypeScript",
+   "Python",
+   "HTML",
+   "JavaScript"
+  ],
+  "last_push": "2026-12-05T04:08:28Z",
+  "org": "scalekit-inc",
+  "public_repos": 59,
+  "stars": 123,
+  "top_repo": {
+   "description": "Python SDK for Scalekit \u2014 auth stack for agents. SAML, OIDC, SCIM, MCP Auth, agent auth, tool-calling.",
+   "name": "scalekit-sdk-python",
+   "stars": 77,
+   "url": "https://github.com/scalekit-inc/scalekit-sdk-python"
+  },
+  "url": "https://github.com/scalekit-inc"
+ },
+ "simpli-smart": {
+  "languages": [
+   "Python"
+  ],
+  "last_push": "2026-11-03T14:15:47Z",
+  "org": "simpli-smart",
+  "public_repos": 4,
+  "stars": 1,
+  "top_repo": {
+   "description": "",
+   "name": "pipecat-simplismart",
+   "stars": 1,
+   "url": "https://github.com/simpli-smart/pipecat-simplismart"
+  },
+  "url": "https://github.com/simpli-smart"
+ },
+ "soketlabs": {
+  "languages": [
+   "JavaScript",
+   "Python",
+   "Rust",
+   "MDX"
+  ],
+  "last_push": "2026-12-05T07:57:43Z",
+  "org": "soketlabs",
+  "public_repos": 13,
+  "stars": 71,
+  "top_repo": {
+   "description": "Open source agent harness written in Rust",
+   "name": "loop",
+   "stars": 38,
+   "url": "https://github.com/soketlabs/loop"
+  },
+  "url": "https://github.com/soketlabs"
+ },
+ "supertokens": {
+  "languages": [
+   "TypeScript",
+   "JavaScript",
+   "Java",
+   "Shell"
+  ],
+  "last_push": "2026-12-04T16:13:21Z",
+  "org": "supertokens",
+  "public_repos": 64,
+  "stars": 16836,
+  "top_repo": {
+   "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito ",
+   "name": "supertokens-core",
+   "stars": 15348,
+   "url": "https://github.com/supertokens/supertokens-core"
+  },
+  "url": "https://github.com/supertokens"
+ },
+ "truefoundry": {
+  "languages": [
+   "HCL",
+   "Python",
+   "TypeScript",
+   "Jupyter Notebook"
+  ],
+  "last_push": "2026-12-05T08:37:36Z",
+  "org": "truefoundry",
+  "public_repos": 57,
+  "stars": 7008,
+  "top_repo": {
+   "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+   "name": "trueforge",
+   "stars": 6696,
+   "url": "https://github.com/truefoundry/trueforge"
+  },
+  "url": "https://github.com/truefoundry"
+ }
+}
