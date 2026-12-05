@@ -139,3 +139,19 @@ async def test_draft_graph_revises_ungrounded_then_interrupts_and_sends(seeded, 
     assert draft.status == "sent" and person.stage == "sent"
     assert events == ["drafted", "sent"]
     assert sent["intended"].endswith("@bolna.ai") or sent["intended"] == ""
+
+
+async def test_spawn_from_worker_thread():
+    import asyncio
+
+    from app.runtime import Runtime
+
+    rt = Runtime()
+    rt.loop = asyncio.get_running_loop()
+    done = asyncio.Event()
+
+    async def job():
+        done.set()
+
+    await asyncio.to_thread(rt.spawn, job())
+    await asyncio.wait_for(done.wait(), 2)

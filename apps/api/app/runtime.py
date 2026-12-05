@@ -43,8 +43,10 @@ class Runtime:
         self.draft_graph = None
         self.semaphore = asyncio.Semaphore(get_settings().ollama_parallel)
         self.tasks: set[asyncio.Task] = set()
+        self.loop: asyncio.AbstractEventLoop | None = None
 
     async def start(self, checkpointer=None) -> None:
+        self.loop = asyncio.get_running_loop()
         if checkpointer is None:
             self.conn = await aiosqlite.connect(get_settings().checkpoint_path)
             checkpointer = AsyncSqliteSaver(self.conn)
@@ -57,11 +59,18 @@ class Runtime:
         if self.conn:
             await self.conn.close()
 
-    def spawn(self, coro) -> asyncio.Task:
+    def spawn(self, coro) -> None:
+        try:
+            asyncio.get_running_loop()
+        except RuntimeError:
+            self.loop.call_soon_threadsafe(self._track, coro)
+        else:
+            self._track(coro)
+
+    def _track(self, coro) -> None:
         task = asyncio.create_task(coro)
         self.tasks.add(task)
         task.add_done_callback(self.tasks.discard)
-        return task
 
 
 runtime = Runtime()
