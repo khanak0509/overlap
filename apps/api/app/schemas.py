@@ -53,7 +53,7 @@ class Sentence(BaseModel):
 class EmailDraft(BaseModel):
     subject: str
     greeting: str = Field(description="e.g. 'Hey Prateek,'")
-    sentences: list[Sentence]
+    sentences: list[Sentence] = Field(min_length=3, max_length=12)
 
 
 class Unsupported(BaseModel):

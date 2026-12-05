@@ -37,6 +37,7 @@ async def run_one(graph, person_id: int) -> dict:
     elapsed = time.time() - t0
     with session() as s:
         row = s.get(Draft, d.id)
+        best = min(reversed(checks), key=draft_email.draft_score) if checks else None
         result = {
             "person_id": person_id,
             "draft_id": d.id,
@@ -46,8 +47,8 @@ async def run_one(graph, person_id: int) -> dict:
             "revisions": row.revision,
             "first_unsupported": len(checks[0]["unsupported"]) if checks else None,
             "first_lint": len(checks[0]["lint"]) if checks else None,
-            "final_unsupported": len(checks[-1]["unsupported"]) if checks else None,
-            "final_lint": len(checks[-1]["lint"]) if checks else None,
+            "final_unsupported": len(best["unsupported"]) if best else None,
+            "final_lint": len(best["lint"]) if best else None,
             "words": len(preflight.words(row.body)) if row.body else 0,
             "banned": sum(p in row.body.lower() for p in preflight.BANNED_PHRASES),
             "cited_hooks": row.checks.get("personal_hooks", 0) if row.checks else 0,

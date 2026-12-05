@@ -229,12 +229,17 @@ async def check(state: DraftState) -> DraftState:
     }
     out: DraftState = {"feedback": feedback, "checks": checks}
     best = state.get("best")
-    if not best or (len(unsupported), len(issues)) <= (
-        len(best["checks"]["unsupported"]),
-        len(best["checks"]["lint"]),
-    ):
+    if not best or draft_score(checks) <= draft_score(best["checks"]):
         out["best"] = {"draft": draft, "checks": checks}
     return out
+
+
+HARD_ISSUES = ("too short", "greets the wrong name", "unfilled placeholder", "mentions a sensitive")
+
+
+def draft_score(checks: dict) -> tuple[int, int, int]:
+    hard = sum(issue.startswith(HARD_ISSUES) for issue in checks["lint"])
+    return hard, len(checks["unsupported"]), len(checks["lint"]) - hard
 
 
 def route_after_check(state: DraftState) -> str:

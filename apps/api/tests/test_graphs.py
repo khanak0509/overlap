@@ -173,3 +173,9 @@ async def test_check_keeps_better_earlier_version(seeded):
     )
     assert len(out["checks"]["unsupported"]) == 2
     assert "best" not in out
+
+
+def test_empty_draft_never_beats_a_real_one():
+    empty = {"lint": ["too short (0 words)"], "unsupported": []}
+    real = {"lint": [], "unsupported": [{"index": 1}]}
+    assert draft_email.draft_score(real) < draft_email.draft_score(empty)
