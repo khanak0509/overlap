@@ -81,14 +81,28 @@ def lint(subject: str, body: str, person_name: str = "") -> list[str]:
     return issues
 
 
-def ungrounded_numbers(sentence: str, cited_texts: list[str]) -> list[str]:
-    evidence = " ".join(cited_texts).lower().replace(",", "")
+SCALE = {"k": 1e3, "lakh": 1e5, "crore": 1e7}
+
+
+def number_values(text: str) -> list[tuple[str, float]]:
     out = []
-    for raw in NUMBER.findall(sentence):
-        core = re.sub(r"[^\d.]", "", raw).strip(".")
-        if core and len(core) >= 1 and core not in evidence:
-            out.append(raw.strip())
+    for m in NUMBER.finditer(text):
+        raw = m.group(0).strip()
+        digits = re.match(r"[\d,.]*\d", raw)
+        if not digits:
+            continue
+        try:
+            value = float(digits.group(0).replace(",", ""))
+        except ValueError:
+            continue
+        suffix = raw[digits.end() :].strip().lower()
+        out.append((raw, round(value * SCALE.get(suffix, 1), 4)))
     return out
+
+
+def ungrounded_numbers(sentence: str, cited_texts: list[str]) -> list[str]:
+    evidence = {v for _, v in number_values(" ".join(cited_texts))}
+    return [raw for raw, value in number_values(sentence) if value not in evidence]
 
 
 def readability(body: str) -> float:

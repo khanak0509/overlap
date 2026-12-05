@@ -89,7 +89,8 @@ GROUND_CHECK = ChatPromptTemplate.from_messages(
             "You fact-check a cold email written in the first person by the sender. Facts marked 'about me' are "
             "from the sender's own resume, so 'I built X' is supported when X is listed there. Facts marked "
             "'about <name>' describe that company or person. Flag a sentence only if it states something the cited "
-            "facts do not say, contradicts them, changes a number, or attributes a fact to the wrong person. "
+            "facts do not say, contradicts them, changes or rounds a number, changes what a number counts (e.g. "
+            "'0 failures' when the fact says '0 episodes credited'), or attributes a fact to the wrong person. "
             "Faithful paraphrase and summaries are fine. Opinions, greetings and the ask need no support. Return "
             "only the sentences that fail, with a short reason; an empty list if none do.",
         ),

@@ -209,3 +209,13 @@ def test_terms_stem_and_drop_stopwords():
     from app.services.context import terms
 
     assert terms("RL environments for the on-call agents") == {"rl", "environment", "call", "agent"}
+
+
+def test_rounded_numbers_are_ungrounded():
+    fact = [
+        "across 3,424 evaluation episodes, 0 got credit; scaled Nandi to 10,000 users; 1.6 lakh+ participants"
+    ]
+    assert preflight.ungrounded_numbers("0 hacks in 3k episodes", fact) == ["3k"]
+    assert preflight.ungrounded_numbers("3,424 episodes and 10K users", fact) == []
+    assert preflight.ungrounded_numbers("1.6 lakh participants", fact) == []
+    assert preflight.ungrounded_numbers("Precision@5 rose to 0.88", ["Precision@5 from 0.36 to 0.88"]) == []

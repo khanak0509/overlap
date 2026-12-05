@@ -113,6 +113,11 @@ def get_draft(draft_id: int, s: Session = Depends(get_session)) -> dict:
 @router.patch("/drafts/{draft_id}")
 def edit(draft_id: int, body: DraftEdit, s: Session = Depends(get_session)) -> dict:
     d = s.get(Draft, draft_id)
+    if d and d.status == "failed" and body.action == "discard":
+        d.status = "discarded"
+        s.add(d)
+        s.commit()
+        return {"id": draft_id, "status": d.status}
     if not d or d.status != "review":
         raise HTTPException(409, "only drafts in review can be edited")
     p = s.get(Person, d.person_id)
@@ -132,6 +137,11 @@ def edit(draft_id: int, body: DraftEdit, s: Session = Depends(get_session)) -> d
 @router.post("/drafts/{draft_id}/decision")
 def decide(draft_id: int, body: Decision, s: Session = Depends(get_session)) -> dict:
     d = s.get(Draft, draft_id)
+    if d and d.status == "failed" and body.action == "discard":
+        d.status = "discarded"
+        s.add(d)
+        s.commit()
+        return {"id": draft_id, "status": d.status}
     if not d or d.status != "review":
         raise HTTPException(409, f"draft is {d.status if d else 'missing'}, not awaiting review")
     d.status = (
