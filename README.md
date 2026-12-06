@@ -153,7 +153,7 @@ Measured with `make eval` on 20 real drafts (top 20 ranked founders, MacBook Air
 | Drafts marked *Ready* | **80%** |
 | Median length | **111 words** |
 | Median time per draft | **102 s** (p90 131 s) |
-| Database | **74** startups · **147** founders · **1,076** facts · **323** sources |
+| Database | **74** startups · **147** founders · **1,076** facts · **353** sources |
 | Startups on Google Workspace (from MX) | **92%** |
 | Cost to run | **₹0** |
 
