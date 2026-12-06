@@ -4,6 +4,8 @@
 
 Everything runs on your Mac with open models through Ollama. No API keys, no paid services, and your CV never leaves the machine.
 
+**Live read-only demo:** https://overlap-demo-xi.vercel.app (a snapshot of a real local run; sending and drafting are disabled there).
+
 > Built for the Proofr founding full-stack internship assignment, with mpped.com as the reference product. Mapped targets investment banking; Overlap targets Indian startups, with its own sourced database.
 
 ## What makes it different
