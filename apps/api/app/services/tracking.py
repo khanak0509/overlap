@@ -43,7 +43,6 @@ def due_follow_ups(s: Session) -> list[dict]:
 
 def analytics(s: Session) -> dict:
     events = list(s.exec(select(OutreachEvent).order_by(OutreachEvent.at)))
-    counts = Counter(e.type for e in events)
     sent_people = {e.person_id for e in events if e.type == "sent"}
     replied_people = {e.person_id for e in events if e.type == "replied"}
     first_sent: dict[int, datetime] = {}
@@ -61,11 +60,11 @@ def analytics(s: Session) -> dict:
     reply_hours.sort()
     return {
         "tiles": {
-            "drafted": counts["drafted"],
+            "drafted": len({e.person_id for e in events if e.type == "drafted"}),
             "sent": len(sent_people),
             "replied": len(replied_people),
             "reply_rate": round(len(replied_people) / len(sent_people), 3) if sent_people else 0,
-            "median_reply_hours": round(reply_hours[len(reply_hours) // 2], 1) if reply_hours else None,
+            "median_reply_hours": round(reply_hours[len(reply_hours) // 2], 3) if reply_hours else None,
             "meetings": stage_counts["meeting"],
             "follow_ups_due": len(due_follow_ups(s)),
         },

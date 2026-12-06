@@ -12,6 +12,13 @@ type Analytics = {
   stages: Record<string, number>;
 };
 
+function formatHours(h: number | null) {
+  if (h === null) return "-";
+  if (h < 1) return `${Math.max(1, Math.round(h * 60))} min`;
+  if (h < 48) return `${Math.round(h * 10) / 10}h`;
+  return `${Math.round(h / 24)}d`;
+}
+
 export default function AnalyticsPage() {
   const a = useQuery({ queryKey: ["analytics"], queryFn: () => get<Analytics>("/outreach/analytics") });
   const t = a.data?.tiles;
@@ -24,7 +31,7 @@ export default function AnalyticsPage() {
             <Stat label="Drafted" value={t.drafted} /><Stat label="Sent" value={t.sent} />
             <Stat label="Replied" value={t.replied} tone={t.replied ? "green" : undefined} />
             <Stat label="Reply rate" value={`${Math.round(t.reply_rate * 100)}%`} />
-            <Stat label="Median reply time" value={t.median_reply_hours === null ? "-" : `${t.median_reply_hours}h`} />
+            <Stat label="Median reply time" value={formatHours(t.median_reply_hours)} />
             <Stat label="Meetings" value={t.meetings} />
           </div>
         )}

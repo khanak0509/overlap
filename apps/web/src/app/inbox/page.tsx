@@ -19,7 +19,14 @@ export default function InboxPage() {
     onSuccess: (d) => { toast.success("Writing a follow-up", { action: { label: "Open", onClick: () => (window.location.href = `/drafts?open=${d.id}`) } }); qc.invalidateQueries(); },
     onError: (e) => toast.error((e as Error).message),
   });
-  const replies = (events.data ?? []).filter((e) => e.type === "replied");
+  const replies = Object.values(
+    (events.data ?? []).filter((e) => e.type === "replied").reduce<Record<number, (typeof events.data & object)[number]>>((acc, e) => {
+      const prev = acc[e.person_id];
+      const auto = (x: typeof e) => !(x.meta as { manual?: boolean } | undefined)?.manual;
+      if (!prev || (auto(e) && !auto(prev))) acc[e.person_id] = e;
+      return acc;
+    }, {}),
+  );
 
   return (
     <Page crumbs={[{ label: "Inbox" }]}>
