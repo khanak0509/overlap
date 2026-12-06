@@ -93,26 +93,29 @@ async def run(person_ids: list[int] | None = None, probe: bool | None = None) ->
         s.exec(delete(EmailCandidate).where(EmailCandidate.person_id.in_(ids)))
         s.add_all(rows)
         s.commit()
-        summary = summarize(s, reports, probe)
+        summary = summarize(s, probe)
         kv_set(s, "email_run", summary)
     return summary
 
 
-def summarize(s, reports: dict, probe: bool) -> dict:
+def summarize(s, probe: bool) -> dict:
     best = list(s.exec(select(EmailCandidate).where(EmailCandidate.is_best.is_(True))))  # noqa: E712
     statuses: dict[str, int] = defaultdict(int)
     for row in best:
         statuses[row.status] += 1
+    domains: dict[str, EmailCandidate] = {}
+    for row in best:
+        domains.setdefault(row.address.rsplit("@", 1)[-1].lower(), row)
     providers: dict[str, int] = defaultdict(int)
-    for r in reports.values():
-        providers[r.provider] += 1
-    known_catch_all = [r.catch_all for r in reports.values() if r.catch_all is not None]
+    for row in domains.values():
+        providers[row.provider or "none"] += 1
+    known_catch_all = [r.catch_all for r in domains.values() if r.catch_all is not None]
     return {
         "ran_at": now().isoformat(),
         "people": len(best),
-        "domains": len(reports),
-        "domains_with_mx": sum(1 for r in reports.values() if r.mx),
-        "providers": dict(providers),
+        "domains": len(domains),
+        "domains_with_mx": sum(1 for r in domains.values() if r.mx_ok),
+        "providers": dict(sorted(providers.items(), key=lambda kv: -kv[1])),
         "statuses": dict(statuses),
         "probe_enabled": probe,
         "catch_all_rate": (sum(known_catch_all) / len(known_catch_all)) if known_catch_all else None,

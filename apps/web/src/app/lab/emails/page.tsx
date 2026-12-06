@@ -24,7 +24,7 @@ export default function EmailsPage() {
   const [open, setOpen] = useState<number | null>(null);
   const data = useQuery({ queryKey: ["lab-emails"], queryFn: () => get<{ summary: Summary; rows: Row[] }>("/lab/emails"), refetchInterval: 5000 });
   const run = useMutation({
-    mutationFn: () => send<{ queued: number }>("/lab/emails/run", "POST", { limit: 40 }),
+    mutationFn: () => send<{ queued: number }>("/lab/emails/run", "POST", { limit: 500 }),
     onSuccess: (r) => { toast.success(`Checking ${r.queued} founders`, { description: "DNS lookups take a few seconds." }); setTimeout(() => qc.invalidateQueries(), 4000); },
     onError: (e) => toast.error((e as Error).message),
   });
@@ -32,7 +32,7 @@ export default function EmailsPage() {
   const rows = data.data?.rows ?? [];
   return (
     <Page crumbs={[{ label: "Lab" }, { label: "Email finder" }]}
-      actions={<Button variant="primary" icon={run.isPending ? <Loader2 size={14} className="animate-spin" /> : <MailSearch size={14} />} onClick={() => run.mutate()}>Run on sample</Button>}>
+      actions={<Button variant="primary" icon={run.isPending ? <Loader2 size={14} className="animate-spin" /> : <MailSearch size={14} />} onClick={() => run.mutate()}>Re-check all founders</Button>}>
       <div className="max-w-[1100px] mx-auto px-5 md:px-8 py-8 space-y-6">
         <div className="grid md:grid-cols-[minmax(0,1fr)_380px] gap-6">
           <div>
