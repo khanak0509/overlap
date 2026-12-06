@@ -1,6 +1,6 @@
 "use client";
 
-import { Background, Handle, Position, ReactFlow, type Edge, type Node, type NodeProps } from "@xyflow/react";
+import { Background, Handle, Position, ReactFlow, useNodesState, type Edge, type Node, type NodeProps } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
 import { useQuery } from "@tanstack/react-query";
 import { Check, CircleAlert, Hand, Loader2, Mail, PenLine, Search, ShieldCheck, Sparkles, Target } from "lucide-react";
@@ -101,6 +101,13 @@ export function RunCanvas({ events, height = 300, onSelect, selected }: {
     data: { name, state: states[name] ?? { status: "idle", count: 0 }, selected: selected === name },
     draggable: false,
   })), [shape.data, states, selected]);
+  const [rfNodes, setRfNodes, onNodesChange] = useNodesState<Node>(nodes);
+  useEffect(() => {
+    setRfNodes((prev) => nodes.map((n) => {
+      const old = prev.find((p) => p.id === n.id);
+      return old ? { ...old, position: n.position, data: n.data } : n;
+    }));
+  }, [nodes]);
   const edges: Edge[] = useMemo(() => (shape.data?.edges ?? []).map(([a, b]) => {
     const live = states[a]?.status === "done" && (states[b]?.status && states[b].status !== "idle");
     const loop = (a === "check" && b === "write") || (a === "review" && b === "pick_hooks");
@@ -114,7 +121,7 @@ export function RunCanvas({ events, height = 300, onSelect, selected }: {
 
   return (
     <div className="rounded-xl border border-line overflow-hidden" style={{ height }}>
-      <ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} fitView fitViewOptions={{ padding: 0.12 }}
+      <ReactFlow nodes={rfNodes} onNodesChange={onNodesChange} edges={edges} nodeTypes={nodeTypes} fitView fitViewOptions={{ padding: 0.12 }}
         proOptions={{ hideAttribution: true }} nodesConnectable={false} elementsSelectable={!!onSelect}
         onNodeClick={(_, n) => onSelect?.(n.id)} panOnScroll zoomOnScroll={false} minZoom={0.4}>
         <Background color="#d9dde3" gap={16} size={1} />

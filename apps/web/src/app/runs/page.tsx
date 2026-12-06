@@ -50,7 +50,7 @@ function RunsInner() {
           <div className="space-y-4 min-w-0">
             <div className="flex items-center gap-2">
               <div className="text-[15px] font-semibold">Run #{openId}</div>
-              {open?.person && <span className="text-ink-3">· draft for {open.person}</span>}
+              {open?.person && <span className="text-ink-3">· {open.graph} · {open.person}</span>}
               {open && <Chip className="ml-auto" tone={open.status === "failed" ? "red" : open.status === "waiting" ? "purple" : open.status === "running" ? "accent" : "green"}>{open.status}</Chip>}
             </div>
             <div className="dot-grid rounded-xl"><RunCanvas events={events} height={330} onSelect={setNode} selected={node} /></div>
