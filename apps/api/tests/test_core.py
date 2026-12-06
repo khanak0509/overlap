@@ -219,3 +219,12 @@ def test_rounded_numbers_are_ungrounded():
     assert preflight.ungrounded_numbers("3,424 episodes and 10K users", fact) == []
     assert preflight.ungrounded_numbers("1.6 lakh participants", fact) == []
     assert preflight.ungrounded_numbers("Precision@5 rose to 0.88", ["Precision@5 from 0.36 to 0.88"]) == []
+
+
+def test_spam_check_ignores_real_metrics():
+    body = "Hey A,\n\nI hit a 100% guardrail catch rate and trained on free Kaggle T4s.\n\nThanks"
+    assert preflight.report("Hi", body, 1, True, None, "A")["spam_words"] == []
+    assert preflight.report("Hi", "Act now, it's 100% free!", 1, True, None, "A")["spam_words"] == [
+        "100% free",
+        "act now",
+    ]

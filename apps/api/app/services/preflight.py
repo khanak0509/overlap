@@ -37,7 +37,18 @@ BANNED_PHRASES = [
     "groundbreaking",
 ]
 
-SPAM_WORDS = ["free", "guarantee", "urgent", "act now", "100%", "risk-free", "winner", "click here", "$$$"]
+SPAM_WORDS = [
+    "100% free",
+    "for free",
+    "free trial",
+    "guarantee",
+    "urgent",
+    "act now",
+    "risk-free",
+    "winner",
+    "click here",
+    "$$$",
+]
 
 SENSITIVE = re.compile(
     r"\b(caste|religion|religious|hindu|muslim|christian|sikh|brahmin|dalit|married|wife|husband|"
