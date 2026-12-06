@@ -113,13 +113,16 @@ function Editor({ id, onNext }: { id: number; onNext: () => void }) {
   if (!d) return <div className="p-8 space-y-3"><Skeleton className="h-6 w-1/2" /><Skeleton className="h-40" /></div>;
   const busy = ["queued", "generating", "sending"].includes(d.status);
   const addPs = () => {
-    const ps = `\n\nP.S. Happy to put together ${d.proof_of_work.replace(/^an? /i, (m) => m.toLowerCase())} if that's useful.`;
+    const idea = d.proof_of_work.trim().replace(/\.$/, "");
+    const ps = /^(I|I'd|I'll|I can|I could)\b/.test(idea)
+      ? `\n\nP.S. ${idea}, if that's useful.`
+      : `\n\nP.S. Happy to put together ${idea.replace(/^an? /i, (m) => m.toLowerCase())} if that's useful.`;
     setBody((b) => b.replace(/\n\nThanks/, `${ps}\n\nThanks`));
     setEditing(true);
   };
 
   return (
-    <div className="grid min-[1440px]:grid-cols-[minmax(0,1fr)_300px] gap-6 p-5 md:p-8 max-w-[1200px]">
+    <div className={cn("grid gap-6 p-5 md:p-8 max-w-[1200px]", !busy && "min-[1440px]:grid-cols-[minmax(0,1fr)_300px]")}>
       <div className="min-w-0 space-y-5">
         <div className="flex items-start gap-3">
           <Avatar name={d.person.name} size={36} />
@@ -136,7 +139,7 @@ function Editor({ id, onNext }: { id: number; onNext: () => void }) {
 
         {busy && (
           <div className="space-y-3">
-            <RunCanvas events={events} height={260} />
+            <RunCanvas events={events} height={340} />
             <RunLog events={events} />
           </div>
         )}
