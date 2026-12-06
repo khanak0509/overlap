@@ -186,3 +186,24 @@ def test_plan_gaps_flags_unnamed_uncited_project():
     hooks = {"my_fact_ids": ["U21"], "company_fact_ids": ["F4"]}
     gaps = draft_email.plan_gaps(draft, hooks, {"work_names": {"U21": "oncallgym"}})
     assert len(gaps) == 2 and "oncallgym" in gaps[0]
+
+
+def test_repair_citations_attaches_fact_holding_the_numbers():
+    facts = {
+        "U5": "(about me) project: Desk — Boosted throughput 4.3x and cut errors from 43% to 0% at 200 users.",
+        "U3": "(about me) experience: 3i — Scaled Nandi to 10,000 users with Redis.",
+        "F9": "(about them) company: CodeAnt AI reviews code.",
+    }
+    draft = {
+        "sentences": [
+            {
+                "paragraph": 2,
+                "text": "Built Desk with 4.3x throughput and 0% errors at 200 users.",
+                "fact_ids": [],
+            },
+            {"paragraph": 2, "text": "I scaled Nandi to 50,000 users.", "fact_ids": []},
+        ]
+    }
+    out = draft_email.repair_citations(draft, facts)
+    assert out["sentences"][0]["fact_ids"] == ["U5"]
+    assert out["sentences"][1]["fact_ids"] == []

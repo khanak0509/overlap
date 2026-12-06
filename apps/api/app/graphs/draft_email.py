@@ -200,8 +200,32 @@ def plan_gaps(draft: dict, hooks: dict, ctx: dict) -> list[str]:
     return gaps
 
 
+def repair_citations(draft: dict, facts: dict[str, str]) -> dict:
+    sentences = []
+    for st in draft["sentences"]:
+        cited = list(st["fact_ids"])
+        missing = preflight.ungrounded_numbers(st["text"], [facts.get(i, "") for i in cited])
+        words = {w for w in re.findall(r"[a-z0-9]{4,}", st["text"].lower())}
+        for raw in missing:
+            value = {v for _, v in preflight.number_values(raw)}
+            holders = [
+                fid
+                for fid, text in facts.items()
+                if fid not in cited and value & {v for _, v in preflight.number_values(text)}
+            ]
+            if holders:
+                holders.sort(key=lambda f: -len(words & set(re.findall(r"[a-z0-9]{4,}", facts[f].lower()))))
+                cited.append(holders[0])
+                if not preflight.ungrounded_numbers(st["text"], [facts.get(i, "") for i in cited]):
+                    break
+        sentences.append({**st, "fact_ids": cited})
+    return {**draft, "sentences": sentences}
+
+
 async def check(state: DraftState) -> DraftState:
     draft, ctx = state["draft"], state["ctx"]
+    with session() as s:
+        draft = repair_citations(draft, fact_texts(s, ctx.get("known_ids", [])))
     text = body_text(draft)
     issues = preflight.lint(draft["subject"], f"{draft['greeting']}\n\n{text}", ctx["person_name"])
     issues += plan_gaps(draft, state.get("hooks") or {}, ctx)
@@ -242,7 +266,7 @@ async def check(state: DraftState) -> DraftState:
         "judge": judge_status,
         "revision": state.get("revision", 1),
     }
-    out: DraftState = {"feedback": feedback, "checks": checks}
+    out: DraftState = {"feedback": feedback, "checks": checks, "draft": draft}
     best = state.get("best")
     if not best or draft_score(checks) <= draft_score(best["checks"]):
         out["best"] = {"draft": draft, "checks": checks}
