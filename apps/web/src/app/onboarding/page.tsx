@@ -2,7 +2,7 @@
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { AnimatePresence, motion } from "motion/react";
-import { Check, FileUp, Loader2, Plus, Sparkles, Trash2, UploadCloud } from "lucide-react";
+import { Check, ChevronDown, FileUp, Loader2, Plus, Sparkles, Trash2, UploadCloud } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
@@ -50,16 +50,81 @@ function Toggle({ on, children, onClick }: { on: boolean; children: React.ReactN
   );
 }
 
+const RICH = new Set(["education", "experience", "project", "achievement"]);
+const DOT: Record<Tone, string> = {
+  green: "bg-green", blue: "bg-blue", purple: "bg-purple", accent: "bg-accent", yellow: "bg-yellow", red: "bg-red", neutral: "bg-ink-4",
+};
+
+function splitDetail(fact: UserFact): { meta: string; points: string[] } {
+  const parts = (fact.detail || "").split(" · ").map((p) => p.trim()).filter(Boolean);
+  const isMeta = (p: string) => p.length < 60 && !/[.;]\s/.test(p) && !p.endsWith(".");
+  const meta = parts.filter(isMeta);
+  const prose = parts.filter((p) => !isMeta(p)).join(" ");
+  const points = prose.split(/(?<=[.;])\s+(?=[A-Z0-9])/).map((p) => p.trim()).filter(Boolean);
+  return { meta: meta.join(" · "), points };
+}
+
+function RemoveButton({ label, onClick }: { label: string; onClick: () => void }) {
+  return (
+    <button onClick={(e) => { e.stopPropagation(); onClick(); }} aria-label={`Remove ${label}`}
+      className="shrink-0 h-6 w-6 grid place-items-center rounded-md text-ink-4 opacity-0 group-hover:opacity-100 focus:opacity-100 hover:bg-red-bg hover:text-red transition">
+      <Trash2 size={12} />
+    </button>
+  );
+}
+
+function FactRow({ fact, tone, onDelete }: { fact: UserFact; tone: Tone; onDelete: () => void }) {
+  const [open, setOpen] = useState(false);
+  const { meta, points } = splitDetail(fact);
+  const expandable = points.length > 0;
+  const [name, tagline] = fact.value.split(/\s+[–—-]\s+/, 2);
+  const sub = [tagline, meta, fact.source === "manual" ? "added by you" : ""].filter(Boolean).join(" · ");
+  return (
+    <motion.div layout="position" initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, height: 0 }}
+      transition={{ duration: 0.18 }} className="group rounded-lg border border-line bg-canvas hover:border-[#d5dae1] transition-colors">
+      <div role={expandable ? "button" : undefined} tabIndex={expandable ? 0 : undefined}
+        onClick={() => expandable && setOpen(!open)} onKeyDown={(e) => expandable && e.key === "Enter" && setOpen(!open)}
+        className={cn("flex items-start gap-2.5 px-3 py-2.5", expandable && "cursor-pointer")}>
+        <span className={cn("mt-[7px] h-1.5 w-1.5 rounded-full shrink-0", DOT[tone])} />
+        <div className="min-w-0 flex-1">
+          <div className="text-[13px] font-medium text-ink leading-snug break-words">{name}</div>
+          {sub && <div className="text-[12px] text-ink-3 mt-0.5 break-words">{sub}</div>}
+          {expandable && !open && <div className="text-[12px] text-ink-4 mt-0.5 line-clamp-1">{points[0]}</div>}
+        </div>
+        {expandable && <ChevronDown size={14} className={cn("mt-1 shrink-0 text-ink-4 transition-transform", open && "rotate-180")} />}
+        <RemoveButton label={fact.value} onClick={onDelete} />
+      </div>
+      <AnimatePresence initial={false}>
+        {open && (
+          <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.2, ease: [0.2, 0, 0, 1] }} className="overflow-hidden">
+            <ul className="px-3 pb-3 pl-[26px] space-y-1.5">
+              {points.map((p, i) => (
+                <li key={i} className="text-[12.5px] text-ink-2 leading-relaxed list-none relative pl-3 before:content-[''] before:absolute before:left-0 before:top-[9px] before:h-1 before:w-1 before:rounded-full before:bg-ink-4">{p}</li>
+              ))}
+            </ul>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.div>
+  );
+}
+
+function prettyLink(url: string) {
+  return url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+}
+
 function FactChip({ fact, tone, onDelete }: { fact: UserFact; tone: Tone; onDelete: () => void }) {
+  const label = fact.kind === "link" ? prettyLink(fact.value) : fact.value;
   return (
     <motion.div layout initial={{ opacity: 0, scale: 0.92 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.92 }}
-      transition={{ duration: 0.18 }}
-      className="group inline-flex max-w-full">
-      <Chip tone={tone} className="h-auto min-h-[24px] py-1 whitespace-normal text-left" title={fact.detail || undefined}>
-        <span className="truncate max-w-[360px]">{fact.value}</span>
-        {fact.detail && fact.kind !== "skill" && <span className="opacity-60 truncate max-w-[220px]">· {fact.detail}</span>}
-        {fact.source === "manual" && <span className="opacity-60">· you</span>}
-        <button onClick={onDelete} aria-label={`Remove ${fact.value}`} className="ml-0.5 opacity-0 group-hover:opacity-70 hover:!opacity-100 transition-opacity">
+      transition={{ duration: 0.18 }} className="group inline-flex max-w-full min-w-0">
+      <Chip tone={tone} className="h-auto min-h-[24px] py-1 max-w-full min-w-0 whitespace-normal text-left">
+        {fact.kind === "link"
+          ? <a href={fact.value} target="_blank" rel="noreferrer" className="break-all hover:underline">{label}</a>
+          : <span className="break-words min-w-0">{label}</span>}
+        {fact.source === "manual" && <span className="opacity-60 shrink-0">· you</span>}
+        <button onClick={onDelete} aria-label={`Remove ${fact.value}`} className="ml-0.5 shrink-0 opacity-0 group-hover:opacity-70 hover:!opacity-100 focus:opacity-100 transition-opacity">
           <Trash2 size={11} />
         </button>
       </Chip>
@@ -187,7 +252,7 @@ export default function OnboardingPage() {
           </section>
         </div>
 
-        <aside className="border-t lg:border-t-0 lg:border-l border-line bg-surface px-5 py-8 lg:sticky lg:top-0 lg:h-[calc(100dvh-48px)] lg:overflow-y-auto scrollbar-thin">
+        <aside className="border-t lg:border-t-0 lg:border-l border-line bg-surface px-5 py-8 lg:sticky lg:top-0 lg:h-[calc(100dvh-48px)] lg:overflow-y-auto overflow-x-hidden min-w-0 scrollbar-thin">
           <SectionTitle action={<span className="text-[12px] text-ink-4">{total} facts</span>}>What Overlap read</SectionTitle>
           <p className="text-[12.5px] text-ink-4 mb-4">Everything here is used for matching and drafting. Wrong? Remove it. Missing? Add it.</p>
           {profile.isLoading || upload.isPending ? (
@@ -200,12 +265,23 @@ export default function OnboardingPage() {
             <div className="space-y-5">
               {ORDER.filter((k) => facts[k]?.length).map((kind) => (
                 <div key={kind}>
-                  <div className="text-[12px] font-medium text-ink-3 mb-1.5">{KIND_META[kind]?.label ?? kind}</div>
-                  <div className="flex flex-wrap gap-1.5">
-                    <AnimatePresence>
-                      {facts[kind].map((f) => <FactChip key={f.id} fact={f} tone={KIND_META[kind]?.tone ?? "neutral"} onDelete={() => deleteFact.mutate(f.id)} />)}
-                    </AnimatePresence>
+                  <div className="flex items-center justify-between mb-1.5">
+                    <div className="text-[12px] font-medium text-ink-3">{KIND_META[kind]?.label ?? kind}</div>
+                    <span className="text-[11px] text-ink-4 tabular-nums">{facts[kind].length}</span>
                   </div>
+                  {RICH.has(kind) ? (
+                    <div className="space-y-1.5">
+                      <AnimatePresence>
+                        {facts[kind].map((f) => <FactRow key={f.id} fact={f} tone={KIND_META[kind]?.tone ?? "neutral"} onDelete={() => deleteFact.mutate(f.id)} />)}
+                      </AnimatePresence>
+                    </div>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5 min-w-0">
+                      <AnimatePresence>
+                        {facts[kind].map((f) => <FactChip key={f.id} fact={f} tone={KIND_META[kind]?.tone ?? "neutral"} onDelete={() => deleteFact.mutate(f.id)} />)}
+                      </AnimatePresence>
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
