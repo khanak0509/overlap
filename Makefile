@@ -42,7 +42,7 @@ eval:
 	cd $(API) && uv run python scripts/eval_drafts.py
 
 snapshot:
-	cd $(API) && uv run python scripts/export_snapshot.py
+	cd $(API) && uv run python scripts/export_snapshot.py --hide "$(HIDE)"
 
 demo: snapshot
 	cd $(WEB) && NEXT_PUBLIC_DEMO_MODE=true NEXT_OUTPUT=export pnpm build
