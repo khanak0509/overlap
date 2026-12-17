@@ -1,4 +1,5 @@
 import asyncio
+import contextlib
 import json
 import time
 import uuid
@@ -13,6 +14,8 @@ from app.config import get_settings
 from app.db import session
 from app.graphs import draft_email
 from app.models import Draft, OutreachEvent, Run, now
+
+MODEL_FREE = {"send", "discard"}
 
 
 class Hub:
@@ -114,7 +117,8 @@ async def execute_draft(draft_id: int, payload: Any, label: str = "draft") -> in
         thread_id = draft.thread_id
     run_id = new_run(label, thread_id, draft_id)
     config = {"configurable": {"thread_id": thread_id}, "recursion_limit": 40}
-    async with runtime.semaphore:
+    gate = contextlib.nullcontext() if label in MODEL_FREE else runtime.semaphore
+    async with gate:
         started: dict[str, float] = {}
         _record(run_id, {"type": "run_start", "ts": time.time(), "label": label})
         try:
